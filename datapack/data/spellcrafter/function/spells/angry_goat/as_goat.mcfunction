@@ -1,10 +1,9 @@
 #> execute summon (goat) at the projectile's position
 
 
-# Tag, invulnerability timer, despawn timer
+# Tag, despawn timer
 tag @s add spellcrafter.summon
 tag @s add spellcrafter.spell.angry_goat
-scoreboard players set @s spellcrafter.cooldown 1200
 scoreboard players set @s spellcrafter.age 600
 
 

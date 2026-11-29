@@ -1,11 +1,6 @@
 #> [tick] as summoned entity, at @s
 
 
-# Invulnerability timer
-execute if score @s spellcrafter.cooldown matches 1.. run scoreboard players remove @s spellcrafter.cooldown 1
-execute if score @s spellcrafter.cooldown matches 1 run data modify entity @s Invulnerable set value 0b
-
-
 # Tick
 execute as @s[type=minecraft:goat,tag=spellcrafter.spell.angry_goat] at @s run function spellcrafter:spells/angry_goat/tick
 execute as @s[type=minecraft:endermite,tag=spellcrafter.spell.summon_endermite] at @s run function spellcrafter:spells/summon_endermite/tick

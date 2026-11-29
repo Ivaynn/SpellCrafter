@@ -1,9 +1,8 @@
 #> execute summon (magma_cube) at the projectile's position
 
 
-# Tag, invulnerability timer, despawn timer
+# Tag, despawn timer
 tag @s remove spellcrafter.tmp
-scoreboard players set @s spellcrafter.cooldown 10
 execute if score $spell.summon_magma spellcrafter.tmp matches 1 run scoreboard players set @s spellcrafter.age 200
 execute if score $spell.summon_magma spellcrafter.tmp matches 2 run scoreboard players set @s spellcrafter.age 300
 execute if score $spell.summon_magma spellcrafter.tmp matches 3 run scoreboard players set @s spellcrafter.age 400

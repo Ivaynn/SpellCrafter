@@ -1,15 +1,14 @@
 #> execute summon (bat) at the projectile's position
 
 
-# Tag, invulnerability timer, despawn timer
+# Tag, despawn timer
 tag @s add spellcrafter.summon
 tag @s add spellcrafter.spell.summon_bat
-scoreboard players set @s spellcrafter.cooldown 10
 scoreboard players set @s spellcrafter.age 400
 
 
 # Update entity NBT
-data merge entity @s {Invulnerable:1b,DeathLootTable:"spellcrafter:empty",PersistenceRequired:1b}
+data merge entity @s {invulnerable_time:2,DeathLootTable:"spellcrafter:empty",PersistenceRequired:1b}
 
 
 # Get custom name
