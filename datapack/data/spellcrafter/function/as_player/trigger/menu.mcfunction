@@ -2,7 +2,7 @@
 
 
 # Header
-tellraw @s ["\n",{text:"            ",color:"dark_gray",strikethrough:true},"  ",{text:"SpellCrafter",color:"#965ed6",click_event:{action:run_command,command:"trigger SpellCrafter"},hover_event:{action:show_text,value:[{text:"/trigger SpellCrafter",color:gray}]}},"  ",{text:"            ",color:"dark_gray",strikethrough:true}]
+tellraw @s ["\n",{text:"            ",color:"dark_gray",strikethrough:true},"  ",{text:"SpellCrafter",color:"#965ed6",hover_event:{action:show_text,value:[{text:"SpellCrafter 0.3.0",color:gray}]}},"  ",{text:"            ",color:"dark_gray",strikethrough:true}]
 
 
 # Links

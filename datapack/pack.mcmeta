@@ -1,7 +1,10 @@
 {
     "pack": {
         "description": "Ivaynn's SpellCrafter 0.3.0",
-        "min_format": [121, 0],
+        "min_format": [
+            121,
+            0
+        ],
         "max_format": 121
     }
 }
