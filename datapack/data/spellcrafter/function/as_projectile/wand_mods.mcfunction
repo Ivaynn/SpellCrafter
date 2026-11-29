@@ -128,3 +128,4 @@ execute if score $wand_mod spellcrafter.tmp matches 127 run return 0
 execute if score $wand_mod spellcrafter.tmp matches 128 run return 0
 execute if score $wand_mod spellcrafter.tmp matches 129 run return 0
 execute if score $wand_mod spellcrafter.tmp matches 130 run return 0
+execute if score $wand_mod spellcrafter.tmp matches 131 run return 0

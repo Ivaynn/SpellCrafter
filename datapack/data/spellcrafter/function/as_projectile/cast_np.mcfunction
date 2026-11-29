@@ -46,6 +46,7 @@ execute if score $spell spellcrafter.tmp matches 126 run return run function spe
 execute if score $spell spellcrafter.tmp matches 127 run return run function spellcrafter:spells/arcane_shield/cast
 execute if score $spell spellcrafter.tmp matches 129 run return run function spellcrafter:spells/moss_touch/cast
 execute if score $spell spellcrafter.tmp matches 130 run return run function spellcrafter:spells/mirror_image/cast
+execute if score $spell spellcrafter.tmp matches 131 run return run function spellcrafter:spells/summon_sulfur/cast
 
 
 # Special

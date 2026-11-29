@@ -14,15 +14,15 @@ loot replace entity @s inventory.10 loot spellcrafter:spells/explosion
 loot replace entity @s inventory.11 loot spellcrafter:spells/large_explosion
 loot replace entity @s inventory.12 loot spellcrafter:spells/anchor_explosion
 loot replace entity @s inventory.13 loot spellcrafter:spells/moss_touch
-item replace entity @s inventory.14 with minecraft:air
+loot replace entity @s inventory.14 loot spellcrafter:spells/ender_eye
 loot replace entity @s inventory.15 loot spellcrafter:spells/wind_charge
 loot replace entity @s inventory.16 loot spellcrafter:spells/summon_arrow
 
-loot replace entity @s inventory.18 loot spellcrafter:spells/summon_vex
-loot replace entity @s inventory.19 loot spellcrafter:spells/summon_bat
+loot replace entity @s inventory.18 loot spellcrafter:spells/summon_bat
+loot replace entity @s inventory.19 loot spellcrafter:spells/summon_vex
 loot replace entity @s inventory.20 loot spellcrafter:spells/summon_slime
-loot replace entity @s inventory.21 loot spellcrafter:spells/summon_magma
-loot replace entity @s inventory.22 loot spellcrafter:spells/summon_endermite
-loot replace entity @s inventory.23 loot spellcrafter:spells/angry_goat
-loot replace entity @s inventory.24 loot spellcrafter:spells/ender_eye
+loot replace entity @s inventory.21 loot spellcrafter:spells/summon_sulfur
+loot replace entity @s inventory.22 loot spellcrafter:spells/summon_magma
+loot replace entity @s inventory.23 loot spellcrafter:spells/summon_endermite
+loot replace entity @s inventory.24 loot spellcrafter:spells/angry_goat
 loot replace entity @s inventory.25 loot spellcrafter:spells/arrow_rain

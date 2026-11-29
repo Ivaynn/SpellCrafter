@@ -583,7 +583,7 @@
     "id": 35,
     "name": "summon_slime",
     "displayName": "Summon Slime",
-    "parent": "summon_vex",
+    "parent": "summon_endermite",
     "tier": 2,
     "mana": 25,
     "cooldown": 20,
@@ -599,7 +599,7 @@
     "id": 36,
     "name": "summon_endermite",
     "displayName": "Summon Endermite",
-    "parent": "summon_magma",
+    "parent": "summon_vex",
     "tier": 3,
     "mana": 150,
     "cooldown": 60,
@@ -1182,7 +1182,7 @@
     "id": 72,
     "name": "angry_goat",
     "displayName": "Angry Goat",
-    "parent": "summon_endermite",
+    "parent": "summon_fangs",
     "tier": 3,
     "mana": 120,
     "cooldown": 60,
@@ -1226,7 +1226,7 @@
     "id": 75,
     "name": "summon_magma",
     "displayName": "Summon Magma Cube",
-    "parent": "summon_slime",
+    "parent": "summon_sulfur",
     "tier": 3,
     "mana": 45,
     "cooldown": 20,
@@ -2140,6 +2140,22 @@
     "wandModifier": false,
     "description": [
       "Creates a copy of yourself"
+    ]
+  },
+  {
+    "id": 131,
+    "name": "summon_sulfur",
+    "displayName": "Summon Sulfur Cube",
+    "parent": "summon_slime",
+    "tier": 2,
+    "mana": 35,
+    "cooldown": 20,
+    "type": "instant",
+    "wandModifier": false,
+    "description": [
+      "Summons a sulfur cube. Consecutive",
+      "copies of this spell merge to change",
+      "the block of all summoned cubes"
     ]
   }
 ]

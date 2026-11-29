@@ -35,6 +35,7 @@ scoreboard players set $spell.remote_down spellcrafter.tmp 0
 scoreboard players set $spell.remote_back spellcrafter.tmp 0
 scoreboard players set $spell.summon_slime spellcrafter.tmp 0
 scoreboard players set $spell.summon_magma spellcrafter.tmp 0
+scoreboard players set $spell.summon_sulfur spellcrafter.tmp 0
 scoreboard players set $spell.resonant_pulse spellcrafter.tmp 0
 scoreboard players set $spell.summon_crystal spellcrafter.tmp 0
 scoreboard players set $spell.healing_crystal spellcrafter.tmp 0

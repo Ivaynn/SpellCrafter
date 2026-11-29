@@ -97,6 +97,7 @@
     "spellcrafter.entity.summon.endermite": "%s's Endermite",
     "spellcrafter.entity.summon.magma": "%s's Magma Cube",
     "spellcrafter.entity.summon.slime": "%s's Slime",
+    "spellcrafter.entity.summon.sulfur": "%s's Sulfur Cube",
     "spellcrafter.entity.summon.vex": "%s's Vex",
     "spellcrafter.spell.magic_missile.name": "Magic Missile",
     "spellcrafter.spell.magic_missile.description.1": "Basic offensive magic",
@@ -501,5 +502,9 @@
     "spellcrafter.spell.moss_touch.description.1": "Spreads moss in a small",
     "spellcrafter.spell.moss_touch.description.2": "radius, slowing targets",
     "spellcrafter.spell.mirror_image.name": "Mirror Image",
-    "spellcrafter.spell.mirror_image.description.1": "Creates a copy of yourself"
+    "spellcrafter.spell.mirror_image.description.1": "Creates a copy of yourself",
+    "spellcrafter.spell.summon_sulfur.name": "Summon Sulfur Cube",
+    "spellcrafter.spell.summon_sulfur.description.1": "Summons a sulfur cube. Consecutive",
+    "spellcrafter.spell.summon_sulfur.description.2": "copies of this spell merge to change",
+    "spellcrafter.spell.summon_sulfur.description.3": "the block of all summoned cubes"
 }
