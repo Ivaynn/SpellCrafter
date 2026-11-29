@@ -5,8 +5,8 @@ scoreboard players operation $rem spellcrafter.tmp %= #10 spellcrafter.math
 
 execute unless score $rem spellcrafter.tmp matches 0 run return 0
 
-execute store result score $random spellcrafter.tmp run random value 1..10
-execute unless score $random spellcrafter.tmp matches 5 run return 0
+execute store result score $random spellcrafter.tmp run random value 1..3
+execute unless score $random spellcrafter.tmp matches 1 run return 0
 
 
 # Teleport
