@@ -6,7 +6,7 @@ from utils import read_json, save_json
 def main() -> None:
     datapack_root = Path('../datapack')
 
-    # https://github.com/PrismarineJS/minecraft-data/blob/master/data/pc/26.1/blocks.json
+    # https://github.com/PrismarineJS/minecraft-data
     block_data: list[dict] = read_json('blocks.json')
     shape_data: dict[str,dict] = read_json('blockCollisionShapes.json')
 
