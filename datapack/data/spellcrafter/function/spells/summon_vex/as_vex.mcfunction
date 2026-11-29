@@ -4,11 +4,11 @@
 # Tag, invulnerability timer, despawn timer
 tag @s add spellcrafter.summon
 tag @s add spellcrafter.spell.summon_vex
-scoreboard players set @s spellcrafter.age 600
+scoreboard players set @s spellcrafter.age 605
 
 
 # Update entity NBT
-data merge entity @s {invulnerable_time:2,DeathLootTable:"spellcrafter:empty",PersistenceRequired:1b,equipment:{mainhand:{id:"minecraft:iron_sword",count:1}},drop_chances:{mainhand:0}}
+data merge entity @s {invulnerable_time:2,DeathLootTable:"spellcrafter:empty",PersistenceRequired:1b,equipment:{mainhand:{id:"minecraft:iron_sword",count:1}},drop_chances:{mainhand:0},attributes:[{id:"follow_range",base:40}]}
 execute store result score $random spellcrafter.tmp run random value 1..100
 execute if score $random spellcrafter.tmp matches 1..15 run data modify entity @s equipment.mainhand.id set value "minecraft:iron_hoe"
 execute if score $random spellcrafter.tmp matches 16..30 run data modify entity @s equipment.mainhand.id set value "minecraft:iron_shovel"
