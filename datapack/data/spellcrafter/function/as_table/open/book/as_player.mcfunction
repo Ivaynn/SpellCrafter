@@ -12,6 +12,7 @@ execute unless score $has_string spellcrafter.tmp matches 1 run return run tellr
 # Prepare wand object
 data remove storage spellcrafter:tmp wand
 data modify storage spellcrafter:tmp wand set value {valid:1b, version:0, spells:[], slots:[], owner:0, mod:0, cap:0, cooldown:0, mana:0, base_cooldown:0, base_mana:0, skin:0}
+execute store result storage spellcrafter:tmp wand.version int 1 run scoreboard players get #version spellcrafter.options
 
 
 # Schema version: must be 1 for now - use this field to support future schema changes
