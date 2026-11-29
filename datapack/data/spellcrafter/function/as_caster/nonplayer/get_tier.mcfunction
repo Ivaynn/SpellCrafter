@@ -7,6 +7,7 @@ execute as @s[type=minecraft:drowned] run scoreboard players set $gen.tier spell
 execute as @s[type=minecraft:zombified_piglin] run scoreboard players set $gen.tier spellcrafter.tmp 2
 execute as @s[type=minecraft:zombie_villager] run scoreboard players set $gen.tier spellcrafter.tmp 2
 execute as @s[type=minecraft:bogged] run scoreboard players set $gen.tier spellcrafter.tmp 3
+execute as @s[type=minecraft:parched] run scoreboard players set $gen.tier spellcrafter.tmp 3
 execute as @s[type=minecraft:stray] run scoreboard players set $gen.tier spellcrafter.tmp 3
 execute as @s[type=minecraft:skeleton] run scoreboard players set $gen.tier spellcrafter.tmp 3
 execute as @s[type=minecraft:piglin] run scoreboard players set $gen.tier spellcrafter.tmp 4
