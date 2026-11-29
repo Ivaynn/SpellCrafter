@@ -8,7 +8,7 @@ scoreboard players set @s spellcrafter.age 600
 
 
 # Update entity NBT
-data merge entity @s {invulnerable_time:2,DeathLootTable:"spellcrafter:empty",PersistenceRequired:1b,Health:10.0f,attributes:[{id:"minecraft:max_health",base:10.0f}]}
+data merge entity @s {invulnerable_time:2,DeathLootTable:"spellcrafter:empty",PersistenceRequired:1b,Health:10.0f,attributes:[{id:"minecraft:max_health",base:10.0f},{id:"minecraft:follow_range",base:40}]}
 
 
 # Get custom name
