@@ -64,13 +64,6 @@
                 }
             },
             {
-                "when": "spellcrafter.wand.zeus",
-                "model": {
-                    "type": "minecraft:model",
-                    "model": "spellcrafter:item/wand/zeus"
-                }
-            },
-            {
                 "when": "spellcrafter.wand.leaf",
                 "model": {
                     "type": "minecraft:model",

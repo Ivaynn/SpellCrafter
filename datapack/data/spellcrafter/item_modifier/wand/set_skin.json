@@ -154,7 +154,7 @@
             "type": "minecraft:set_custom_model_data",
             "strings": {
                 "values": [
-                    "spellcrafter.wand.zeus"
+                    "spellcrafter.wand.leaf"
                 ],
                 "mode": "replace_all"
             },
@@ -172,24 +172,6 @@
             "type": "minecraft:set_custom_model_data",
             "strings": {
                 "values": [
-                    "spellcrafter.wand.leaf"
-                ],
-                "mode": "replace_all"
-            },
-            "condition": {
-                "type": "int_value_check",
-                "value": {
-                    "type": "minecraft:storage",
-                    "storage": "spellcrafter:tmp",
-                    "path": "wand.skin"
-                },
-                "test": 9
-            }
-        },
-        {
-            "type": "minecraft:set_custom_model_data",
-            "strings": {
-                "values": [
                     "spellcrafter.wand.moon"
                 ],
                 "mode": "replace_all"
@@ -201,7 +183,7 @@
                     "storage": "spellcrafter:tmp",
                     "path": "wand.skin"
                 },
-                "test": 10
+                "test": 9
             }
         }
     ]

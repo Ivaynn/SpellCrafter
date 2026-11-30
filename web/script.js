@@ -4,7 +4,7 @@ const CODE_LENGTH = 64;
 const ALPHABET = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/';
 const TYPE_ORDER = ['projectile', 'modifier', 'instant', 'special'];
 const STAT_MAX = 64 * 64 - 1; // Base mana and cooldown are stored in two code characters
-const SKINS = ['stick', 'classic', 'ice', 'fire', 'baguetti', 'obsidian', 'light', 'gem', 'zeus', 'leaf', 'moon']; // Same order as the datapack's skin ids
+const SKINS = ['stick', 'classic', 'ice', 'fire', 'baguetti', 'obsidian', 'light', 'gem', 'leaf', 'moon']; // Same order as the datapack's skin ids
 
 const languageButton = document.getElementById('language-button');
 const languageMenu = document.getElementById('language-menu');
