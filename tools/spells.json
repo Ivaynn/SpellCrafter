@@ -2163,7 +2163,7 @@
     "type": "instant",
     "wandModifier": false,
     "description": [
-      "Summons a guardian that",
+      "Summons a floating guardian that",
       "reflects some damage"
     ]
   }
