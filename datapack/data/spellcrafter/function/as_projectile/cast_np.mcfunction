@@ -47,6 +47,7 @@ execute if score $spell spellcrafter.tmp matches 127 run return run function spe
 execute if score $spell spellcrafter.tmp matches 129 run return run function spellcrafter:spells/moss_touch/cast
 execute if score $spell spellcrafter.tmp matches 130 run return run function spellcrafter:spells/mirror_image/cast
 execute if score $spell spellcrafter.tmp matches 131 run return run function spellcrafter:spells/summon_sulfur/cast
+execute if score $spell spellcrafter.tmp matches 132 run return run function spellcrafter:spells/summon_guardian/cast
 
 
 # Special

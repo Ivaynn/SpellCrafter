@@ -2157,5 +2157,20 @@
       "copies of this spell merge to change",
       "the block of all summoned cubes"
     ]
+  },
+  {
+    "id": 132,
+    "name": "summon_guardian",
+    "displayName": "Summon Guardian",
+    "parent": "mirror_image",
+    "tier": 3,
+    "mana": 80,
+    "cooldown": 50,
+    "type": "instant",
+    "wandModifier": false,
+    "description": [
+      "Summons a guardian that",
+      "reflects some damage"
+    ]
   }
 ]

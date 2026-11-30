@@ -94,6 +94,7 @@
     "spellcrafter.entity.trader": "Mystic Merchant",
     "spellcrafter.entity.summon.goat": "%s's Angry Goat",
     "spellcrafter.entity.summon.bat": "%s's Bat",
+    "spellcrafter.entity.summon.guardian": "%s's Guardian",
     "spellcrafter.entity.summon.endermite": "%s's Endermite",
     "spellcrafter.entity.summon.magma": "%s's Magma Cube",
     "spellcrafter.entity.summon.slime": "%s's Slime",
@@ -506,5 +507,8 @@
     "spellcrafter.spell.summon_sulfur.name": "Summon Sulfur Cube",
     "spellcrafter.spell.summon_sulfur.description.1": "Summons a sulfur cube. Consecutive",
     "spellcrafter.spell.summon_sulfur.description.2": "copies of this spell merge to change",
-    "spellcrafter.spell.summon_sulfur.description.3": "the block of all summoned cubes"
+    "spellcrafter.spell.summon_sulfur.description.3": "the block of all summoned cubes",
+    "spellcrafter.spell.summon_guardian.name": "Summon Guardian",
+    "spellcrafter.spell.summon_guardian.description.1": "Summons a guardian that",
+    "spellcrafter.spell.summon_guardian.description.2": "reflects some damage"
 }

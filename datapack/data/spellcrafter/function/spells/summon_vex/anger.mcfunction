@@ -2,6 +2,7 @@
 
 
 # Re-trigger anger
+scoreboard players operation $id spellcrafter.tmp = @s spellcrafter.id
 damage @s 0.01 minecraft:generic by @e[distance=..40,limit=1,sort=nearest,type=!#spellcrafter:untargetable,tag=!spellcrafter.untargetable,tag=!spellcrafter.spectator,predicate=!spellcrafter:match_id]
 
 

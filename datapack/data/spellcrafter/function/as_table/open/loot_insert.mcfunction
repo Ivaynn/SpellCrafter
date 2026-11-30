@@ -129,3 +129,4 @@ execute if score $spell spellcrafter.tmp matches 128 run return run loot insert 
 execute if score $spell spellcrafter.tmp matches 129 run return run loot insert ~ ~ ~ loot spellcrafter:spells/moss_touch
 execute if score $spell spellcrafter.tmp matches 130 run return run loot insert ~ ~ ~ loot spellcrafter:spells/mirror_image
 execute if score $spell spellcrafter.tmp matches 131 run return run loot insert ~ ~ ~ loot spellcrafter:spells/summon_sulfur
+execute if score $spell spellcrafter.tmp matches 132 run return run loot insert ~ ~ ~ loot spellcrafter:spells/summon_guardian

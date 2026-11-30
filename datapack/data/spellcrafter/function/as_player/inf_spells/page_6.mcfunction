@@ -18,9 +18,9 @@ loot replace entity @s inventory.14 loot spellcrafter:spells/mirror_image
 loot replace entity @s inventory.15 loot spellcrafter:spells/healing_circle
 loot replace entity @s inventory.16 loot spellcrafter:spells/toxic_cloud
 
-item replace entity @s inventory.18 with minecraft:air
-item replace entity @s inventory.19 with minecraft:air
-item replace entity @s inventory.20 with minecraft:air
+loot replace entity @s inventory.18 loot spellcrafter:spells/wind_charge
+loot replace entity @s inventory.19 loot spellcrafter:spells/summon_arrow
+loot replace entity @s inventory.20 loot spellcrafter:spells/arrow_rain
 item replace entity @s inventory.21 with minecraft:air
 item replace entity @s inventory.22 with minecraft:air
 item replace entity @s inventory.23 with minecraft:air
