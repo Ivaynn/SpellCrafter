@@ -1063,10 +1063,7 @@
       "Increases the wand's attack",
       "damage, but drains your mana",
       "while holding it"
-    ],
-    "stats": {
-      "damage_mod": 2
-    }
+    ]
   },
   {
     "id": 65,
@@ -1371,10 +1368,7 @@
       "Increases the wand's attack",
       "range, but drains your mana",
       "while holding it"
-    ],
-    "stats": {
-      "range_mod": 1
-    }
+    ]
   },
   {
     "id": 84,
