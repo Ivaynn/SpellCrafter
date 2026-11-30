@@ -1,11 +1,11 @@
 # SpellCrafter
 
-SpellCrafter is a Minecraft data pack adds over 100 unique spells you can combine in endless ways! Inspired by _Noita_, this system lets you craft your own magic, discover rare spells, and create powerful combinations.
+SpellCrafter is a Minecraft data pack that adds over 100 unique spells you can combine in endless ways! Inspired by _Noita_, this system lets you craft your own magic, discover rare spells, and create powerful combinations.
 
 <br>
 
 > **Note** \
-> This project is currently in its alpha stage - you may encounter bugs and unbalanced features. The `1.0.0` release will introduce new spells, textures and system improvements. You can contribute here (by creating an issue or pull request) or join the Discord server.
+> This project is currently in its alpha stage - you may encounter bugs and unbalanced features. You can contribute here (by creating an issue or pull request) or join the Discord server.
 
 <br>
 
@@ -254,7 +254,7 @@ Disables the collection advancements while enabled.
 
 ## Compatibility Notes
 
-- Made for Minecraft Java Edition 1.21.7+
+- Made for Minecraft Java Edition 26.3
 - Each SpellCrafter version is made for a specific Minecraft version
 - Everything uses the `spellcrafter` namespace/prefix
 
