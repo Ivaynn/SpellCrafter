@@ -9,6 +9,11 @@ scoreboard players set @s spellcrafter.age 60
 scoreboard players operation @s spellcrafter.age *= $spell.healing_crystal spellcrafter.tmp
 
 
+# Smithed
+tag @s add smithed.entity
+tag @s add smithed.strict
+
+
 # Get caster's id
 scoreboard players operation @s spellcrafter.id = $id spellcrafter.tmp
 function spellcrafter:as_summon/check_limit/init

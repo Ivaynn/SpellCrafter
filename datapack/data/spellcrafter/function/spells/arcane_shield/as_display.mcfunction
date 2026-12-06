@@ -8,6 +8,11 @@ scoreboard players set @s spellcrafter.cooldown 0
 scoreboard players set @s spellcrafter.age 300
 
 
+# Smithed
+tag @s add smithed.entity
+tag @s add smithed.strict
+
+
 # Get caster's id
 scoreboard players operation @s spellcrafter.id = $id spellcrafter.tmp
 function spellcrafter:as_summon/check_limit/init

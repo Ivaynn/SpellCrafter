@@ -13,3 +13,7 @@ execute if data storage spellcrafter:tmp dummy.name run data modify entity @s Cu
 execute at @s positioned ~ ~.42 ~ facing entity @p[distance=..10,gamemode=!spectator] eyes positioned as @s run tp @s ~ ~ ~ ~ ~
 
 playsound minecraft:entity.allay.ambient_without_item neutral @a[distance=..100] ~ ~ ~ 1 0.8
+
+
+# Smithed
+tag @s add smithed.entity

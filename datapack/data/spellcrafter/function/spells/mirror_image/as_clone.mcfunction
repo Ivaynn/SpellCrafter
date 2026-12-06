@@ -12,6 +12,10 @@ effect give @s minecraft:invisibility 1 0 true
 effect give @s minecraft:resistance infinite 100 true
 
 
+# Smithed
+tag @s add smithed.entity
+
+
 # Get caster's data
 data modify entity @s attributes set from entity @n[distance=..0.001,type=#spellcrafter:caster,tag=spellcrafter.caster,predicate=spellcrafter:match_id] attributes
 data modify entity @s Health set from entity @n[distance=..0.001,type=#spellcrafter:caster,tag=spellcrafter.caster,predicate=spellcrafter:match_id] Health

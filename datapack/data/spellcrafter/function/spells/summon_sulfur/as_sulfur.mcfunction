@@ -8,6 +8,10 @@ scoreboard players set @s spellcrafter.age 200
 effect give @s minecraft:resistance infinite 100 true
 
 
+# Smithed
+tag @s add smithed.entity
+
+
 # Small cube to prevent shears/buckets to get the block inside for free
 data merge entity @s {invulnerable_time:2,DeathLootTable:"spellcrafter:empty",PersistenceRequired:1b,Age:-24000,AgeLocked:1b,Size:0,attributes:[{id:"minecraft:scale",base:1.5}]}
 

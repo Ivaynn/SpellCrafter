@@ -7,6 +7,11 @@ tag @s add spellcrafter.spell.firework_rocket
 data merge entity @s {LifeTime:0,FireworksItem:{id:"minecraft:firework_rocket",count:1,components:{"minecraft:fireworks":{explosions:[{shape:"small_ball",has_twinkle:false,has_trail:false,colors:[0]}]}}}}
 
 
+# Smithed
+tag @s add smithed.entity
+tag @s add smithed.strict
+
+
 # Get owner
 data modify entity @s Owner set from entity @e[limit=1,type=#spellcrafter:caster,tag=spellcrafter.caster,predicate=spellcrafter:match_id] UUID
 

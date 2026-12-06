@@ -7,6 +7,10 @@ tag @s add spellcrafter.shop.trader
 scoreboard players operation $gen.tier spellcrafter.tmp = $gen.shop.tier spellcrafter.tmp
 
 
+# Smithed
+tag @s add smithed.entity
+
+
 # Get custom name
 data modify storage spellcrafter:tmp summon.name set value []
 execute summon minecraft:text_display run function spellcrafter:shops/trader/trader_name

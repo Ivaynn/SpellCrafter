@@ -7,6 +7,10 @@ tag @s add spellcrafter.spell.angry_goat
 scoreboard players set @s spellcrafter.age 600
 
 
+# Smithed
+tag @s add smithed.entity
+
+
 # Update entity NBT
 data merge entity @s {Invulnerable:1b,DeathLootTable:"spellcrafter:empty",PersistenceRequired:1b,IsScreamingGoat:1b,HasLeftHorn:0b,HasRightHorn:0b}
 effect give @s minecraft:speed infinite 0 false

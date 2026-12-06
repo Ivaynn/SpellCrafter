@@ -7,6 +7,10 @@ tag @s add spellcrafter.spell.summon_bat
 scoreboard players set @s spellcrafter.age 400
 
 
+# Smithed
+tag @s add smithed.entity
+
+
 # Update entity NBT
 data merge entity @s {invulnerable_time:2,DeathLootTable:"spellcrafter:empty",PersistenceRequired:1b}
 

@@ -8,6 +8,11 @@ scoreboard players set @s spellcrafter.cooldown 1
 scoreboard players set @s spellcrafter.age 60
 
 
+# Smithed
+tag @s add smithed.entity
+tag @s add smithed.strict
+
+
 # Get caster's id
 scoreboard players operation @s spellcrafter.id = $id spellcrafter.tmp
 

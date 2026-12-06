@@ -18,6 +18,11 @@ execute if score $projectile_count spellcrafter.tmp > projectile_cap spellcrafte
 tag @s add spellcrafter.projectile
 
 
+# Smithed
+tag @s add smithed.entity
+tag @s add smithed.strict
+
+
 # Set projectile stats to 0. These are changed by modifiers and projectile type
 scoreboard players set @s spellcrafter.speed 0
 scoreboard players set @s spellcrafter.range 0

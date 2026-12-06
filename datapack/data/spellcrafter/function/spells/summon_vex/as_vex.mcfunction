@@ -7,6 +7,10 @@ tag @s add spellcrafter.spell.summon_vex
 scoreboard players set @s spellcrafter.age 605
 
 
+# Smithed
+tag @s add smithed.entity
+
+
 # Update entity NBT
 data merge entity @s {invulnerable_time:2,DeathLootTable:"spellcrafter:empty",PersistenceRequired:1b,equipment:{mainhand:{id:"minecraft:iron_sword",count:1}},drop_chances:{mainhand:0},attributes:[{id:"follow_range",base:40}]}
 execute store result score $random spellcrafter.tmp run random value 1..100

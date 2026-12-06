@@ -23,7 +23,7 @@ execute unless score $spell.summon_slime.stack spellcrafter.tmp matches 1.. run 
 
 
 # Add another slime to the stack
-summon minecraft:slime ~ ~ ~ {Tags:["spellcrafter.summon","spellcrafter.tmp"],invulnerable_time:2,DeathLootTable:"spellcrafter:empty",PersistenceRequired:1b,Size:0,Health:1.0f,attributes:[{id:"minecraft:max_health",base:1.0f}]}
+summon minecraft:slime ~ ~ ~ {Tags:["spellcrafter.summon","smithed.entity","spellcrafter.tmp"],invulnerable_time:2,DeathLootTable:"spellcrafter:empty",PersistenceRequired:1b,Size:0,Health:1.0f,attributes:[{id:"minecraft:max_health",base:1.0f}]}
 ride @s mount @e[limit=1,distance=..0.001,type=minecraft:slime,tag=spellcrafter.tmp]
 
 

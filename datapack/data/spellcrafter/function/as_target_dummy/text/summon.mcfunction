@@ -4,6 +4,11 @@ tag @s add spellcrafter.dummy_text
 data merge entity @s {text:{text:""},billboard:"center",alignment:"center",background:16777215,transformation:{translation:[0f,-0.25f,0f],scale:[2f,2f,2f]}}
 
 
+# Smithed
+tag @s add smithed.entity
+tag @s add smithed.strict
+
+
 # Face the player
 tp @s ~ ~ ~ facing entity @a[limit=1,distance=..100,predicate=spellcrafter:match_id] eyes
 
