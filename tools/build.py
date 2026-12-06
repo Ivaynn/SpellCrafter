@@ -3,7 +3,7 @@ import json
 import re
 from pathlib import Path
 
-version = '0.3.0'
+version = '0.3.1'
 
 path = Path('../datapack/data/spellcrafter/function/as_player/trigger/menu.mcfunction')
 text = path.read_text(encoding='utf-8')
