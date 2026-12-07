@@ -13,7 +13,7 @@ execute unless score $damage spellcrafter.tmp matches 1.. run scoreboard players
 scoreboard players operation $damage spellcrafter.tmp += @s spellcrafter.damage
 
 scoreboard players set $success spellcrafter.tmp 0
-execute if score $damage spellcrafter.tmp matches 1.. positioned ~-0.5 ~-0.5 ~-0.5 as @e[dx=0,dy=0,dz=0,type=!#spellcrafter:untargetable,tag=!spellcrafter.untargetable] store result score $success spellcrafter.tmp run function spellcrafter:damage/from_projectile
+execute if score $damage spellcrafter.tmp matches 1.. positioned ~-0.5 ~-0.5 ~-0.5 as @e[dx=0,dy=0,dz=0,type=!#spellcrafter:untargetable,tag=!spellcrafter.untargetable] if function spellcrafter:damage/from_projectile run scoreboard players set $success spellcrafter.tmp 1
 execute if score $success spellcrafter.tmp matches 0 run return 0
 
 
