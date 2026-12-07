@@ -257,6 +257,7 @@ Disables the collection advancements while enabled.
 - Made for Minecraft Java Edition 26.3
 - Each SpellCrafter version is made for a specific Minecraft version
 - Everything uses the `spellcrafter` namespace/prefix
+- This project follows [Smithed](https://docs.smithed.dev/) conventions
 
 
 

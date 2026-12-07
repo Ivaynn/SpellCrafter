@@ -7,7 +7,7 @@ execute at @s run playsound minecraft:entity.player.teleport player @a[distance=
 
 
 # Teleport target to caster
-tp @e[distance=..0.001,limit=1,type=!#spellcrafter:untargetable,tag=!spellcrafter.untargetable,tag=!spellcrafter.spectator,predicate=!spellcrafter:match_id] @s
+tp @e[distance=..0.001,limit=1,type=!#spellcrafter:untargetable,tag=!spellcrafter.untargetable,tag=!spellcrafter.spectator,tag=!smithed.strict,predicate=!spellcrafter:match_id] @s
 
 
 # Effects at the target pos

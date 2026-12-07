@@ -3,7 +3,7 @@
 
 
 # Heal non-undead targets
-scoreboard players add @e[distance=..4,type=!#minecraft:undead,type=!#spellcrafter:untargetable,tag=!spellcrafter.untargetable,tag=!spellcrafter.spectator] spellcrafter.heal 4
+scoreboard players add @e[distance=..4,type=!#minecraft:undead,type=!#spellcrafter:untargetable,tag=!spellcrafter.untargetable,tag=!spellcrafter.spectator,tag=!smithed.strict] spellcrafter.heal 4
 
 
 # Hurt undead targets

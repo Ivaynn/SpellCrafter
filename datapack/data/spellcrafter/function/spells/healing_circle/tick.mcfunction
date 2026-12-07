@@ -11,4 +11,4 @@ scoreboard players operation $rem spellcrafter.tmp %= #20 spellcrafter.math
 
 execute unless score $rem spellcrafter.tmp matches 0 run return 0
 
-execute positioned ~ ~-0.75 ~ run effect give @e[distance=..3,type=!#spellcrafter:untargetable,tag=!spellcrafter.untargetable,tag=!spellcrafter.spectator] minecraft:regeneration 2 1 false
+execute positioned ~ ~-0.75 ~ run effect give @e[distance=..3,type=!#spellcrafter:untargetable,tag=!spellcrafter.untargetable,tag=!spellcrafter.spectator,tag=!smithed.strict] minecraft:regeneration 2 1 false

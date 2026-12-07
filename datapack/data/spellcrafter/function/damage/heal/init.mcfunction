@@ -3,6 +3,9 @@
 scoreboard players operation $heal spellcrafter.tmp = @s spellcrafter.heal
 scoreboard players set @s spellcrafter.heal 0
 
+# Smithed
+execute if entity @s[tag=smithed.strict] run return 0
+
 execute as @s[type=#minecraft:undead] run return run function spellcrafter:damage/heal/undead
 
 execute if score $heal spellcrafter.tmp matches ..0 run return 0

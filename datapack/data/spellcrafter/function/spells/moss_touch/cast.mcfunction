@@ -9,7 +9,7 @@ playsound minecraft:item.bone_meal.use player @a[distance=..50] ~ ~ ~ 1.5 0.8
 
 
 # Slow nearby entities
-execute positioned ~ ~-0.75 ~ as @e[distance=..4,type=!#spellcrafter:untargetable,tag=!spellcrafter.untargetable,tag=!spellcrafter.spectator] run effect give @s minecraft:slowness 5 2 false
+execute positioned ~ ~-0.75 ~ as @e[distance=..4,type=!#spellcrafter:untargetable,tag=!spellcrafter.untargetable,tag=!spellcrafter.spectator,tag=!smithed.strict] run effect give @s minecraft:slowness 5 2 false
 
 
 # Destroy blocks

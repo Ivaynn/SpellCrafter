@@ -3,7 +3,7 @@
 
 
 # Shield targets
-effect give @e[distance=..4,type=!#spellcrafter:untargetable,tag=!spellcrafter.untargetable,tag=!spellcrafter.spectator] minecraft:absorption 2 9 false
+effect give @e[distance=..4,type=!#spellcrafter:untargetable,tag=!spellcrafter.untargetable,tag=!spellcrafter.spectator,tag=!smithed.strict] minecraft:absorption 2 9 false
 
 
 # Effects

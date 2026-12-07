@@ -4,7 +4,7 @@ particle minecraft:dust_color_transition{from_color:[0.9,0.4,0.4],scale:2.5,to_c
 
 
 # Heal non-undead targets
-execute positioned ~-0.5 ~-0.5 ~-0.5 as @e[dx=0,dy=0,dz=0,type=!#minecraft:undead,type=!#spellcrafter:untargetable,tag=!spellcrafter.untargetable,tag=!spellcrafter.spectator] unless score @s spellcrafter.heal matches 1.. run scoreboard players add @s spellcrafter.heal 4
+execute positioned ~-0.5 ~-0.5 ~-0.5 as @e[dx=0,dy=0,dz=0,type=!#minecraft:undead,type=!#spellcrafter:untargetable,tag=!spellcrafter.untargetable,tag=!spellcrafter.spectator,tag=!smithed.strict] unless score @s spellcrafter.heal matches 1.. run scoreboard players add @s spellcrafter.heal 4
 
 
 # Hurt undead targets
