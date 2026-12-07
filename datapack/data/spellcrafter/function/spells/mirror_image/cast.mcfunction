@@ -3,7 +3,7 @@
 
 
 # Find the caster to mirror
-execute as @e[limit=1,type=#spellcrafter:caster,tag=spellcrafter.caster,predicate=spellcrafter:match_id] run function spellcrafter:spells/mirror_image/as_caster
+execute as @e[limit=1,type=#spellcrafter:caster,tag=spellcrafter.caster,tag=!spellcrafter.spectator,predicate=spellcrafter:match_id] run function spellcrafter:spells/mirror_image/as_caster
 
 
 # Effects

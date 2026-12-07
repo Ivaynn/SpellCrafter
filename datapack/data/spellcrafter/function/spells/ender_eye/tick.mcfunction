@@ -13,7 +13,7 @@ execute unless score $rem spellcrafter.tmp matches 0 run return 0
 scoreboard players operation $id spellcrafter.tmp = @s spellcrafter.id
 
 scoreboard players set $success spellcrafter.tmp 0
-execute as @e[distance=..20,type=#spellcrafter:caster,predicate=!spellcrafter:match_id,type=!#spellcrafter:untargetable,tag=!spellcrafter.untargetable,tag=!spellcrafter.spectator,tag=spellcrafter.caster] run function spellcrafter:spells/ender_eye/as_target
+execute as @e[distance=..20,type=#spellcrafter:caster,type=!#spellcrafter:untargetable,tag=spellcrafter.caster,tag=!spellcrafter.untargetable,tag=!spellcrafter.spectator,predicate=!spellcrafter:match_id] run function spellcrafter:spells/ender_eye/as_target
 
 execute if score $success spellcrafter.tmp matches 0 run data merge entity @s {item:{id:"minecraft:ender_pearl"},Glowing:0b}
 execute if score $success spellcrafter.tmp matches 1 run data merge entity @s {item:{id:"minecraft:ender_eye"},Glowing:1b}

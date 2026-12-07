@@ -4,7 +4,7 @@
 
 
 # Check if this entity is untargetable
-execute as @s[tag=spellcrafter.untargetable] run return 0
+execute unless entity @s[type=!#spellcrafter:untargetable,tag=!spellcrafter.untargetable,tag=!spellcrafter.spectator] run return 0
 
 
 # Check if this entity is the caster

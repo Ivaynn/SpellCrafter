@@ -14,7 +14,7 @@ execute unless score $rem spellcrafter.tmp matches 0 run return 0
 # Look at the nearest target
 scoreboard players operation $id spellcrafter.tmp = @s spellcrafter.id
 scoreboard players set $has_target spellcrafter.tmp 0
-execute at @s anchored feet positioned ~ ~0.75 ~ store result score $has_target spellcrafter.tmp facing entity @e[limit=1,sort=nearest,distance=1..30,type=!#spellcrafter:untargetable,tag=!spellcrafter.untargetable,tag=!spellcrafter.spectator,type=#spellcrafter:caster,tag=spellcrafter.caster,predicate=!spellcrafter:match_id] eyes run rotate @s ~ ~
+execute at @s anchored feet positioned ~ ~0.75 ~ store result score $has_target spellcrafter.tmp facing entity @e[limit=1,sort=nearest,distance=1..30,type=#spellcrafter:caster,type=!#spellcrafter:untargetable,tag=spellcrafter.caster,tag=!spellcrafter.untargetable,tag=!spellcrafter.spectator,predicate=!spellcrafter:match_id] eyes run rotate @s ~ ~
 
 
 # If no target, stop movement

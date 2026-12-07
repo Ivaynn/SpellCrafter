@@ -9,7 +9,7 @@ execute if block ~ ~1.5 ~ #spellcrafter:anti_magic run return fail
 
 # Teleport caster to this position
 scoreboard players operation $id spellcrafter.tmp = @s spellcrafter.id
-execute as @e[limit=1,type=#spellcrafter:caster,tag=spellcrafter.caster,predicate=spellcrafter:match_id] positioned ^ ^ ^-1 run function spellcrafter:spells/teleport/as_caster
+execute as @e[limit=1,type=#spellcrafter:caster,tag=spellcrafter.caster,tag=!spellcrafter.spectator,predicate=spellcrafter:match_id] positioned ^ ^ ^-1 run function spellcrafter:spells/teleport/as_caster
 
 
 # Effects

@@ -3,7 +3,7 @@
 
 # Check if entity is alive (the advancement can trigger if the player is dead. yes, really)
 tag @s add spellcrafter.tmp
-tag @e[type=#spellcrafter:caster,distance=..0.001,tag=spellcrafter.tmp] remove spellcrafter.tmp
+tag @e[distance=..0.001,tag=spellcrafter.tmp] remove spellcrafter.tmp
 execute as @s[tag=spellcrafter.tmp] run return run tag @s remove spellcrafter.tmp
 
 

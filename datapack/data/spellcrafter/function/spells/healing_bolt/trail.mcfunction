@@ -9,4 +9,4 @@ execute positioned ~-0.5 ~-0.5 ~-0.5 as @e[dx=0,dy=0,dz=0,type=!#minecraft:undea
 
 # Hurt undead targets
 scoreboard players set $damage spellcrafter.tmp 4
-execute positioned ~-0.5 ~-0.5 ~-0.5 as @e[dx=0,dy=0,dz=0,type=#minecraft:undead,type=!#spellcrafter:untargetable,tag=!spellcrafter.untargetable,tag=!spellcrafter.spectator] unless score @s spellcrafter.damage matches 1.. run function spellcrafter:damage/from_projectile
+execute positioned ~-0.5 ~-0.5 ~-0.5 as @e[dx=0,dy=0,dz=0,type=#minecraft:undead,type=!#spellcrafter:untargetable,tag=!spellcrafter.untargetable] unless score @s spellcrafter.damage matches 1.. run function spellcrafter:damage/from_projectile

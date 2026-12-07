@@ -3,7 +3,7 @@
 
 # Get id of the nearest caster
 scoreboard players set $transfer.id spellcrafter.tmp 0
-scoreboard players operation $transfer.id spellcrafter.tmp = @e[limit=1,distance=0.1..5,sort=nearest,type=#spellcrafter:caster,tag=spellcrafter.caster,type=!#spellcrafter:untargetable,tag=!spellcrafter.untargetable,tag=!spellcrafter.spectator,predicate=!spellcrafter:match_id] spellcrafter.id
+scoreboard players operation $transfer.id spellcrafter.tmp = @e[limit=1,distance=0.1..5,sort=nearest,type=#spellcrafter:caster,type=!#spellcrafter:untargetable,tag=spellcrafter.caster,tag=!spellcrafter.untargetable,tag=!spellcrafter.spectator,predicate=!spellcrafter:match_id] spellcrafter.id
 
 
 # If no caster is found, stop here

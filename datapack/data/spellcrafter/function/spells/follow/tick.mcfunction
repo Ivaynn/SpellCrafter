@@ -3,7 +3,7 @@
 
 # Get rotation while facing the caster
 scoreboard players operation $id spellcrafter.tmp = @s spellcrafter.id
-execute store result score $spell.follow spellcrafter.tmp run tp @s ~ ~-0.75 ~ facing entity @e[limit=1,distance=0.1..15,sort=nearest,type=#spellcrafter:caster,tag=spellcrafter.caster,predicate=spellcrafter:match_id,tag=!spellcrafter.spectator] feet
+execute store result score $spell.follow spellcrafter.tmp run tp @s ~ ~-0.75 ~ facing entity @e[limit=1,distance=0.1..15,sort=nearest,type=#spellcrafter:caster,tag=spellcrafter.caster,tag=!spellcrafter.spectator,predicate=spellcrafter:match_id] feet
 
 
 # If no target was found, stop here
@@ -11,7 +11,7 @@ execute if score $spell.follow spellcrafter.tmp matches 0 run return 0
 
 
 # Avoid hitting the caster
-execute if entity @n[distance=..4,sort=nearest,type=#spellcrafter:caster,tag=spellcrafter.caster,predicate=spellcrafter:match_id,tag=!spellcrafter.spectator] at @s run tp @s ~ ~ ~ ~90 ~
+execute if entity @n[distance=..4,type=#spellcrafter:caster,tag=spellcrafter.caster,tag=!spellcrafter.spectator,predicate=spellcrafter:match_id] at @s run tp @s ~ ~ ~ ~90 ~
 
 
 # Negative speed

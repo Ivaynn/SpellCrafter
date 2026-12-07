@@ -22,7 +22,7 @@ execute store result score $x0 spellcrafter.tmp run data get entity @s Pos[0] 10
 execute store result score $y0 spellcrafter.tmp run data get entity @s Pos[1] 10
 execute store result score $z0 spellcrafter.tmp run data get entity @s Pos[2] 10
 
-execute rotated as @e[limit=1,type=#spellcrafter:caster,tag=spellcrafter.caster,predicate=spellcrafter:match_id] run tp @s ^ ^ ^1
+execute rotated as @e[limit=1,type=#spellcrafter:caster,tag=spellcrafter.caster,tag=!spellcrafter.spectator,predicate=spellcrafter:match_id] run tp @s ^ ^ ^1
 
 execute store result score $x1 spellcrafter.tmp run data get entity @s Pos[0] 10
 execute store result score $y1 spellcrafter.tmp run data get entity @s Pos[1] 10

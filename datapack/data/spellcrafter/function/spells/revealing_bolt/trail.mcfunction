@@ -3,7 +3,7 @@
 
 # Glowing
 scoreboard players operation $id spellcrafter.tmp = @s spellcrafter.id
-effect give @e[distance=..5,type=!#spellcrafter:untargetable,tag=!spellcrafter.untargetable,predicate=!spellcrafter:match_id] minecraft:glowing 5 0 false
+effect give @e[distance=..5,type=!#spellcrafter:untargetable,tag=!spellcrafter.untargetable,tag=!spellcrafter.spectator,predicate=!spellcrafter:match_id] minecraft:glowing 5 0 false
 
 
 # Effects

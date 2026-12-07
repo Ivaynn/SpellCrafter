@@ -8,7 +8,7 @@ scoreboard players add @e[distance=..4,type=!#minecraft:undead,type=!#spellcraft
 
 # Hurt undead targets
 scoreboard players set $damage spellcrafter.tmp 4
-execute as @e[distance=..4,type=#minecraft:undead,type=!#spellcrafter:untargetable,tag=!spellcrafter.untargetable,tag=!spellcrafter.spectator] run function spellcrafter:damage/add
+execute as @e[distance=..4,type=#minecraft:undead,type=!#spellcrafter:untargetable,tag=!spellcrafter.untargetable] run function spellcrafter:damage/add
 schedule function spellcrafter:damage/scheduled 1t
 
 

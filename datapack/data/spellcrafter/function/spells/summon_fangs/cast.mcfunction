@@ -3,4 +3,4 @@
 
 
 # Summon entity
-execute at @e[distance=..5,sort=nearest,type=!#spellcrafter:untargetable,predicate=!spellcrafter:match_id,tag=!spellcrafter.untargetable,tag=!spellcrafter.spectator] run summon minecraft:evoker_fangs ~ ~ ~ {Tags:["spellcrafter.summon","smithed.entity","smithed.strict"]}
+execute at @e[distance=..5,sort=nearest,type=!#spellcrafter:untargetable,tag=!spellcrafter.untargetable,tag=!spellcrafter.spectator,predicate=!spellcrafter:match_id] run summon minecraft:evoker_fangs ~ ~ ~ {Tags:["spellcrafter.summon","smithed.entity","smithed.strict"]}
