@@ -13,7 +13,7 @@
     "modifier": [
         {
             "type": "minecraft:set_custom_data",
-            "tag": "{spellcrafter:{invalid:1b}}"
+            "tag": "{spellcrafter:{invalid:1b},smithed:{ignore:{everything:1b}}}"
         }
     ]
 }
