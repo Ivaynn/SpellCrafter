@@ -18,6 +18,7 @@ kill @s[type=!minecraft:player]
 
 # Destroy blocks
 execute unless score destructive_spells spellcrafter.options matches 1 run return 0
+execute if entity @e[distance=..4,tag=smithed.block,tag=!spellcrafter.block] run return 0
 
 fill ~2 ~1 ~1 ~-2 ~-1 ~-1 minecraft:air replace #spellcrafter:explode_large destroy
 fill ~1 ~2 ~1 ~-1 ~-2 ~-1 minecraft:air replace #spellcrafter:explode_large destroy

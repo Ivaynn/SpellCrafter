@@ -14,6 +14,7 @@ execute positioned ~ ~-0.75 ~ as @e[distance=..7,type=!#spellcrafter:untargetabl
 
 # Destroy blocks
 execute unless score destructive_spells spellcrafter.options matches 1 run return 0
+execute if entity @e[distance=..4,tag=smithed.block,tag=!spellcrafter.block] run return 0
 
 fill ~1.9 ~0.9 ~0.9 ~-1.9 ~-0.9 ~-0.9 minecraft:air replace #spellcrafter:explode_large destroy
 fill ~0.9 ~1.9 ~0.9 ~-0.9 ~-1.9 ~-0.9 minecraft:air replace #spellcrafter:explode_large destroy
