@@ -17,7 +17,8 @@
                 "minecraft:rarity": "rare",
                 "dyed_color": 6710886,
                 "equippable": {
-                    "slot": "head"
+                    "slot": "head",
+                    "equip_sound": "minecraft:item.armor.equip_generic"
                 },
                 "unbreakable": {},
                 "tooltip_display": {
