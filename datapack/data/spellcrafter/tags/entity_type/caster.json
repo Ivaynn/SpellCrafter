@@ -20,6 +20,7 @@
 
         "minecraft:zombie",
         "minecraft:husk",
-        "minecraft:drowned"
+        "minecraft:drowned",
+        "minecraft:frostbite"
     ]
 }
