@@ -19,7 +19,7 @@
                                         "spellcrafter.egg.trader"
                                     ]
                                 },
-                                "minecraft:custom_data": "{spellcrafter:{egg:\"trader\"}}",
+                                "minecraft:custom_data": "{spellcrafter:{egg:\"trader\"},smithed:{ignore:{functionality:1b,crafting:1b}}}",
                                 "minecraft:item_name": {
                                     "translate": "spellcrafter.entity.trader",
                                     "fallback": "Mystic Merchant"

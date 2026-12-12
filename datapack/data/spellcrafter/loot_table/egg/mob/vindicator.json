@@ -19,6 +19,7 @@
                                         "spellcrafter.egg.vindicator"
                                     ]
                                 },
+                                "minecraft:custom_data": "{smithed:{ignore:{functionality:1b,crafting:1b}}}",
                                 "minecraft:item_name": {
                                     "translate": "item.minecraft.vindicator_spawn_egg"
                                 },

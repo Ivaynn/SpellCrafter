@@ -19,6 +19,7 @@
                                         "spellcrafter.egg.wither_skeleton"
                                     ]
                                 },
+                                "minecraft:custom_data": "{smithed:{ignore:{functionality:1b,crafting:1b}}}",
                                 "minecraft:item_name": {
                                     "translate": "item.minecraft.wither_skeleton_spawn_egg"
                                 },

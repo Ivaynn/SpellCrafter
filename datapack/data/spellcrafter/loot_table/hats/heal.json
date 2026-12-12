@@ -31,7 +31,7 @@
         },
         {
             "type": "minecraft:set_custom_data",
-            "tag": "{spellcrafter:{hat:{valid:1b,type:7}}}"
+            "tag": "{spellcrafter:{hat:{valid:1b,type:7}},smithed:{ignore:{functionality:1b,crafting:1b}}}"
         },
         {
             "type": "minecraft:set_name",

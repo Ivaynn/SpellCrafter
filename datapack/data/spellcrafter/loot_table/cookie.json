@@ -51,7 +51,7 @@
                         "italic": false
                     }
                 ],
-                "custom_data": "{spellcrafter:{cookie:{valid:1b}}}"
+                "custom_data": "{spellcrafter:{cookie:{valid:1b}},smithed:{ignore:{functionality:1b,crafting:1b}}}"
             }
         }
     ]

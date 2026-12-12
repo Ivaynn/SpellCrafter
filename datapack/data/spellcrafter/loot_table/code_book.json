@@ -41,7 +41,7 @@
                         "italic": false
                     }
                 ],
-                "custom_data": "{spellcrafter:{book:{valid:1b}}}"
+                "custom_data": "{spellcrafter:{book:{valid:1b}},smithed:{ignore:{functionality:1b,crafting:1b}}}"
             }
         }
     ]

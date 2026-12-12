@@ -41,7 +41,7 @@
         },
         {
             "type": "minecraft:set_custom_data",
-            "tag": "{spellcrafter:{}}"
+            "tag": "{spellcrafter:{},smithed:{ignore:{functionality:1b,crafting:1b}}}"
         }
     ]
 }

@@ -1,14 +1,23 @@
 {
-    "type": "minecraft:copy_custom_data",
-    "source": {
-        "type": "minecraft:storage",
-        "source": "spellcrafter:tmp"
-    },
-    "ops": [
+    "type": "minecraft:sequence",
+    "functions": [
         {
-            "source": "wand",
-            "target": "spellcrafter.wand",
-            "op": "replace"
+            "type": "minecraft:copy_custom_data",
+            "source": {
+                "type": "minecraft:storage",
+                "source": "spellcrafter:tmp"
+            },
+            "ops": [
+                {
+                    "source": "wand",
+                    "target": "spellcrafter.wand",
+                    "op": "replace"
+                }
+            ]
+        },
+        {
+            "type": "minecraft:set_custom_data",
+            "tag": "{smithed:{ignore:{functionality:1b,crafting:1b}}}"
         }
     ]
 }

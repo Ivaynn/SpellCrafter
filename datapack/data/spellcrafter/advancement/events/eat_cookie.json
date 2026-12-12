@@ -5,14 +5,8 @@
             "conditions": {
                 "item": {
                     "items": "minecraft:cookie",
-                    "components": {
-                        "minecraft:custom_data": {
-                            "spellcrafter": {
-                                "cookie": {
-                                    "valid": true
-                                }
-                            }
-                        }
+                    "predicates": {
+                        "minecraft:custom_data": "{spellcrafter:{cookie:{valid:1b}}}"
                     }
                 }
             }

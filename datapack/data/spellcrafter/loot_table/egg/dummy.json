@@ -19,7 +19,7 @@
                                         "spellcrafter.egg.dummy"
                                     ]
                                 },
-                                "minecraft:custom_data": "{spellcrafter:{egg:\"dummy\"}}",
+                                "minecraft:custom_data": "{spellcrafter:{egg:\"dummy\"},smithed:{ignore:{functionality:1b,crafting:1b}}}",
                                 "minecraft:item_name": {
                                     "translate": "spellcrafter.entity.target_dummy",
                                     "fallback": "Target Dummy"

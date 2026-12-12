@@ -24,7 +24,7 @@
                     "spellcrafter.egg.table"
                 ]
             },
-            "minecraft:custom_data": "{spellcrafter:{egg:\"table\"}}",
+            "minecraft:custom_data": "{spellcrafter:{egg:\"table\"},smithed:{ignore:{functionality:1b,crafting:1b}}}",
             "minecraft:item_name": {
                 "translate": "spellcrafter.table.name",
                 "fallback": "Wand Editor"
