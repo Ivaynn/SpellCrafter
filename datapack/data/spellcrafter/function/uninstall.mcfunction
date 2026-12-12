@@ -9,6 +9,15 @@ data remove storage spellcrafter:tmp spell
 data remove storage spellcrafter:tmp rotation
 data remove storage spellcrafter:tmp time
 data remove storage spellcrafter:tmp tmp
+data remove storage spellcrafter:tmp trigger
+data remove storage spellcrafter:tmp summon
+data remove storage spellcrafter:tmp inf_save
+data remove storage spellcrafter:tmp mainhand
+data remove storage spellcrafter:tmp keep
+data remove storage spellcrafter:tmp dummy
+data remove storage spellcrafter:tmp attributes
+
+schedule clear spellcrafter:damage/scheduled
 
 scoreboard objectives remove SpellCrafter
 scoreboard objectives remove spellcrafter.id
@@ -37,6 +46,7 @@ scoreboard objectives remove spellcrafter.cache.slot
 scoreboard objectives remove spellcrafter.cache.cooldown
 scoreboard objectives remove spellcrafter.cache.drain
 scoreboard objectives remove spellcrafter.trader_timer
+scoreboard objectives remove spellcrafter.heal
 
 kill @e[tag=spellcrafter.table]
 kill @e[tag=spellcrafter.projectile]
@@ -47,3 +57,9 @@ kill @e[tag=spellcrafter.gen]
 kill @e[tag=spellcrafter.shop.trader]
 
 tag @e remove spellcrafter.caster
+tag @e remove spellcrafter.untargetable
+tag @e remove spellcrafter.inf_mana
+tag @e remove spellcrafter.no_cooldown
+tag @e remove spellcrafter.tmp
+tag @a remove spellcrafter.spectator
+tag @a remove spellcrafter.player.open_table
