@@ -258,6 +258,7 @@ Disables the collection advancements while enabled.
 - Each SpellCrafter version is made for a specific Minecraft version
 - Everything uses the `spellcrafter` namespace/prefix
 - This project follows [Smithed](https://docs.smithed.dev/) conventions
+- Block lists are generated using data from [PrismarineJS](https://github.com/PrismarineJS/minecraft-data)
 
 
 
