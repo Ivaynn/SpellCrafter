@@ -114,6 +114,10 @@ LOOT_TABLE = {
                 ],
                 "mode": "replace_all"
             }
+        },
+        {   # Smithed convention
+            "type": "minecraft:set_custom_data",
+            "tag": "{smithed:{ignore:{functionality:1b,crafting:1b}}}"
         }
     ]
 }
