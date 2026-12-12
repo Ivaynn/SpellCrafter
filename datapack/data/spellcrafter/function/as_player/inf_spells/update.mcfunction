@@ -2,8 +2,8 @@
 
 
 # Prevent lost items
-execute unless items entity @s inventory.8 minecraft:knowledge_book if items entity @s inventory.8 * run item replace entity @s player.cursor from entity @s inventory.8
-execute unless items entity @s inventory.26 minecraft:knowledge_book if items entity @s inventory.26 * run item replace entity @s player.cursor from entity @s inventory.26
+execute unless items entity @s inventory.8 minecraft:knowledge_book[minecraft:custom_data~{spellcrafter:{}}] if items entity @s inventory.8 * run item replace entity @s player.cursor from entity @s inventory.8
+execute unless items entity @s inventory.26 minecraft:knowledge_book[minecraft:custom_data~{spellcrafter:{}}] if items entity @s inventory.26 * run item replace entity @s player.cursor from entity @s inventory.26
 
 execute if score @s spellcrafter.inf_page matches 102..107 unless score $page_changed spellcrafter.tmp matches 1 unless items entity @s inventory.0 #spellcrafter:spell if items entity @s inventory.0 * run item replace entity @s player.cursor from entity @s inventory.0
 execute if score @s spellcrafter.inf_page matches 102..107 unless score $page_changed spellcrafter.tmp matches 1 unless items entity @s inventory.1 #spellcrafter:spell if items entity @s inventory.1 * run item replace entity @s player.cursor from entity @s inventory.1
@@ -51,16 +51,16 @@ execute if score @s spellcrafter.inf_page matches 108 run function spellcrafter:
 
 
 # Clear UI items
-execute if items entity @s player.cursor minecraft:knowledge_book run item replace entity @s player.cursor with minecraft:air
-execute if items entity @s hotbar.0 minecraft:knowledge_book run item replace entity @s hotbar.0 with minecraft:air
-execute if items entity @s hotbar.1 minecraft:knowledge_book run item replace entity @s hotbar.1 with minecraft:air
-execute if items entity @s hotbar.2 minecraft:knowledge_book run item replace entity @s hotbar.2 with minecraft:air
-execute if items entity @s hotbar.3 minecraft:knowledge_book run item replace entity @s hotbar.3 with minecraft:air
-execute if items entity @s hotbar.4 minecraft:knowledge_book run item replace entity @s hotbar.4 with minecraft:air
-execute if items entity @s hotbar.5 minecraft:knowledge_book run item replace entity @s hotbar.5 with minecraft:air
-execute if items entity @s hotbar.6 minecraft:knowledge_book run item replace entity @s hotbar.6 with minecraft:air
-execute if items entity @s hotbar.7 minecraft:knowledge_book run item replace entity @s hotbar.7 with minecraft:air
-execute if items entity @s hotbar.8 minecraft:knowledge_book run item replace entity @s hotbar.8 with minecraft:air
+execute if items entity @s player.cursor minecraft:knowledge_book[minecraft:custom_data~{spellcrafter:{}}] run item replace entity @s player.cursor with minecraft:air
+execute if items entity @s hotbar.0 minecraft:knowledge_book[minecraft:custom_data~{spellcrafter:{}}] run item replace entity @s hotbar.0 with minecraft:air
+execute if items entity @s hotbar.1 minecraft:knowledge_book[minecraft:custom_data~{spellcrafter:{}}] run item replace entity @s hotbar.1 with minecraft:air
+execute if items entity @s hotbar.2 minecraft:knowledge_book[minecraft:custom_data~{spellcrafter:{}}] run item replace entity @s hotbar.2 with minecraft:air
+execute if items entity @s hotbar.3 minecraft:knowledge_book[minecraft:custom_data~{spellcrafter:{}}] run item replace entity @s hotbar.3 with minecraft:air
+execute if items entity @s hotbar.4 minecraft:knowledge_book[minecraft:custom_data~{spellcrafter:{}}] run item replace entity @s hotbar.4 with minecraft:air
+execute if items entity @s hotbar.5 minecraft:knowledge_book[minecraft:custom_data~{spellcrafter:{}}] run item replace entity @s hotbar.5 with minecraft:air
+execute if items entity @s hotbar.6 minecraft:knowledge_book[minecraft:custom_data~{spellcrafter:{}}] run item replace entity @s hotbar.6 with minecraft:air
+execute if items entity @s hotbar.7 minecraft:knowledge_book[minecraft:custom_data~{spellcrafter:{}}] run item replace entity @s hotbar.7 with minecraft:air
+execute if items entity @s hotbar.8 minecraft:knowledge_book[minecraft:custom_data~{spellcrafter:{}}] run item replace entity @s hotbar.8 with minecraft:air
 
 
 # Resume event triggers
