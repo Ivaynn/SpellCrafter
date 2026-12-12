@@ -16,13 +16,17 @@ tellraw @s[tag=spellcrafter.caster] ["",{"text":" Spellcasting","color":"gray"},
 
 # Actionar → 0 1 2 3 ...
 tellraw @s ["",{"text":" Actionbar","color":"gray"},{"text":" → ","color":"#965ed6"},\
-    {text:"0","color":"white",click_event:{action:run_command,command:"trigger SpellCrafter set 10"},hover_event:{action:show_text,value:[{text:"disabled",color:"gray"}]}}, \
+    {text:"0","color":"white",click_event:{action:run_command,command:"trigger SpellCrafter set 10"},hover_event:{action:show_text,value:[{text:"hide",color:"gray"}]}}, \
     {text:" 1","color":"white",click_event:{action:run_command,command:"trigger SpellCrafter set 11"},hover_event:{action:show_text,value:[{text:"◆ 75",color:"aqua"},{text:"   ⌚ 3.65",color:"gray"}]}}, \
     {text:" 2","color":"white",click_event:{action:run_command,command:"trigger SpellCrafter set 12"},hover_event:{action:show_text,value:[{text:"◆ 75",color:"aqua"},{text:"   ⌚ 4",color:"gray"}]}}, \
     {text:" 3","color":"white",click_event:{action:run_command,command:"trigger SpellCrafter set 13"},hover_event:{action:show_text,value:[{text:"◆ 75/100",color:"aqua"},{text:"   ⌚ 3.65",color:"gray"}]}},\
     {text:" 4","color":"white",click_event:{action:run_command,command:"trigger SpellCrafter set 14"},hover_event:{action:show_text,value:[{text:"◆ 75/100",color:"aqua"},{text:"   ⌚ 4",color:"gray"}]}},\
     {text:" 5","color":"white",click_event:{action:run_command,command:"trigger SpellCrafter set 15"},hover_event:{action:show_text,value:[{text:"75 ▌▌▌▌▌▌▌",color:"aqua"},{text:"▌▌▌",color:"gray"},{text:" 3.65",color:"gray"}]}},\
     {text:" 6","color":"white",click_event:{action:run_command,command:"trigger SpellCrafter set 16"},hover_event:{action:show_text,value:[{text:"75 ▌▌▌▌▌▌▌",color:"aqua"},{text:"▌▌▌",color:"gray"},{text:" 4",color:"gray"}]}},\
+    {text:" 7","color":"white",click_event:{action:run_command,command:"trigger SpellCrafter set 17"},hover_event:{action:show_text,value:[{text:"◆ 75 (30)",color:"aqua"},{text:"   ⌚ 3.65",color:"gray"}]}},\
+    {text:" 8","color":"white",click_event:{action:run_command,command:"trigger SpellCrafter set 18"},hover_event:{action:show_text,value:[{text:"◆ 75 (30)",color:"aqua"},{text:"   ⌚ 4",color:"gray"}]}},\
+    {"text":" • ","color":"#965ed6"},\
+    {text:"⇄","color":"white",click_event:{action:run_command,command:"trigger SpellCrafter set 19"},hover_event:{action:show_text,value:[{text:"Toggle Always Show",color:"gray"}]}},\
 ]
 
 

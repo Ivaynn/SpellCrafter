@@ -9,6 +9,7 @@ scoreboard players operation $rem spellcrafter.tmp = $gametime spellcrafter.tmp
 scoreboard players operation $rem spellcrafter.tmp %= #100 spellcrafter.math
 execute if score $rem spellcrafter.tmp matches 0 run scoreboard players set @s spellcrafter.cache.cooldown -1
 execute if score $rem spellcrafter.tmp matches 0 run scoreboard players set @s spellcrafter.cache.drain -1
+execute if score $rem spellcrafter.tmp matches 0 run scoreboard players set @s spellcrafter.cache.wand_mana -1
 
 
 # Hats
@@ -28,6 +29,7 @@ scoreboard players operation $cache.slot spellcrafter.tmp = @s spellcrafter.cach
 execute if score $holding_wand spellcrafter.tmp matches 1 store result score @s spellcrafter.cache.slot run data get entity @s SelectedItemSlot
 execute unless score $cache.slot spellcrafter.tmp = @s spellcrafter.cache.slot run scoreboard players set @s spellcrafter.cache.cooldown -1
 execute unless score $cache.slot spellcrafter.tmp = @s spellcrafter.cache.slot run scoreboard players set @s spellcrafter.cache.drain -1
+execute unless score $cache.slot spellcrafter.tmp = @s spellcrafter.cache.slot run scoreboard players set @s spellcrafter.cache.wand_mana -1
 
 
 # Mana

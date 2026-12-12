@@ -11,6 +11,7 @@ execute store result score @s spellcrafter.hat run data get entity @s equipment.
 scoreboard players set @s spellcrafter.cache.cooldown -1
 scoreboard players set @s spellcrafter.cache.drain -1
 scoreboard players set @s spellcrafter.cache.slot -1
+scoreboard players set @s spellcrafter.cache.wand_mana -1
 
 
 # Infinite spells menu

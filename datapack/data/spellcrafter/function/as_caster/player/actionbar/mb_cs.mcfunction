@@ -1,11 +1,24 @@
 
+# Get mana in percentage: "mana_pc" -> [0,100]
+scoreboard players operation $actionbar.mana spellcrafter.tmp = @s spellcrafter.mana
+scoreboard players operation $actionbar.mana spellcrafter.tmp /= #10 spellcrafter.math
+
+scoreboard players operation $actionbar.max_mana spellcrafter.tmp = @s spellcrafter.max_mana
+scoreboard players operation $actionbar.max_mana spellcrafter.tmp /= #10 spellcrafter.math
+
 scoreboard players operation $actionbar.mana_pc spellcrafter.tmp = $actionbar.mana spellcrafter.tmp
 scoreboard players operation $actionbar.mana_pc spellcrafter.tmp *= #100 spellcrafter.math
 scoreboard players operation $actionbar.mana_pc spellcrafter.tmp /= $actionbar.max_mana spellcrafter.tmp
 
+
+# Get cooldown in seconds
+function spellcrafter:as_caster/player/actionbar/get_cooldown
+
 scoreboard players add $actionbar.cooldown spellcrafter.tmp 19
 scoreboard players operation $actionbar.cooldown spellcrafter.tmp /= #20 spellcrafter.math
 
+
+# Display
 execute if score $actionbar.mana_pc spellcrafter.tmp matches ..0005 run title @s actionbar ["",{score:{name:"$actionbar.mana",objective:"spellcrafter.tmp"},color:"aqua"}," ",{text:"",color:"aqua"},{text:"▌▌▌▌▌▌▌▌▌▌",color:"gray"}," ",{score:{name:"$actionbar.cooldown",objective:"spellcrafter.tmp"},color:"gray"}]
 execute if score $actionbar.mana_pc spellcrafter.tmp matches 06..15 run title @s actionbar ["",{score:{name:"$actionbar.mana",objective:"spellcrafter.tmp"},color:"aqua"}," ",{text:"▌",color:"aqua"},{text:"▌▌▌▌▌▌▌▌▌",color:"gray"}," ",{score:{name:"$actionbar.cooldown",objective:"spellcrafter.tmp"},color:"gray"}]
 execute if score $actionbar.mana_pc spellcrafter.tmp matches 16..25 run title @s actionbar ["",{score:{name:"$actionbar.mana",objective:"spellcrafter.tmp"},color:"aqua"}," ",{text:"▌▌",color:"aqua"},{text:"▌▌▌▌▌▌▌▌",color:"gray"}," ",{score:{name:"$actionbar.cooldown",objective:"spellcrafter.tmp"},color:"gray"}]

@@ -45,6 +45,7 @@ scoreboard objectives remove spellcrafter.hat
 scoreboard objectives remove spellcrafter.cache.slot
 scoreboard objectives remove spellcrafter.cache.cooldown
 scoreboard objectives remove spellcrafter.cache.drain
+scoreboard objectives remove spellcrafter.cache.wand_mana
 scoreboard objectives remove spellcrafter.trader_timer
 scoreboard objectives remove spellcrafter.heal
 
