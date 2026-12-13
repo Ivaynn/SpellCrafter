@@ -19,3 +19,7 @@ execute as @e[type=minecraft:marker,tag=spellcrafter.egg] at @s run function spe
 
 # Projectile cap
 execute if score $projectile_count spellcrafter.tmp > projectile_cap spellcrafter.options run function spellcrafter:clear_projectiles
+
+
+# Convert vanilla entities
+execute if score caster_convert spellcrafter.options matches 1..3 run function spellcrafter:as_caster/nonplayer/convert/tick

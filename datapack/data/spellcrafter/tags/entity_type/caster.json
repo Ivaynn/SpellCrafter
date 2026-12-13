@@ -3,24 +3,10 @@
         "minecraft:player",
         "minecraft:allay",
 
-        "minecraft:wither_skeleton",
-        "minecraft:piglin_brute",
-        "minecraft:illusioner",
-
-        "minecraft:piglin",
-        "minecraft:vindicator",
-
-        "minecraft:skeleton",
-        "minecraft:stray",
-        "minecraft:bogged",
-        "minecraft:parched",
-
-        "minecraft:zombie_villager",
-        "minecraft:zombified_piglin",
-
-        "minecraft:zombie",
-        "minecraft:husk",
-        "minecraft:drowned",
-        "minecraft:frostbite"
+        "#spellcrafter:caster_tier/tier_1",
+        "#spellcrafter:caster_tier/tier_2",
+        "#spellcrafter:caster_tier/tier_3",
+        "#spellcrafter:caster_tier/tier_4",
+        "#spellcrafter:caster_tier/tier_5"
     ]
 }

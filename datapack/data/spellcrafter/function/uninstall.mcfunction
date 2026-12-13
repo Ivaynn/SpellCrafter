@@ -64,3 +64,8 @@ tag @e remove spellcrafter.no_cooldown
 tag @e remove spellcrafter.tmp
 tag @a remove spellcrafter.spectator
 tag @a remove spellcrafter.player.open_table
+
+execute as @e[tag=spellcrafter.modified_mob] if data entity @s attributes[{modifiers:[{id:"spellcrafter:caster_health"}]}] run tag @s remove smithed.entity
+execute as @e[tag=spellcrafter.modified_mob] run attribute @s minecraft:max_health modifier remove spellcrafter:caster_health
+execute as @e[tag=spellcrafter.modified_mob] run attribute @s minecraft:follow_range modifier remove spellcrafter:caster_range
+tag @e remove spellcrafter.modified_mob
