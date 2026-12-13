@@ -127,6 +127,21 @@ You can use advancements to track your progress! Find new spells to expand your 
 
 <br>
 
+## Mana Cookies
+
+When you start making more complicated wands, you'll quickly run out of mana. To fix this, you'll need some cookies! You can buy them from a Mystic Merchant or craft them with the recipe below:
+
+
+| Mana Cookie Recipe | Items |
+| -- | -- |
+| ![Recipe](./docs/img/recipe_cookie.png) | 2 Wheat <br/> 1 Cocoa Beans <br/> 1 Diamond <br/> 1 XP Bottle
+
+
+
+
+
+<br>
+
 ## Target Dummy
 
 Target dummies can be used to test your wands. They display the damage taken and they can even use a wand if you give them one. To remove the dummy, give it an egg or another target dummy's spawn egg.
@@ -181,7 +196,7 @@ Use `/loot give @s loot <name>` to get these:
 | --- | --- |
 | `spellcrafter:wand` | The Base Wand |
 | `spellcrafter:spells/...` | Any Spell |
-| `spellcrafter:cookie` | A Cookie that increases your mana |
+| `spellcrafter:cookie` | Mana Cookie |
 | `spellcrafter:hats/...` | Wizard Hats |
 | `spellcrafter:egg/dummy` | Target Dummy (Spawn Egg) |
 | `spellcrafter:egg/trader` | Mystic Merchant (Spawn Egg) |

@@ -34,6 +34,14 @@
                 },
                 "minecraft:lore": [
                     {
+                        "text": "SpellCrafter",
+                        "color": "light_purple",
+                        "italic": false
+                    },
+                    {
+                        "text": ""
+                    },
+                    {
                         "translate": "spellcrafter.item.cookie.description.1",
                         "fallback": "Permanently increases",
                         "color": "gray",
