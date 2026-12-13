@@ -22,7 +22,7 @@ SpellCrafter is a Minecraft data pack that adds over 100 unique spells you can c
   <a href="https://www.youtube.com/watch?v=tMNynL_ZzsY">YouTube</a>
 </h3>
 
-Using the resource pack isn't required, but it's highly recommended. You can find it in the [Releases Page](https://github.com/Ivaynn/SpellCrafter/releases) or in the Modrinth and PlanetMinecraft links above.
+Using the resource pack isn't required, but it's highly recommended. You can find it in the [Releases Page](https://github.com/Ivaynn/SpellCrafter/releases) or in the project pages in the links above.
 
 
 <br>
@@ -47,36 +47,25 @@ Using the resource pack isn't required, but it's highly recommended. You can fin
 
 
 
-### 1. Find or spawn a Mystic Merchant
+### 1. Find or buy wands and spells
 
-These traders can spawn naturally, or you can spawn one:
+There are two ways of obtaining wands and spells:
 
-```
-/loot give @s loot spellcrafter:egg/trader
-```
+- You can buy them from Mystic Merchants, which spawn with a unique selection of spells and wands
 
-
-
-### 2. Buy a wand and some spells
-
-Each trader offers a unique, randomly generated selection of spells and wands.
-![Trader](./docs/img/trader.png)
+- Certain mobs can spawn holding a wand with spells. They can use it to attack you and drop it when they die
 
 
 
-### 3. Craft and place a Wand Editor
+### 2. Craft and place a Wand Editor
 
 | Wand Editor Recipe | Items |
 | -- | -- |
 | ![Recipe](./docs/img/recipe_table.png) | 4 Obsidian <br/> 2 Amethyst Shards <br/> 1 Book
 
-```
-/loot give @s loot spellcrafter:egg/table
-```
 
 
-
-### 4. Open the editor while holding your wand
+### 3. Open the editor while holding your wand
 
 Here, you can edit the spells of your wand. Put spells in this menu to add them to your wand.
 
@@ -84,7 +73,7 @@ Here, you can edit the spells of your wand. Put spells in this menu to add them 
 
 
 
-### 5. Save and shoot your wand
+### 4. Save and shoot your wand
 
 Exit the Wand Editor to save the spells to your wand. You can check the item's description to see the spell list, mana cost, cooldown and available slots.
 
@@ -149,10 +138,6 @@ Target dummies can be used to test your wands. They display the damage taken and
 | -- | -- |
 | ![Recipe](./docs/img/recipe_dummy.png) | 8 Diamonds <br/> 1 Egg
 
-```
-/loot give @s loot spellcrafter:egg/dummy
-```
-
 
 
 
@@ -165,31 +150,7 @@ This wandering trader spawns wearing a magical hat. Their random spawns are link
 
 They sell a random selection of spells and a few wands that already have some spells in them. They can also sell their hat and mana cookies, used to permanently increase the player's mana.
 
-Mystic Merchants can be spawned with their egg (only obtainable with commands):
-
-```
-/loot give @s loot spellcrafter:egg/trader
-```
-
-
-
-
-
-<br>
-
-## Enemies
-
-Most human-shaped mobs can also be spawned holding a randomly generated wand.
-
-```
-/loot give @s loot spellcrafter:egg/mob/husk
-/loot give @s loot spellcrafter:egg/mob/zombie_villager
-/loot give @s loot spellcrafter:egg/mob/stray
-/loot give @s loot spellcrafter:egg/mob/vindicator
-/loot give @s loot spellcrafter:egg/mob/wither_skeleton
-```
-
-These enemies always drop their wand when killed. Each mob type has a fixed "Tier" which controls their mana and how strong their spells and wands can be.
+![Trader](./docs/img/trader.png)
 
 
 
@@ -201,7 +162,6 @@ These enemies always drop their wand when killed. Each mob type has a fixed "Tie
 
 Use `/function <name>` to run these:
 
-
 | Name | Description |
 | --- | --- |
 | `spellcrafter:admin/options` | An interactive options menu, used to toggle certain features |
@@ -210,6 +170,30 @@ Use `/function <name>` to run these:
 | `spellcrafter:admin/clear_cooldowns` | Clear wand item cooldowns for all wands in your inventory |
 | `spellcrafter:admin/untargetable` | Become untargetable by spells (toggle) |
 | `spellcrafter:admin/spells_menu` | Replaces your inventory with a custom menu (toggle) |
+
+
+
+### Custom Items
+
+Use `/loot give @s loot <name>` to get these:
+
+| Name | Description |
+| --- | --- |
+| `spellcrafter:wand` | The Base Wand |
+| `spellcrafter:spells/...` | Any Spell |
+| `spellcrafter:cookie` | A Cookie that increases your mana |
+| `spellcrafter:hats/...` | Wizard Hats |
+| `spellcrafter:egg/dummy` | Target Dummy (Spawn Egg) |
+| `spellcrafter:egg/trader` | Mystic Merchant (Spawn Egg) |
+| `spellcrafter:egg/table` | Wand Editor (Spawn Egg) |
+| `spellcrafter:code_book` | Import Wand Book: see below |
+
+
+
+### Importing wands with their code
+1. `/loot give @s loot spellcrafter:code_book`
+2. Paste your wand code in the first page of the book
+3. Open a **Wand Editor** table while holding it
 
 
 
