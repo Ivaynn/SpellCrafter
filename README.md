@@ -15,9 +15,10 @@ SpellCrafter is a Minecraft data pack that adds over 100 unique spells you can c
 
 
 <h3 align="center">
-  <a href="https://discord.gg/QAtc7ZgPxS">Discord</a> | 
-  <a href="https://www.planetminecraft.com/data-pack/spellcrafter/">PlanetMinecraft</a> |
-  <a href="https://modrinth.com/project/spellcrafter">Modrinth</a> |
+  <a href="https://discord.gg/QAtc7ZgPxS">Discord</a> •
+  <a href="https://www.planetminecraft.com/data-pack/spellcrafter/">PlanetMinecraft</a> •
+  <a href="https://modrinth.com/project/spellcrafter">Modrinth</a> •
+  <a href="https://smithed.net/packs/spellcrafter">Smithed</a> •
   <a href="https://www.youtube.com/watch?v=tMNynL_ZzsY">YouTube</a>
 </h3>
 
@@ -97,28 +98,28 @@ Exit the Wand Editor to save the spells to your wand. You can check the item's d
 
 ## Spells
 
+Check the full list of spells in the [Project Page](https://ivaynn.github.io/SpellCrafter/)
 
-**→** | Projectile
+
+**→** Projectile
 \
 Spells that shoot a projectile. They usually travel in a straight line and deal damage when they hit something, but this can be modified by other spells. The spell list continues where the projectile ends.
 
 
-**⛶** | Modifier
+**⛶** Modifier
 \
 Spells that modify a projectile. These can be stacked and completely change how the projectile behaves. They can change its damage, range, speed, trajectory, appearance, ...
 
 
-**✦** | Instant
+**✦** Instant
 \
 Spells that get cast instantly and cannot be modified. These can summon entities, protect you, create explosions, teleport entities, create shields, affect nearby projectiles, ...
 
 
-**⚝** | Special
+**⚝** Special
 \
 Spells that affect the wand in unique ways and don't fit any of the other categories. These can modify the wand properties, change spell order, copy other spells, ...
 
-
-A complete list of spells is available at https://ivaynn.github.io/SpellCrafter.
 
 
 
@@ -198,53 +199,17 @@ These enemies always drop their wand when killed. Each mob type has a fixed "Tie
 
 ## Admin Tools
 
-### Datapack Options
-An interactive options menu, used to toggle certain features.
-```
-/function spellcrafter:admin/options
-```
+Use `/function <name>` to run these:
 
 
-
-### Infinite Mana
-Disable mana restrictions when casting a spell (toggle).
-```
-/function spellcrafter:admin/infinite_mana
-```
-
-
-
-### No Cooldown
-Disable cooldown restrictions when casting a spell (toggle).
-```
-/function spellcrafter:admin/no_cooldown
-```
-
-
-
-### Clear Cooldowns
-Clear wand item cooldowns for all wands in your inventory.
-```
-/function spellcrafter:admin/clear_cooldowns
-```
-
-
-
-### Untargetable
-Become untargetable by spells (toggle).
-```
-/function spellcrafter:admin/untargetable
-```
-
-
-
-### Spells Menu
-Replaces your inventory with a menu containing all spells and a wand builder (toggle).
-
-```
-/function spellcrafter:admin/spells_menu
-```
-Disables the collection advancements while enabled.
+| Name | Description |
+| --- | --- |
+| `spellcrafter:admin/options` | An interactive options menu, used to toggle certain features |
+| `spellcrafter:admin/infinite_mana` | Disable mana restrictions when casting a spell (toggle) |
+| `spellcrafter:admin/no_cooldown` | Disable cooldown restrictions when casting a spell (toggle) |
+| `spellcrafter:admin/clear_cooldowns` | Clear wand item cooldowns for all wands in your inventory |
+| `spellcrafter:admin/untargetable` | Become untargetable by spells (toggle) |
+| `spellcrafter:admin/spells_menu` | Replaces your inventory with a custom menu (toggle) |
 
 
 
