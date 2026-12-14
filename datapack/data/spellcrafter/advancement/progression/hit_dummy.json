@@ -1,0 +1,44 @@
+{
+    "display": {
+        "icon": {
+            "id": "minecraft:allay_spawn_egg",
+            "components": {
+                "minecraft:enchantment_glint_override": true
+            }
+        },
+        "title": {
+            "translate": "spellcrafter.advancement.progression.hit_dummy.title",
+            "fallback": "Practice Makes Perfect"
+        },
+        "description": [
+            {
+                "translate": "spellcrafter.advancement.progression.hit_dummy.description",
+                "fallback": "Damage a Target Dummy"
+            }
+        ],
+        "frame": "task",
+        "show_toast": true,
+        "announce_to_chat": true,
+        "hidden": false
+    },
+    "parent": "spellcrafter:progression/root",
+    "criteria": {
+        "requirement": {
+            "trigger": "minecraft:player_hurt_entity",
+            "conditions": {
+                "entity": {
+                    "type": "minecraft:entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "minecraft:entity_type": "minecraft:allay",
+                        "minecraft:entity_tags": {
+                            "all_of": [
+                                "spellcrafter.target_dummy"
+                            ]
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

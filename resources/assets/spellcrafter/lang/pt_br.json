@@ -39,11 +39,11 @@
     "spellcrafter.hat.stealth.description.1": "Um chapéu misterioso que torna",
     "spellcrafter.hat.stealth.description.2": "seu usuário completamente invisível",
 
-    "spellcrafter.advancement.root": "Sua coleção",
-    "spellcrafter.advancement.projectile": "Feitiços que disparam projéteis",
-    "spellcrafter.advancement.modifier": "Feitiços que modificam o próximo projétil",
-    "spellcrafter.advancement.instant": "Feitiços de conjuração instantânea",
-    "spellcrafter.advancement.special": "Feitiços com efeitos únicos",
+    "spellcrafter.advancement.spells.root.description": "Sua coleção",
+    "spellcrafter.advancement.spells.projectile": "Feitiços que disparam projéteis",
+    "spellcrafter.advancement.spells.modifier": "Feitiços que modificam o próximo projétil",
+    "spellcrafter.advancement.spells.instant": "Feitiços de conjuração instantânea",
+    "spellcrafter.advancement.spells.special": "Feitiços com efeitos únicos",
 
     "spellcrafter.table.name": "Editor de Varinhas",
     "spellcrafter.table.description": "...",

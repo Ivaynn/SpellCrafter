@@ -1,0 +1,33 @@
+{
+    "display": {
+        "icon": {
+            "id": "minecraft:endermite_spawn_egg",
+            "components": {
+                "minecraft:enchantment_glint_override": true
+            }
+        },
+        "title": {
+            "translate": "spellcrafter.advancement.progression.craft_table.title",
+            "fallback": "Tinkerer"
+        },
+        "description": [
+            {
+                "translate": "spellcrafter.advancement.progression.craft_table.description",
+                "fallback": "Make a Wand Editor"
+            }
+        ],
+        "frame": "task",
+        "show_toast": true,
+        "announce_to_chat": true,
+        "hidden": false
+    },
+    "parent": "spellcrafter:progression/root",
+    "criteria": {
+        "requirement": {
+            "trigger": "minecraft:recipe_crafted",
+            "conditions": {
+                "recipes": "spellcrafter:table"
+            }
+        }
+    }
+}

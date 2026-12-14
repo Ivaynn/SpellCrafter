@@ -54,6 +54,10 @@ execute as @s[tag=!spellcrafter.inf_mana] if score @s spellcrafter.mana < $mana 
 scoreboard players operation @s[tag=!spellcrafter.inf_mana] spellcrafter.mana -= $mana spellcrafter.tmp
 
 
+# Advancement
+advancement grant @s[type=minecraft:player] only spellcrafter:progression/use_wand
+
+
 # Create a projectile with the spell data
 data modify storage spellcrafter:tmp wand set from storage spellcrafter:tmp mainhand.components."minecraft:custom_data".spellcrafter.wand
 scoreboard players set $new_cast spellcrafter.tmp 1

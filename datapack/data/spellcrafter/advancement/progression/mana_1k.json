@@ -1,0 +1,30 @@
+{
+    "display": {
+        "icon": {
+            "id": "minecraft:cookie",
+            "components": {
+                "minecraft:enchantment_glint_override": true
+            }
+        },
+        "title": {
+            "translate": "spellcrafter.advancement.progression.mana_1k.title",
+            "fallback": "Deep Reserves"
+        },
+        "description": [
+            {
+                "translate": "spellcrafter.advancement.progression.mana_1k.description",
+                "fallback": "Reach 1000 max mana"
+            }
+        ],
+        "frame": "goal",
+        "show_toast": true,
+        "announce_to_chat": true,
+        "hidden": false
+    },
+    "parent": "spellcrafter:progression/eat_cookie",
+    "criteria": {
+        "requirement": {
+            "trigger": "minecraft:impossible"
+        }
+    }
+}

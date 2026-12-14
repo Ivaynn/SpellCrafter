@@ -9,3 +9,10 @@ scoreboard players add @s spellcrafter.mana_reg 1
 # There needs to be a limit somewhere, and this is very unlikely to ever be reached
 execute if score @s spellcrafter.max_mana matches 1000000.. run scoreboard players set @s spellcrafter.max_mana 1000000
 execute if score @s spellcrafter.mana_reg matches 2000.. run scoreboard players set @s spellcrafter.mana_reg 2000
+
+
+# Advancements
+advancement grant @s only spellcrafter:progression/eat_cookie
+execute if score @s spellcrafter.max_mana matches 10000.. run advancement grant @s only spellcrafter:progression/mana_1k
+execute if score @s spellcrafter.max_mana matches 90000.. run advancement grant @s only spellcrafter:progression/power_level
+execute if score @s spellcrafter.max_mana matches 1000000.. run advancement grant @s only spellcrafter:progression/max_mana
