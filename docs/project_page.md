@@ -92,7 +92,7 @@ Spells that affect the wand in unique ways and don't fit any of the other catego
 
 ## Advancements
 
-You can use advancements to track your progress! Find new spells to expand your collection:
+There are two advancement pages. The first is for progression, similar to vanilla Minecraft advancements, and the second tracks which spells you have found:
 
 ![Advancements](https://raw.githubusercontent.com/Ivaynn/SpellCrafter/refs/heads/main/docs/img/advancements.png)
 
