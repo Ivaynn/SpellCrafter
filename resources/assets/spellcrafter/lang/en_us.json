@@ -94,7 +94,7 @@
     "spellcrafter.options.caster_convert.description": "How often vanilla mobs\nbecome spellcasters",
     "spellcrafter.options.caster_convert.disabled": "never",
     "spellcrafter.options.caster_convert.low": "rare",
-    "spellcrafter.options.caster_convert.medium": "regularly",
+    "spellcrafter.options.caster_convert.medium": "frequent",
     "spellcrafter.options.caster_convert.high": "always",
     "spellcrafter.entity.target_dummy": "Target Dummy",
     "spellcrafter.entity.trader": "Mystic Merchant",
