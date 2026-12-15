@@ -1,6 +1,6 @@
 #> as target (any entity)
 # score "$id spellcrafter.tmp" must have the caster's id
-# score "$damage spellcrafter.tmp" must have the damage to deal (up to 100)
+# score "$damage spellcrafter.tmp" must have the damage to deal
 
 
 # Check if this entity is untargetable

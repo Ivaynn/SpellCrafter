@@ -21,18 +21,28 @@ execute unless score @s spellcrafter.damage_src matches 1.. run scoreboard playe
 
 
 # Damage entity
-execute if score @s spellcrafter.damage matches 101.. run scoreboard players set @s spellcrafter.damage 100
+execute if score @s spellcrafter.damage matches 1001.. run scoreboard players set @s spellcrafter.damage 1000
 
-execute if score @s spellcrafter.damage matches 1..10 run function spellcrafter:damage/d10
-execute if score @s spellcrafter.damage matches 11..20 run function spellcrafter:damage/d20
-execute if score @s spellcrafter.damage matches 21..30 run function spellcrafter:damage/d30
-execute if score @s spellcrafter.damage matches 31..40 run function spellcrafter:damage/d40
-execute if score @s spellcrafter.damage matches 41..50 run function spellcrafter:damage/d50
-execute if score @s spellcrafter.damage matches 51..60 run function spellcrafter:damage/d60
-execute if score @s spellcrafter.damage matches 61..70 run function spellcrafter:damage/d70
-execute if score @s spellcrafter.damage matches 71..80 run function spellcrafter:damage/d80
-execute if score @s spellcrafter.damage matches 81..90 run function spellcrafter:damage/d90
-execute if score @s spellcrafter.damage matches 91..100 run function spellcrafter:damage/d100
+execute if score @s spellcrafter.damage matches 1..10 run function spellcrafter:damage/lookup/d10
+execute if score @s spellcrafter.damage matches 11..20 run function spellcrafter:damage/lookup/d20
+execute if score @s spellcrafter.damage matches 21..30 run function spellcrafter:damage/lookup/d30
+execute if score @s spellcrafter.damage matches 31..40 run function spellcrafter:damage/lookup/d40
+execute if score @s spellcrafter.damage matches 41..50 run function spellcrafter:damage/lookup/d50
+execute if score @s spellcrafter.damage matches 51..60 run function spellcrafter:damage/lookup/d60
+execute if score @s spellcrafter.damage matches 61..70 run function spellcrafter:damage/lookup/d70
+execute if score @s spellcrafter.damage matches 71..80 run function spellcrafter:damage/lookup/d80
+execute if score @s spellcrafter.damage matches 81..90 run function spellcrafter:damage/lookup/d90
+execute if score @s spellcrafter.damage matches 91..100 run function spellcrafter:damage/lookup/d100
+
+execute if score @s spellcrafter.damage matches 101..200 run function spellcrafter:damage/lookup/d200
+execute if score @s spellcrafter.damage matches 201..300 run function spellcrafter:damage/lookup/d300
+execute if score @s spellcrafter.damage matches 301..400 run function spellcrafter:damage/lookup/d400
+execute if score @s spellcrafter.damage matches 401..500 run function spellcrafter:damage/lookup/d500
+execute if score @s spellcrafter.damage matches 501..600 run function spellcrafter:damage/lookup/d600
+execute if score @s spellcrafter.damage matches 601..700 run function spellcrafter:damage/lookup/d700
+execute if score @s spellcrafter.damage matches 701..800 run function spellcrafter:damage/lookup/d800
+execute if score @s spellcrafter.damage matches 801..900 run function spellcrafter:damage/lookup/d900
+execute if score @s spellcrafter.damage matches 901..1000 run function spellcrafter:damage/lookup/d1000
 
 scoreboard players set @s spellcrafter.damage 0
 scoreboard players set @s spellcrafter.damage_src 0
