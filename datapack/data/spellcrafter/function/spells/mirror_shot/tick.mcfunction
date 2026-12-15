@@ -29,6 +29,7 @@ scoreboard players operation @s spellcrafter.weight = $weight spellcrafter.tmp
 
 scoreboard players operation @s spellcrafter.age = @s spellcrafter.range
 scoreboard players operation @s spellcrafter.age *= #4 spellcrafter.math
+function spellcrafter:as_projectile/validate_stats
 
 
 # Effects

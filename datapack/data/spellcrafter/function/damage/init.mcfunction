@@ -20,9 +20,11 @@ scoreboard players operation $id spellcrafter.tmp = @s spellcrafter.damage_src
 execute unless score @s spellcrafter.damage_src matches 1.. run scoreboard players operation @s spellcrafter.damage_src = @s spellcrafter.id
 
 
-# Damage entity
+# Max damage. Advancement "spellcrafter:progression/damage_1k" depends on this limit
 execute if score @s spellcrafter.damage matches 1001.. run scoreboard players set @s spellcrafter.damage 1000
 
+
+# Damage with lookup table
 execute if score @s spellcrafter.damage matches 1..10 run function spellcrafter:damage/lookup/d10
 execute if score @s spellcrafter.damage matches 11..20 run function spellcrafter:damage/lookup/d20
 execute if score @s spellcrafter.damage matches 21..30 run function spellcrafter:damage/lookup/d30
@@ -44,5 +46,7 @@ execute if score @s spellcrafter.damage matches 701..800 run function spellcraft
 execute if score @s spellcrafter.damage matches 801..900 run function spellcrafter:damage/lookup/d900
 execute if score @s spellcrafter.damage matches 901..1000 run function spellcrafter:damage/lookup/d1000
 
+
+# Clear stored damage
 scoreboard players set @s spellcrafter.damage 0
 scoreboard players set @s spellcrafter.damage_src 0

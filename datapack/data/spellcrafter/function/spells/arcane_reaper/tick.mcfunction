@@ -29,6 +29,7 @@ scoreboard players operation $speed spellcrafter.tmp /= #2 spellcrafter.math
 execute if score $damage spellcrafter.tmp matches 1.. run scoreboard players operation @s spellcrafter.damage += $damage spellcrafter.tmp
 execute if score $age spellcrafter.tmp matches 1.. run scoreboard players operation @s spellcrafter.age += $age spellcrafter.tmp
 execute if score $speed spellcrafter.tmp matches 1.. run scoreboard players operation @s spellcrafter.speed += $speed spellcrafter.tmp
+function spellcrafter:as_projectile/validate_stats
 
 
 # Effects
