@@ -15,3 +15,7 @@ execute unless score $tmp.base_mana spellcrafter.tmp matches 0.. run scoreboard 
 execute store result storage spellcrafter:tmp wand.base_mana int 1 run scoreboard players get $tmp.base_mana spellcrafter.tmp
 scoreboard players remove $mana spellcrafter.tmp 10
 scoreboard players add $spell_cap spellcrafter.tmp 1
+
+
+# Advancement
+advancement grant @s only spellcrafter:progression/wand_upgrade

@@ -116,5 +116,13 @@ execute if score $table.warning spellcrafter.tmp matches 1 run tellraw @s ["",{t
 execute if score $table.warning spellcrafter.tmp matches 2 run tellraw @s ["",{text:"> ",color:"red", bold:true},{text:"Dropping items that couldn't be applied to the wand.",color:"gray"}]
 
 
+# Advancements
+execute store result score $wand_mod spellcrafter.tmp run data get storage spellcrafter:tmp wand.mod
+execute if score $wand_mod spellcrafter.tmp matches 1.. run advancement grant @s only spellcrafter:progression/wand_mod
+
+execute if score $spell_count spellcrafter.tmp matches 1.. if score $cooldown spellcrafter.tmp matches 0 run advancement grant @s only spellcrafter:progression/no_cooldown
+execute if score $spell_count spellcrafter.tmp matches 1.. if score $cooldown spellcrafter.tmp matches 0 if score $mana spellcrafter.tmp matches 0 run advancement grant @s only spellcrafter:progression/no_cooldown_no_mana
+
+
 # Success
 scoreboard players set $success spellcrafter.tmp 1
