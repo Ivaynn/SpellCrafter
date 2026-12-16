@@ -49,6 +49,9 @@ execute unless score @s spellcrafter.cooldown matches 1.. run scoreboard players
 # Spend mana or cancel if caster doesn't have enough mana
 execute store result score $mana spellcrafter.tmp run data get storage spellcrafter:tmp mainhand.components."minecraft:custom_data".spellcrafter.wand.mana
 scoreboard players operation $mana spellcrafter.tmp *= #10 spellcrafter.math
+execute unless score $mana spellcrafter.tmp matches 0..2147483646 run advancement grant @s[type=minecraft:player] only spellcrafter:progression/too_expensive
+execute if score $mana spellcrafter.tmp > @s spellcrafter.max_mana run advancement grant @s[type=minecraft:player,tag=!spellcrafter.inf_mana] only spellcrafter:progression/too_expensive
+
 execute unless score $mana spellcrafter.tmp matches 0..2147483646 run return run function spellcrafter:as_caster/use_fail_no_mana
 execute as @s[tag=!spellcrafter.inf_mana] if score @s spellcrafter.mana < $mana spellcrafter.tmp run return run function spellcrafter:as_caster/use_fail_no_mana
 scoreboard players operation @s[tag=!spellcrafter.inf_mana] spellcrafter.mana -= $mana spellcrafter.tmp
