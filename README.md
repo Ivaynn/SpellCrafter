@@ -4,7 +4,7 @@ SpellCrafter is a Minecraft data pack that adds over 100 unique spells you can c
 
 <br>
 
-> **Note** \
+> [!NOTE]
 > This project is currently in its alpha stage - you may encounter bugs and unbalanced features. You can contribute here (by creating an issue or pull request) or join the Discord server.
 
 <br>
