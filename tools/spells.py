@@ -64,7 +64,10 @@ ADVANCEMENT = {
                 ]
             }
         }
-    }
+    },
+    "rewards": {
+        "function": "spellcrafter:as_player/events/update_collection/init"
+    },
 }
 
 LOOT_TABLE = {
@@ -451,6 +454,13 @@ def main() -> None:
     for spell in spells:
         mcfunction += f'execute if score $spell spellcrafter.tmp matches {spell.id} run return run loot insert ~ ~ ~ loot spellcrafter:spells/{spell}\n'
     save_text(mcfunction, datapack_root / 'data/spellcrafter/function/as_table/open/loot_insert.mcfunction')
+
+    mcfunction = ''
+    for spell in spells:
+        mcfunction += f'execute as @s[advancements={{spellcrafter:spells/{spell.name}=true}}] run scoreboard players add $collection.{spell.type} spellcrafter.tmp 1\n'
+        if spell.tier == SpellTier.LEGENDARY:
+            mcfunction += f'execute as @s[advancements={{spellcrafter:spells/{spell.name}=true}}] run scoreboard players add $collection.tier_{spell.tier.value} spellcrafter.tmp 1\n'
+    save_text(mcfunction, datapack_root / 'data/spellcrafter/function/as_player/events/update_collection/table.mcfunction')
 
 
 

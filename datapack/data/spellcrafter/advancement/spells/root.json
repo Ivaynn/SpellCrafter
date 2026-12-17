@@ -37,7 +37,7 @@
                 },
                 "items": [
                     {
-                        "items": "minecraft:enchanted_book",
+                        "items": "#spellcrafter:spell",
                         "predicates": {
                             "minecraft:custom_data": "{spellcrafter:{spell:{valid:1b}}}"
                         }

@@ -1,0 +1,27 @@
+{
+    "display": {
+        "icon": {
+            "id": "minecraft:writable_book"
+        },
+        "title": {
+            "translate": "spellcrafter.advancement.progression.spells_75.title",
+            "fallback": "Great Mage"
+        },
+        "description": [
+            {
+                "translate": "spellcrafter.advancement.progression.spells_75.description",
+                "fallback": "Discover 75 spells"
+            }
+        ],
+        "frame": "goal",
+        "show_toast": true,
+        "announce_to_chat": true,
+        "hidden": true
+    },
+    "parent": "spellcrafter:progression/spells_50",
+    "criteria": {
+        "requirement": {
+            "trigger": "minecraft:impossible"
+        }
+    }
+}

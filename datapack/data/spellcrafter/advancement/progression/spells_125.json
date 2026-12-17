@@ -1,0 +1,27 @@
+{
+    "display": {
+        "icon": {
+            "id": "minecraft:writable_book"
+        },
+        "title": {
+            "translate": "spellcrafter.advancement.progression.spells_125.title",
+            "fallback": "Archmage"
+        },
+        "description": [
+            {
+                "translate": "spellcrafter.advancement.progression.spells_125.description",
+                "fallback": "Discover 125 spells"
+            }
+        ],
+        "frame": "challenge",
+        "show_toast": true,
+        "announce_to_chat": true,
+        "hidden": true
+    },
+    "parent": "spellcrafter:progression/spells_100",
+    "criteria": {
+        "requirement": {
+            "trigger": "minecraft:impossible"
+        }
+    }
+}

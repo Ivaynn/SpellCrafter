@@ -1,0 +1,27 @@
+{
+    "display": {
+        "icon": {
+            "id": "minecraft:nether_star"
+        },
+        "title": {
+            "translate": "spellcrafter.advancement.progression.spells_tier_5.title",
+            "fallback": "Legendary"
+        },
+        "description": [
+            {
+                "translate": "spellcrafter.advancement.progression.spells_tier_5.description",
+                "fallback": "Discover a high tier spell"
+            }
+        ],
+        "frame": "goal",
+        "show_toast": true,
+        "announce_to_chat": true,
+        "hidden": true
+    },
+    "parent": "spellcrafter:progression/spells_types",
+    "criteria": {
+        "requirement": {
+            "trigger": "minecraft:impossible"
+        }
+    }
+}
