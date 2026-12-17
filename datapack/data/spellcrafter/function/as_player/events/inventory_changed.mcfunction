@@ -5,6 +5,7 @@ advancement revoke @s only spellcrafter:events/inventory_changed
 # Update hat
 scoreboard players set @s spellcrafter.hat 0
 execute store result score @s spellcrafter.hat run data get entity @s equipment.head.components."minecraft:custom_data".spellcrafter.hat.type
+execute if score @s spellcrafter.hat matches 1.. run advancement grant @s only spellcrafter:progression/trader_hat
 
 
 # Invalidate held item cache
