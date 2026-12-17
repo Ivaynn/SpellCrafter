@@ -18,7 +18,7 @@
         "description": [
             {
                 "translate": "spellcrafter.advancement.progression.use_wand.description",
-                "fallback": "Shoot a Wand"
+                "fallback": "Use a Wand"
             }
         ],
         "frame": "task",

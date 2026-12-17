@@ -18,7 +18,7 @@
         "announce_to_chat": true,
         "hidden": false
     },
-    "parent": "spellcrafter:progression/too_expensive",
+    "parent": "spellcrafter:progression/use_wand",
     "criteria": {
         "requirement": {
             "trigger": "minecraft:impossible"
