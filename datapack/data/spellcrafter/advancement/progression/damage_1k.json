@@ -18,7 +18,7 @@
         "description": [
             {
                 "translate": "spellcrafter.advancement.progression.damage_1k.description",
-                "fallback": "Deal 1000 damage to a Target Dummy in one hit"
+                "fallback": "Deal 1000 spell damage to a Target Dummy in one hit"
             }
         ],
         "frame": "challenge",
@@ -29,26 +29,7 @@
     "parent": "spellcrafter:progression/hurt_by_dummy",
     "criteria": {
         "requirement": {
-            "trigger": "minecraft:player_hurt_entity",
-            "conditions": {
-                "damage": {
-                    "dealt": {
-                        "min": 1000
-                    }
-                },
-                "entity": {
-                    "type": "minecraft:entity_properties",
-                    "entity": "this",
-                    "predicate": {
-                        "minecraft:entity_type": "minecraft:allay",
-                        "minecraft:entity_tags": {
-                            "all_of": [
-                                "spellcrafter.target_dummy"
-                            ]
-                        }
-                    }
-                }
-            }
+            "trigger": "minecraft:impossible"
         }
     }
 }

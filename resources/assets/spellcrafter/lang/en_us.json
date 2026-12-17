@@ -64,7 +64,7 @@
     "spellcrafter.advancement.progression.hurt_by_dummy.title": "Friendly Fire",
     "spellcrafter.advancement.progression.hurt_by_dummy.description": "Survive heavy damage from a Target Dummy",
     "spellcrafter.advancement.progression.damage_1k.title": "Disproportionate Response",
-    "spellcrafter.advancement.progression.damage_1k.description": "Deal 1000 damage to a Target Dummy in one hit",
+    "spellcrafter.advancement.progression.damage_1k.description": "Deal 1000 spell damage to a Target Dummy in one hit",
     "spellcrafter.advancement.progression.hit_self.title": "Rookie Mistake",
     "spellcrafter.advancement.progression.hit_self.description": "Get hit by your own spell",
     "spellcrafter.advancement.progression.no_cooldown.title": "Rapid Fire",
