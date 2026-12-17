@@ -59,6 +59,8 @@ scoreboard players operation @s[tag=!spellcrafter.inf_mana] spellcrafter.mana -=
 
 # Advancement
 advancement grant @s[type=minecraft:player] only spellcrafter:progression/use_wand
+execute if score $mana spellcrafter.tmp matches 1000.. run advancement grant @s[type=minecraft:player] only spellcrafter:progression/use_wand_1k
+execute if score $cooldown.wand spellcrafter.tmp matches 1200.. run advancement grant @s[type=minecraft:player] only spellcrafter:progression/long_cooldown
 
 
 # Create a projectile with the spell data

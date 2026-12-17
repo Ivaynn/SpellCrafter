@@ -1,0 +1,27 @@
+{
+    "display": {
+        "icon": {
+            "id": "minecraft:diamond"
+        },
+        "title": {
+            "translate": "spellcrafter.advancement.progression.use_wand_1k.title",
+            "fallback": "Big Spender"
+        },
+        "description": [
+            {
+                "translate": "spellcrafter.advancement.progression.use_wand_1k.description",
+                "fallback": "Use a wand with over 1000 mana cost"
+            }
+        ],
+        "frame": "goal",
+        "show_toast": true,
+        "announce_to_chat": true,
+        "hidden": false
+    },
+    "parent": "spellcrafter:progression/too_expensive",
+    "criteria": {
+        "requirement": {
+            "trigger": "minecraft:impossible"
+        }
+    }
+}
