@@ -105,6 +105,8 @@
     "spellcrafter.advancement.progression.spells_tier_5.description": "Discover a high tier spell",
     "spellcrafter.advancement.progression.spells_types.title": "Variety",
     "spellcrafter.advancement.progression.spells_types.description": "Discover a spell of each type",
+    "spellcrafter.advancement.progression.kill_caster.title": "Mage Battle",
+    "spellcrafter.advancement.progression.kill_caster.description": "Use a wand to defeat a mob wielding a wand",
     "spellcrafter.table.name": "Wand Editor",
     "spellcrafter.table.description": "...",
     "spellcrafter.item.cookie.name": "Mana Cookie",
