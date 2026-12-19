@@ -18,7 +18,7 @@
         "description": [
             {
                 "translate": "spellcrafter.advancement.progression.all_slots.description",
-                "fallback": "Use all slots of a wand"
+                "fallback": "Use every slot of a wand with 9+ slots"
             }
         ],
         "frame": "task",

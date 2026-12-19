@@ -16,6 +16,10 @@ execute unless score damage_caster spellcrafter.options matches 1 if score @s sp
 execute unless score $damage spellcrafter.tmp matches 1.. run return 0
 
 
+# Advancement: self damage
+execute if score @s spellcrafter.id = $id spellcrafter.tmp run advancement grant @s[type=minecraft:player] only spellcrafter:progression/hit_self
+
+
 # Save damage source
 scoreboard players operation @s spellcrafter.damage_src = $id spellcrafter.tmp
 

@@ -15,4 +15,3 @@ execute if score @s spellcrafter.mana_reg matches 2000.. run scoreboard players 
 advancement grant @s only spellcrafter:progression/eat_cookie
 execute if score @s spellcrafter.max_mana matches 10000.. run advancement grant @s only spellcrafter:progression/mana_1k
 execute if score @s spellcrafter.max_mana matches 90000.. run advancement grant @s only spellcrafter:progression/power_level
-execute if score @s spellcrafter.max_mana matches 1000000.. run advancement grant @s only spellcrafter:progression/max_mana

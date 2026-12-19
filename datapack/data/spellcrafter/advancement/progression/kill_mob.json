@@ -27,13 +27,6 @@
                     "type": "minecraft:entity_properties",
                     "entity": "this",
                     "predicate": {
-                        "minecraft:equipment": {
-                            "mainhand": {
-                                "predicates": {
-                                    "minecraft:custom_data": "{spellcrafter:{wand:{valid:1b}}}"
-                                }
-                            }
-                        },
                         "minecraft:entity_tags": {
                             "all_of": [
                                 "spellcrafter.caster"
@@ -54,7 +47,10 @@
                             "id": "#minecraft:is_projectile",
                             "expected": true
                         }
-                    ]
+                    ],
+                    "direct_entity": {
+                        "minecraft:entity_type": "minecraft:player"
+                    }
                 }
             }
         }
