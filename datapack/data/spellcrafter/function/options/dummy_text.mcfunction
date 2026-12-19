@@ -5,4 +5,4 @@ execute unless score dummy_text spellcrafter.options matches 0..2 run scoreboard
 
 
 # Show updated menu
-function spellcrafter:admin/options
+function spellcrafter:options/show

@@ -2,7 +2,7 @@
 function spellcrafter:options/update
 
 # Header
-tellraw @s [{text:"",click_event:{action:run_command,command:"function spellcrafter:admin/options"},hover_event:{action:show_text,value:[{translate:"spellcrafter.options.refresh",fallback:"Click to refresh",color:gray}]}},"\n\n     ",{translate:"spellcrafter.options.title",fallback:"SpellCrafter Options",color:aqua}]
+tellraw @s [{text:"",click_event:{action:run_command,command:"function spellcrafter:options/show"},hover_event:{action:show_text,value:[{translate:"spellcrafter.options.refresh",fallback:"Click to refresh",color:gray}]}},"\n\n     ",{translate:"spellcrafter.options.title",fallback:"SpellCrafter Options",color:aqua},"          ",{text:"reset", color:"red", click_event:{action:"run_command",command:"function spellcrafter:options/reset"}, hover_event:{action:show_text,value:[{text:"Reset to Defaults",color:red}]}}]
 tellraw @s ""
 
 

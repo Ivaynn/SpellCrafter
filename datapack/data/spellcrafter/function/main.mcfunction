@@ -18,7 +18,7 @@ execute as @e[type=minecraft:marker,tag=spellcrafter.egg] at @s run function spe
 
 
 # Projectile cap
-execute if score $projectile_count spellcrafter.tmp > projectile_cap spellcrafter.options run function spellcrafter:clear_projectiles
+execute if score $projectile_count spellcrafter.tmp > projectile_cap spellcrafter.options run function spellcrafter:as_projectile/clear/cap_reached
 
 
 # Convert vanilla entities

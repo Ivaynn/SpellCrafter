@@ -5,4 +5,4 @@ execute unless score shared_cooldowns spellcrafter.options matches 0..1 run scor
 
 
 # Show updated menu
-function spellcrafter:admin/options
+function spellcrafter:options/show

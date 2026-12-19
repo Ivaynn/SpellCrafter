@@ -5,4 +5,4 @@ execute unless score destructive_spells spellcrafter.options matches 0..1 run sc
 
 
 # Show updated menu
-function spellcrafter:admin/options
+function spellcrafter:options/show

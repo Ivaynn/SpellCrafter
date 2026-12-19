@@ -151,37 +151,26 @@ They sell a random selection of spells and a few wands that already have some sp
 
 ## Admin Tools
 
-Use `/function <name>` to run these:
+Use `/function spellcrafter:admin` to open a menu with admin features:
 
-| Name | Description |
-| --- | --- |
-| `spellcrafter:admin/options` | An interactive options menu, used to toggle certain features |
-| `spellcrafter:admin/infinite_mana` | Disable mana restrictions when casting a spell (toggle) |
-| `spellcrafter:admin/no_cooldown` | Disable cooldown restrictions when casting a spell (toggle) |
-| `spellcrafter:admin/clear_cooldown` | Clear the cooldown for your held wand |
-| `spellcrafter:admin/untargetable` | Become untargetable by spells (toggle) |
-| `spellcrafter:admin/spells_menu` | Replaces your inventory with a custom menu (toggle) |
+- Clear all projectiles
+- Clear wand cooldown
+- Replace your inventory with a spells menu
+- Toggle to get infinite mana
+- Toggle disable your cooldowns
+- Toggle to become untargetable by spells
+- Get items with 1 button click: wands, cookies, spawn eggs, ...
 
+To get a spell, use `/loot give @s loot spellcrafter:spells/...`
 
-
-### Custom Items
-
-Use `/loot give @s loot <name>` to get these:
-
-| Name | Description |
-| --- | --- |
-| `spellcrafter:wand` | The Base Wand |
-| `spellcrafter:spells/...` | Any Spell |
-| `spellcrafter:cookie` | Mana Cookie |
-| `spellcrafter:hats/...` | Wizard Hats |
-| `spellcrafter:egg/dummy` | Target Dummy (Spawn Egg) |
-| `spellcrafter:egg/trader` | Mystic Merchant (Spawn Egg) |
-| `spellcrafter:egg/table` | Wand Editor (Spawn Egg) |
-| `spellcrafter:code_book` | Import Wand Book: see below |
+To get a hat, use `/loot give @s loot spellcrafter:hats/...`
 
 
 
-### Importing wands with their code
+<br>
+
+With `/trigger SpellCrafter`, you can obtain your wand's unique code. You can share this code with others, use it on the [Project Page](https://ivaynn.github.io/SpellCrafter/)'s Wand Editor, or import it back into the game:
+
 1. `/loot give @s loot spellcrafter:code_book`
 2. Paste your wand code in the first page of the book
 3. Open a **Wand Editor** table while holding it

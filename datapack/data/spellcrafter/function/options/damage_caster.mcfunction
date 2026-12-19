@@ -5,4 +5,4 @@ execute unless score damage_caster spellcrafter.options matches 0..1 run scorebo
 
 
 # Show updated menu
-function spellcrafter:admin/options
+function spellcrafter:options/show

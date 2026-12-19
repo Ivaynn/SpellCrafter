@@ -5,4 +5,4 @@ execute unless score trader_spawn spellcrafter.options matches 0..3 run scoreboa
 
 
 # Show updated menu
-function spellcrafter:admin/options
+function spellcrafter:options/show

@@ -5,4 +5,4 @@ execute unless score caster_convert spellcrafter.options matches 0..3 run scoreb
 
 
 # Show updated menu
-function spellcrafter:admin/options
+function spellcrafter:options/show
