@@ -158,7 +158,7 @@ Use `/function <name>` to run these:
 | `spellcrafter:admin/options` | An interactive options menu, used to toggle certain features |
 | `spellcrafter:admin/infinite_mana` | Disable mana restrictions when casting a spell (toggle) |
 | `spellcrafter:admin/no_cooldown` | Disable cooldown restrictions when casting a spell (toggle) |
-| `spellcrafter:admin/clear_cooldowns` | Clear wand item cooldowns for all wands in your inventory |
+| `spellcrafter:admin/clear_cooldown` | Clear the cooldown for your held wand |
 | `spellcrafter:admin/untargetable` | Become untargetable by spells (toggle) |
 | `spellcrafter:admin/spells_menu` | Replaces your inventory with a custom menu (toggle) |
 
