@@ -1,4 +1,5 @@
 #> advancement reward (of any spell collection unlock)
+function spellcrafter:as_player/events/update_collection/update_roots
 
 
 # Init

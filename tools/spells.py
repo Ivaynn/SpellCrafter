@@ -304,22 +304,7 @@ def main() -> None:
         advancement = read_json(json_path)
         advancement["criteria"] = {}
         for spell in [s for s in spells if s.type == spell_type]:
-            advancement["criteria"][f"spellcrafter:{spell}"] = \
-                {"trigger": "minecraft:tick",
-                    "conditions": {
-                        "player": {
-                            "type": "minecraft:entity_properties",
-                            "entity": "this",
-                            "predicate": {
-                                "minecraft:type_specific/player": {
-                                    "advancements": {
-                                        f"spellcrafter:spells/{spell}": True
-                                    }
-                                }
-                            }
-                        }
-                    }
-                }
+            advancement["criteria"][f"spellcrafter:{spell}"] = {"trigger": "minecraft:impossible"}
         save_json(advancement, json_path)
 
 
@@ -462,6 +447,10 @@ def main() -> None:
             mcfunction += f'execute as @s[advancements={{spellcrafter:spells/{spell.name}=true}}] run scoreboard players add $collection.tier_{spell.tier.value} spellcrafter.tmp 1\n'
     save_text(mcfunction, datapack_root / 'data/spellcrafter/function/as_player/events/update_collection/table.mcfunction')
 
+    mcfunction = ''
+    for spell in spells:
+        mcfunction += f'execute as @s[advancements={{spellcrafter:spells/{spell.name}=true}}] run advancement grant @s only spellcrafter:spells/root_{spell.type} spellcrafter:{spell}\n'
+    save_text(mcfunction, datapack_root / 'data/spellcrafter/function/as_player/events/update_collection/update_roots.mcfunction')
 
 
     # ------------------------------------------------------------
