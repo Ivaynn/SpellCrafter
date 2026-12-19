@@ -1,0 +1,183 @@
+{
+    "display": {
+        "icon": {
+            "id": "minecraft:leather_helmet",
+            "components": {
+                "minecraft:custom_model_data": {
+                    "strings": [
+                        "spellcrafter.hat.big"
+                    ]
+                }
+            }
+        },
+        "title": {
+            "translate": "spellcrafter.advancement.progression.hats_all.title",
+            "fallback": "Hat Collector"
+        },
+        "description": [
+            {
+                "translate": "spellcrafter.advancement.progression.hats_all.description",
+                "fallback": "Wear every magical hat"
+            }
+        ],
+        "frame": "challenge",
+        "show_toast": true,
+        "announce_to_chat": true,
+        "hidden": false
+    },
+    "parent": "spellcrafter:progression/trader_hat",
+    "criteria": {
+        "tank": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "player": {
+                    "type": "minecraft:entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "minecraft:equipment": {
+                            "head": {
+                                "items": "minecraft:leather_helmet",
+                                "predicates": {
+                                    "minecraft:custom_data": "{spellcrafter:{hat:{valid:1b,type:1}}}"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "float": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "player": {
+                    "type": "minecraft:entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "minecraft:equipment": {
+                            "head": {
+                                "items": "minecraft:leather_helmet",
+                                "predicates": {
+                                    "minecraft:custom_data": "{spellcrafter:{hat:{valid:1b,type:2}}}"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "mana": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "player": {
+                    "type": "minecraft:entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "minecraft:equipment": {
+                            "head": {
+                                "items": "minecraft:leather_helmet",
+                                "predicates": {
+                                    "minecraft:custom_data": "{spellcrafter:{hat:{valid:1b,type:3}}}"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "small": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "player": {
+                    "type": "minecraft:entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "minecraft:equipment": {
+                            "head": {
+                                "items": "minecraft:leather_helmet",
+                                "predicates": {
+                                    "minecraft:custom_data": "{spellcrafter:{hat:{valid:1b,type:4}}}"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "big": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "player": {
+                    "type": "minecraft:entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "minecraft:equipment": {
+                            "head": {
+                                "items": "minecraft:leather_helmet",
+                                "predicates": {
+                                    "minecraft:custom_data": "{spellcrafter:{hat:{valid:1b,type:5}}}"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "damage": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "player": {
+                    "type": "minecraft:entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "minecraft:equipment": {
+                            "head": {
+                                "items": "minecraft:leather_helmet",
+                                "predicates": {
+                                    "minecraft:custom_data": "{spellcrafter:{hat:{valid:1b,type:6}}}"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "heal": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "player": {
+                    "type": "minecraft:entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "minecraft:equipment": {
+                            "head": {
+                                "items": "minecraft:leather_helmet",
+                                "predicates": {
+                                    "minecraft:custom_data": "{spellcrafter:{hat:{valid:1b,type:7}}}"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "stealth": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "player": {
+                    "type": "minecraft:entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "minecraft:equipment": {
+                            "head": {
+                                "items": "minecraft:leather_helmet",
+                                "predicates": {
+                                    "minecraft:custom_data": "{spellcrafter:{hat:{valid:1b,type:8}}}"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

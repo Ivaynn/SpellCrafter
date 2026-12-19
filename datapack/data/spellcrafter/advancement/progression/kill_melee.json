@@ -18,7 +18,7 @@
         "description": [
             {
                 "translate": "spellcrafter.advancement.progression.kill_melee.description",
-                "fallback": "Kill any hostile monster with a Sharp wand"
+                "fallback": "Kill any hostile monster by hitting it with a Sharp wand"
             }
         ],
         "frame": "task",

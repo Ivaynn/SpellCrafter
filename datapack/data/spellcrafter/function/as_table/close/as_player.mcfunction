@@ -123,8 +123,8 @@ execute if score $wand_mod spellcrafter.tmp matches 1.. run advancement grant @s
 execute if score $spell_count spellcrafter.tmp matches 1.. if score $cooldown spellcrafter.tmp matches 0 run advancement grant @s only spellcrafter:progression/no_cooldown
 execute if score $spell_count spellcrafter.tmp matches 1.. if score $cooldown spellcrafter.tmp matches 0 if score $mana spellcrafter.tmp matches 0 run advancement grant @s only spellcrafter:progression/no_cooldown_no_mana
 
-execute if score $spell_count spellcrafter.tmp matches 9.. if score $spell_count spellcrafter.tmp = $spell_cap spellcrafter.tmp run advancement grant @s only spellcrafter:progression/all_slots
 execute if score $spell_count spellcrafter.tmp matches 27 run advancement grant @s only spellcrafter:progression/max_slots
+execute if score $spell_cap spellcrafter.tmp matches 27 if data storage spellcrafter:tmp wand{base_mana:0,base_cooldown:0} run advancement grant @s only spellcrafter:progression/wand_perfect
 
 
 # Success

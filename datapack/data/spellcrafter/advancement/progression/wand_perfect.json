@@ -1,32 +1,32 @@
 {
     "display": {
         "icon": {
-            "id": "minecraft:knowledge_book",
+            "id": "minecraft:enchanted_book",
             "components": {
                 "minecraft:enchantment_glint_override": false,
                 "minecraft:custom_model_data": {
                     "strings": [
-                        "spellcrafter.gui.slots_up"
+                        "spellcrafter.spell.upgrade_mana"
                     ]
                 }
             }
         },
         "title": {
-            "translate": "spellcrafter.advancement.progression.all_slots.title",
-            "fallback": "Fully Loaded"
+            "translate": "spellcrafter.advancement.progression.wand_perfect.title",
+            "fallback": "Masterwork"
         },
         "description": [
             {
-                "translate": "spellcrafter.advancement.progression.all_slots.description",
-                "fallback": "Use every slot of a wand with 9+ slots"
+                "translate": "spellcrafter.advancement.progression.wand_perfect.description",
+                "fallback": "Have a wand with 0 base mana, 0 base cooldown and 27 slots"
             }
         ],
-        "frame": "task",
+        "frame": "challenge",
         "show_toast": true,
         "announce_to_chat": true,
         "hidden": false
     },
-    "parent": "spellcrafter:progression/craft_table",
+    "parent": "spellcrafter:progression/wand_upgrade",
     "criteria": {
         "requirement": {
             "trigger": "minecraft:impossible"

@@ -1,0 +1,92 @@
+{
+    "display": {
+        "icon": {
+            "id": "minecraft:dragon_head"
+        },
+        "title": {
+            "translate": "spellcrafter.advancement.progression.kill_bosses.title",
+            "fallback": "Superior Magic"
+        },
+        "description": [
+            {
+                "translate": "spellcrafter.advancement.progression.kill_bosses.description",
+                "fallback": "Defeat the Wither and the Ender Dragon using spells"
+            }
+        ],
+        "frame": "challenge",
+        "show_toast": true,
+        "announce_to_chat": true,
+        "hidden": false
+    },
+    "parent": "spellcrafter:progression/kill_caster_tier_5",
+    "criteria": {
+        "kill_wither": {
+            "trigger": "minecraft:player_killed_entity",
+            "conditions": {
+                "player": {
+                    "type": "minecraft:entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "minecraft:entity_tags": {
+                            "all_of": [
+                                "spellcrafter.caster"
+                            ]
+                        }
+                    }
+                },
+                "entity": {
+                    "type": "minecraft:entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "minecraft:entity_type": "minecraft:wither"
+                    }
+                },
+                "killing_blow": {
+                    "tags": [
+                        {
+                            "id": "#minecraft:is_projectile",
+                            "expected": true
+                        }
+                    ],
+                    "direct_entity": {
+                        "minecraft:entity_type": "minecraft:player"
+                    }
+                }
+            }
+        },
+        "kill_dragon": {
+            "trigger": "minecraft:player_killed_entity",
+            "conditions": {
+                "player": {
+                    "type": "minecraft:entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "minecraft:entity_tags": {
+                            "all_of": [
+                                "spellcrafter.caster"
+                            ]
+                        }
+                    }
+                },
+                "entity": {
+                    "type": "minecraft:entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "minecraft:entity_type": "minecraft:ender_dragon"
+                    }
+                },
+                "killing_blow": {
+                    "tags": [
+                        {
+                            "id": "#minecraft:is_projectile",
+                            "expected": true
+                        }
+                    ],
+                    "direct_entity": {
+                        "minecraft:entity_type": "minecraft:player"
+                    }
+                }
+            }
+        }
+    }
+}
