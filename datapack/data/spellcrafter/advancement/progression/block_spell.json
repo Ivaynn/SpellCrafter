@@ -1,0 +1,50 @@
+{
+    "display": {
+        "icon": {
+            "id": "minecraft:shield",
+            "components": {
+                "minecraft:enchantment_glint_override": true
+            }
+        },
+        "title": {
+            "translate": "spellcrafter.advancement.progression.block_spell.title",
+            "fallback": "Spell Breaker"
+        },
+        "description": [
+            {
+                "translate": "spellcrafter.advancement.progression.block_spell.description",
+                "fallback": "Block a monster's spell with a Shield"
+            }
+        ],
+        "frame": "task",
+        "show_toast": true,
+        "announce_to_chat": true,
+        "hidden": false
+    },
+    "parent": "spellcrafter:progression/kill_caster",
+    "criteria": {
+        "requirement": {
+            "trigger": "minecraft:entity_hurt_player",
+            "conditions": {
+                "damage": {
+                    "blocked": true,
+                    "source_entity": {
+                        "minecraft:entity_type": "#spellcrafter:caster",
+                        "minecraft:entity_tags": {
+                            "all_of": [
+                                "spellcrafter.caster"
+                            ]
+                        },
+                        "minecraft:equipment": {
+                            "mainhand": {
+                                "predicates": {
+                                    "minecraft:custom_data": "{spellcrafter:{wand:{valid:1b}}}"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,74 @@
+{
+    "display": {
+        "icon": {
+            "id": "minecraft:enchanted_book",
+            "components": {
+                "minecraft:enchantment_glint_override": false,
+                "minecraft:custom_model_data": {
+                    "strings": [
+                        "spellcrafter.spell.sharp"
+                    ]
+                }
+            }
+        },
+        "title": {
+            "translate": "spellcrafter.advancement.progression.kill_melee.title",
+            "fallback": "Battle Mage"
+        },
+        "description": [
+            {
+                "translate": "spellcrafter.advancement.progression.kill_melee.description",
+                "fallback": "Kill any hostile monster with a Sharp wand"
+            }
+        ],
+        "frame": "task",
+        "show_toast": true,
+        "announce_to_chat": true,
+        "hidden": false
+    },
+    "parent": "spellcrafter:progression/kill_mob",
+    "criteria": {
+        "requirement": {
+            "trigger": "minecraft:player_killed_entity",
+            "conditions": {
+                "player": {
+                    "type": "minecraft:entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "minecraft:entity_tags": {
+                            "all_of": [
+                                "spellcrafter.caster"
+                            ]
+                        },
+                        "minecraft:equipment": {
+                            "mainhand": {
+                                "items": "#spellcrafter:wand",
+                                "predicates": {
+                                    "minecraft:custom_data": "{spellcrafter:{wand:{valid:1b,spells:[64]}}}"
+                                }
+                            }
+                        }
+                    }
+                },
+                "entity": {
+                    "type": "minecraft:entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "minecraft:entity_type": "#spellcrafter:hostile"
+                    }
+                },
+                "killing_blow": {
+                    "tags": [
+                        {
+                            "id": "#minecraft:is_projectile",
+                            "expected": false
+                        }
+                    ],
+                    "direct_entity": {
+                        "minecraft:entity_type": "minecraft:player"
+                    }
+                }
+            }
+        }
+    }
+}
