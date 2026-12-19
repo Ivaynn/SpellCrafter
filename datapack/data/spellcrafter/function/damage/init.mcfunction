@@ -22,7 +22,6 @@ execute unless score @s spellcrafter.damage_src matches 1.. run scoreboard playe
 
 # Max damage
 execute if score @s spellcrafter.damage matches 1001.. run scoreboard players set @s spellcrafter.damage 1000
-execute if score @s spellcrafter.damage matches 1000 if entity @s[tag=spellcrafter.target_dummy] run advancement grant @a[limit=1,tag=spellcrafter.caster,predicate=spellcrafter:match_id] only spellcrafter:progression/damage_1k
 
 
 # Damage with lookup table

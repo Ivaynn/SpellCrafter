@@ -29,7 +29,37 @@
     "parent": "spellcrafter:progression/hurt_by_dummy",
     "criteria": {
         "requirement": {
-            "trigger": "minecraft:impossible"
+            "trigger": "minecraft:player_hurt_entity",
+            "conditions": {
+                "entity": {
+                    "type": "minecraft:entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "minecraft:entity_type": "minecraft:allay",
+                        "minecraft:entity_tags": {
+                            "all_of": [
+                                "spellcrafter.target_dummy"
+                            ]
+                        }
+                    }
+                },
+                "damage": {
+                    "dealt": {
+                        "min": 1000
+                    },
+                    "type": {
+                        "tags": [
+                            {
+                                "id": "#minecraft:is_projectile",
+                                "expected": true
+                            }
+                        ],
+                        "direct_entity": {
+                            "minecraft:entity_type": "minecraft:player"
+                        }
+                    }
+                }
+            }
         }
     }
 }
