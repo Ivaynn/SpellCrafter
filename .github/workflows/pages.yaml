@@ -2,15 +2,6 @@ name: Deploy Pages
 
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - tools/spells.json
-      - web/**
-      - resources/assets/spellcrafter/lang/**
-      - resources/assets/spellcrafter/textures/item/spell/**
-      - resources/assets/spellcrafter/textures/item/wand/**
-      - .github/workflows/pages.yaml
 
 permissions:
   contents: read

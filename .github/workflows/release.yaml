@@ -1,0 +1,26 @@
+name: Release
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: major.minor.patch
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      VERSION: ${{ inputs.version }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v5
+      - run: |
+          (cd datapack && zip -qr "../SpellCrafter-$VERSION.zip" .)
+          (cd resources && zip -qr "../SpellCrafter-$VERSION-ResourcePack.zip" .)
+          git tag "v$VERSION"
+          git push origin "v$VERSION"
+          gh release create "v$VERSION" SpellCrafter-*.zip --draft --title "SpellCrafter v$VERSION" --notes ""
