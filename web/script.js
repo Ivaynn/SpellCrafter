@@ -68,11 +68,7 @@ function spellName(spell) {
 }
 
 function spellDescription(spell) {
-    const lines = [];
-    for (let i = 1; i <= spell.description.length; i++) {
-        lines.push(translate(`spellcrafter.spell.${spell.name}.description.${i}`));
-    }
-    return lines.join(' ');
+    return translate(`spellcrafter.spell.${spell.name}.description`);
 }
 
 function findSpell(id) {
