@@ -3,9 +3,9 @@ $dialog show @s { \
   type: "minecraft:multi_action", title: {text: "SpellCrafter: Admin Menu", color: "#965ed6"}, \
   columns: 2, pause: true, exit_action: {label: {translate: "gui.done"}}, \
   actions: [ \
-    { label: {text: "Infinite Mana: ",  extra: [$(t_m_lbl)]}, action: {type: "minecraft:run_command", command: "$(t_m_cmd)"}}, \
-    { label: {text: "No Cooldown: ",    extra: [$(t_c_lbl)]}, action: {type: "minecraft:run_command", command: "$(t_c_cmd)"}}, \
-    { label: {text: "Untargetable: ",   extra: [$(t_u_lbl)]}, action: {type: "minecraft:run_command", command: "$(t_u_cmd)"}}, \
+    { label: {text: "Infinite Mana: ", extra: [$(t_m_lbl)]}, action: {type: "minecraft:run_command", command: "$(t_m_cmd)"}}, \
+    { label: {text: "Ignore Cooldown: ", extra: [$(t_c_lbl)]}, action: {type: "minecraft:run_command", command: "$(t_c_cmd)"}}, \
+    { label: {text: "Untargetable: ", extra: [$(t_u_lbl)]}, action: {type: "minecraft:run_command", command: "$(t_u_cmd)"}}, \
     { label: {text: "Inventory Menu: ", extra: [$(t_i_lbl)]}, action: {type: "minecraft:run_command", command: "$(t_i_cmd)"}}, \
     { label: "Clear Wand Cooldown", action: {type: "minecraft:run_command", command: "function spellcrafter:as_player/clear_cooldown"}}, \
     { label: "Clear All Projectiles", action: {type: "minecraft:run_command", command: "function spellcrafter:as_projectile/clear/init"}}, \
@@ -13,12 +13,12 @@ $dialog show @s { \
       type: "minecraft:show_dialog", dialog: {type: "minecraft:multi_action", title: {text: "SpellCrafter: Items", color: "#965ed6"}, \
       columns: 2, pause: true, exit_action: {label: {translate: "gui.done"}}, \
       actions: [ \
-        {label: {text: "Wand"},                action: {type: "minecraft:run_command", command: "loot give @s loot spellcrafter:wand"}}, \
-        {label: {text: "Mana Cookie"},         action: {type: "minecraft:run_command", command: "loot give @s loot spellcrafter:cookie"}}, \
-        {label: {text: "Wand Editor"},         action: {type: "minecraft:run_command", command: "loot give @s loot spellcrafter:egg/table"}}, \
-        {label: {text: "Target Dummy Egg"},    action: {type: "minecraft:run_command", command: "loot give @s loot spellcrafter:egg/dummy"}}, \
-        {label: {text: "Mystic Merchant Egg"}, action: {type: "minecraft:run_command", command: "loot give @s loot spellcrafter:egg/trader"}}, \
-        {label: {text: "Import Book"},         action: {type: "minecraft:run_command", command: "loot give @s loot spellcrafter:code_book"}}, \
+        {label: ["",{translate: "spellcrafter.wand.name", fallback: "Wand"}, " ", {atlas: "minecraft:items", sprite:"minecraft:item/stick", shadow_color:[0,0,0,0]}], action: {type: "minecraft:run_command", command: "loot give @s loot spellcrafter:wand"}}, \
+        {label: ["",{translate: "spellcrafter.item.cookie.name", fallback: "Mana Cookie"}, " ", {atlas: "minecraft:items", sprite:"minecraft:item/cookie", shadow_color:[0,0,0,0]}], action: {type: "minecraft:run_command", command: "loot give @s loot spellcrafter:cookie"}}, \
+        {label: ["",{translate: "spellcrafter.table.name", fallback: "Wand Editor"}, " ", {atlas: "minecraft:items", sprite:"minecraft:item/endermite_spawn_egg", shadow_color:[0,0,0,0]}], action: {type: "minecraft:run_command", command: "loot give @s loot spellcrafter:egg/table"}}, \
+        {label: ["",{translate: "spellcrafter.entity.target_dummy", fallback: "Target Dummy"}, " ", {atlas: "minecraft:items", sprite:"minecraft:item/allay_spawn_egg", shadow_color:[0,0,0,0]}], action: {type: "minecraft:run_command", command: "loot give @s loot spellcrafter:egg/dummy"}}, \
+        {label: ["",{translate: "spellcrafter.entity.trader", fallback: "Mystic Merchant"}, " ", {atlas: "minecraft:items", sprite:"minecraft:item/wandering_trader_spawn_egg", shadow_color:[0,0,0,0]}], action: {type: "minecraft:run_command", command: "loot give @s loot spellcrafter:egg/trader"}}, \
+        {label: ["",{translate: "spellcrafter.item.code_book.name", fallback: "Import Wand"}, " ", {atlas: "minecraft:items", sprite:"minecraft:item/writable_book", shadow_color:[0,0,0,0]}], action: {type: "minecraft:run_command", command: "loot give @s loot spellcrafter:code_book"}}, \
       ]}}}, \
     { label: "Datapack Options...", action: { \
       type: "minecraft:show_dialog", dialog: {type: "minecraft:confirmation", title: {text: "SpellCrafter: Options", color: "#965ed6"}, \
@@ -47,7 +47,7 @@ $dialog show @s { \
         {key: "k_mc", label: {translate: "spellcrafter.admin.options.min_cooldown.name",       fallback: "Wand Cooldown"},      type: "minecraft:number_range", start: 1, end: 200, step: 1, initial: $(o_mc)}, \
         {key: "k_ms", label: {translate: "spellcrafter.admin.options.max_summons.name",        fallback: "Max Summons"},        type: "minecraft:number_range", start: 0, end: 100, step: 1, initial: $(o_ms)}, \
       ], \
-      yes: {label: "Apply Changes", action: {type: "minecraft:dynamic/run_command", template: "$(save_cmd)"}}, \
-      no: {label: "Cancel"}, \
+      yes: {label: {translate: "gui.done"}, action: {type: "minecraft:dynamic/run_command", template: "$(save_cmd)"}}, \
+      no: {label: {translate: "gui.cancel"}}, \
     }}} \
 ]}
