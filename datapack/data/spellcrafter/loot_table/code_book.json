@@ -24,7 +24,7 @@
                 "minecraft:lore": [
                     {
                         "translate": "spellcrafter.item.code_book.description",
-                        "fallback": "Paste your wand code on the first page of this book, then open a Wand Editor while holding it",
+                        "fallback": "Paste a wand code on the first page of this book, then open a Wand Editor while holding it",
                         "color": "gray",
                         "italic": false
                     }

@@ -10,7 +10,7 @@
         "description": [
             {
                 "translate": "spellcrafter.advancement.progression.kill_caster.description",
-                "fallback": "Kill any wand-wielding monster using a spell"
+                "fallback": "Kill a wand-wielding monster using a spell"
             }
         ],
         "frame": "task",

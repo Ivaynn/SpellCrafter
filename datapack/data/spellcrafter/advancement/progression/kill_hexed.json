@@ -18,7 +18,7 @@
         "description": [
             {
                 "translate": "spellcrafter.advancement.progression.kill_hexed.description",
-                "fallback": "Kill any hostile monster that is poisoned, slowed, withered, blind, levitating and glowing"
+                "fallback": "Kill a hostile monster that is poisoned, slowed, withered, blind, levitating and glowing"
             }
         ],
         "frame": "challenge",

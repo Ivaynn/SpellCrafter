@@ -10,7 +10,7 @@
         "description": [
             {
                 "translate": "spellcrafter.advancement.progression.kill_mob_distance.description",
-                "fallback": "Kill any hostile monster from 50+ blocks using a spell"
+                "fallback": "Kill a hostile monster from 50+ blocks using a spell"
             }
         ],
         "frame": "goal",

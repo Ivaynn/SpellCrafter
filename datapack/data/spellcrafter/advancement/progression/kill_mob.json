@@ -10,7 +10,7 @@
         "description": [
             {
                 "translate": "spellcrafter.advancement.progression.kill_mob.description",
-                "fallback": "Kill any hostile monster using a spell"
+                "fallback": "Kill a hostile monster using a spell"
             }
         ],
         "frame": "task",
