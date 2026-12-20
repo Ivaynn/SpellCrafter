@@ -147,7 +147,7 @@
     "spellcrafter.admin.options.projectile_cap.name": "Projectile Cap",
     "spellcrafter.admin.options.projectile_cap.description": "Maximum number of projectiles moving at the same time",
     "spellcrafter.admin.options.min_cooldown.name": "Wand Cooldown",
-    "spellcrafter.admin.options.min_cooldown.description": "Minimum wand cooldown in seconds",
+    "spellcrafter.admin.options.min_cooldown.description": "Minimum wand cooldown in ticks (20 ticks = 1 second)",
     "spellcrafter.admin.options.max_summons.name": "Max Summons",
     "spellcrafter.admin.options.max_summons.description": "Maximum number of summoned entities by player",
     "spellcrafter.admin.options.trader_spawn.name": "Trader Spawning",

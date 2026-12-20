@@ -62,7 +62,7 @@
     "spellcrafter.admin.options.projectile_cap.name": "Limite de Projéteis",
     "spellcrafter.admin.options.projectile_cap.description": "Número máximo de projéteis em movimento simultaneamente",
     "spellcrafter.admin.options.min_cooldown.name": "Recarga da Varinha",
-    "spellcrafter.admin.options.min_cooldown.description": "Tempo mínimo de recarga da varinha em segundos",
+    "spellcrafter.admin.options.min_cooldown.description": "Tempo mínimo de recarga da varinha em ticks (20 ticks = 1 segundo)",
     "spellcrafter.admin.options.max_summons.name": "Máximo de Invocações",
     "spellcrafter.admin.options.max_summons.description": "Número máximo de entidades invocadas por jogador",
     "spellcrafter.admin.options.trader_spawn.name": "Aparição de Mercadores",

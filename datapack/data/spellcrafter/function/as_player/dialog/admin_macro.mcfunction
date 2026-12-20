@@ -32,7 +32,7 @@ $dialog show @s { \
         {translate: "spellcrafter.admin.options.trader_spawn.name",       fallback: "Trader Spawning", color: "gray"}, {text: " • ", color: "#965ed6"}, {translate: "spellcrafter.admin.options.trader_spawn.description", fallback: "Spawn frequency of Mystic Merchants"}, "\n\n", \
         {translate: "spellcrafter.admin.options.caster_convert.name",     fallback: "Caster Converting", color: "gray"}, {text: " • ", color: "#965ed6"}, {translate: "spellcrafter.admin.options.caster_convert.description", fallback: "How often vanilla mobs become spellcasters"}, "\n\n", \
         {translate: "spellcrafter.admin.options.projectile_cap.name",     fallback: "Projectile Cap", color: "gray"}, {text: " • ", color: "#965ed6"}, {translate: "spellcrafter.admin.options.projectile_cap.description", fallback: "Maximum number of projectiles moving at the same time"}, "\n\n", \
-        {translate: "spellcrafter.admin.options.min_cooldown.name",       fallback: "Wand Cooldown", color: "gray"}, {text: " • ", color: "#965ed6"}, {translate: "spellcrafter.admin.options.min_cooldown.description", fallback: "Minimum wand cooldown in seconds"}, "\n\n", \
+        {translate: "spellcrafter.admin.options.min_cooldown.name",       fallback: "Wand Cooldown", color: "gray"}, {text: " • ", color: "#965ed6"}, {translate: "spellcrafter.admin.options.min_cooldown.description", fallback: "Minimum wand cooldown in ticks (20 ticks = 1 second)"}, "\n\n", \
         {translate: "spellcrafter.admin.options.max_summons.name",        fallback: "Max Summons", color: "gray"}, {text: " • ", color: "#965ed6"}, {translate: "spellcrafter.admin.options.max_summons.description", fallback: "Maximum number of summoned entities by player"}, \
       ]}}]}, \
       inputs: [ \

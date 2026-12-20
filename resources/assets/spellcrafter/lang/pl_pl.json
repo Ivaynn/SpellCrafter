@@ -58,7 +58,7 @@
     "spellcrafter.admin.options.projectile_cap.name": "Limit Pocisków",
     "spellcrafter.admin.options.projectile_cap.description": "Maksymalna liczba pocisków poruszająca się w tym samym czasie",
     "spellcrafter.admin.options.min_cooldown.name": "Czas Odnowienia Różdżki",
-    "spellcrafter.admin.options.min_cooldown.description": "Minimalny czas odnowienia różdżki w sekundach",
+    "spellcrafter.admin.options.min_cooldown.description": "Minimalny czas odnowienia różdżki w tickach (20 ticków = 1 sekunda)",
     "spellcrafter.admin.options.max_summons.name": "Maksymalne Przywołania",
     "spellcrafter.admin.options.max_summons.description": "Maksymalna liczba przywołanych bytów przez gracza",
     "spellcrafter.admin.options.trader_spawn.name": "Pojawianie się Handlarzy",
