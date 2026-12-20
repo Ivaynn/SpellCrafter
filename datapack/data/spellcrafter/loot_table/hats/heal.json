@@ -49,14 +49,8 @@
             "mode": "replace_all",
             "lore": [
                 {
-                    "translate": "spellcrafter.hat.heal.description.1",
-                    "fallback": "A soothing hat that restores its",
-                    "color": "gray",
-                    "italic": false
-                },
-                {
-                    "translate": "spellcrafter.hat.heal.description.2",
-                    "fallback": "wearer's vitality over time",
+                    "translate": "spellcrafter.hat.heal.description",
+                    "fallback": "A soothing hat that restores its wearer's vitality over time",
                     "color": "gray",
                     "italic": false
                 },

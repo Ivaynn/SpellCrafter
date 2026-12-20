@@ -49,14 +49,8 @@
             "mode": "replace_all",
             "lore": [
                 {
-                    "translate": "spellcrafter.hat.big.description.1",
-                    "fallback": "A massive hat that enlarges its",
-                    "color": "gray",
-                    "italic": false
-                },
-                {
-                    "translate": "spellcrafter.hat.big.description.2",
-                    "fallback": "wearer to match its size",
+                    "translate": "spellcrafter.hat.big.description",
+                    "fallback": "A massive hat that enlarges its wearer to match its size",
                     "color": "gray",
                     "italic": false
                 }

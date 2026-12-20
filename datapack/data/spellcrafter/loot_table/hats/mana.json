@@ -49,14 +49,8 @@
             "mode": "replace_all",
             "lore": [
                 {
-                    "translate": "spellcrafter.hat.mana.description.1",
-                    "fallback": "A magical hat that channels",
-                    "color": "gray",
-                    "italic": false
-                },
-                {
-                    "translate": "spellcrafter.hat.mana.description.2",
-                    "fallback": "its wearer's mana flow",
+                    "translate": "spellcrafter.hat.mana.description",
+                    "fallback": "A magical hat that channels its wearer's mana flow",
                     "color": "gray",
                     "italic": false
                 },

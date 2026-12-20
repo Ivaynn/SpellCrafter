@@ -190,7 +190,7 @@ class Spell:
         self.cooldown = int(d.get('cooldown', 0))
         self.type = SpellType[str(d['type']).upper()]
         self.wand_mod = bool(d.get('wandModifier', False))
-        self.description: list[str] = d['description']
+        self.description = str(d['description'])
         self.stats = SpellStats()
 
         if 'stats' in d.keys():
@@ -210,7 +210,7 @@ class Spell:
 
         lore: list[dict] = [{'text':f'◆ {self.mana}','color':'aqua','italic':False,'extra':[{'text':f'   ⌚ {round_cooldown(self.cooldown/20)}','color':'gray','italic':False}]}]
         lore.append({'text':''})
-        lore.extend([{'translate':f'spellcrafter.spell.{self}.description.{i+1}','fallback':line,'color':'gray','italic':False} for i, line in enumerate(self.description)])
+        lore.append({'translate':f'spellcrafter.spell.{self}.description','fallback':self.description,'color':'gray','italic':False}) # wrapped by the client (26.4+)
         if self.stats:
             lore.append({'text':''})
         if self.stats.damage is not None:
@@ -239,8 +239,7 @@ class Spell:
         d = deepcopy(ADVANCEMENT)
 
         desc: list[dict] = [{'text':f'\n◆ {self.mana}','color':'aqua'},{'text':f'   ⌚ {round_cooldown(self.cooldown/20)}\n\n','color':'gray'}]
-        for i, line in enumerate(self.description):
-            desc.extend([{'translate':f'spellcrafter.spell.{self}.description.{i+1}','fallback':line,'color':'gray','italic':False},{'text':' '}])
+        desc.append({'translate':f'spellcrafter.spell.{self}.description','fallback':self.description,'color':'gray','italic':False})
         desc.append({'text':'\n'})
         if self.stats.damage is not None:
             desc.append({'text':'\n','color':'gray','extra':[{'translate':'spellcrafter.stat.damage.name','fallback':'Damage'},{'text':': '},{'text':f'{round_stat(self.stats.damage/2)} ❤','color':'red'}]})
@@ -503,8 +502,7 @@ def main() -> None:
 
     for spell in spells:
         translations[f'spellcrafter.spell.{spell}.name'] = spell.display_name
-        for i, line in enumerate(spell.description):
-            translations[f'spellcrafter.spell.{spell}.description.{i+1}'] = line
+        translations[f'spellcrafter.spell.{spell}.description'] = spell.description
 
     save_json(translations, resources_root / 'assets/spellcrafter/lang/en_us.json', indent=4)
 

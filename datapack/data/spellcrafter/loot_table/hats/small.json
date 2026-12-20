@@ -49,14 +49,8 @@
             "mode": "replace_all",
             "lore": [
                 {
-                    "translate": "spellcrafter.hat.small.description.1",
-                    "fallback": "A tiny hat that shrinks its",
-                    "color": "gray",
-                    "italic": false
-                },
-                {
-                    "translate": "spellcrafter.hat.small.description.2",
-                    "fallback": "wearer for a perfect fit",
+                    "translate": "spellcrafter.hat.small.description",
+                    "fallback": "A tiny hat that shrinks its wearer for a perfect fit",
                     "color": "gray",
                     "italic": false
                 }

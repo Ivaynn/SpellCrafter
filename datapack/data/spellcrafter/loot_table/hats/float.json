@@ -49,14 +49,8 @@
             "mode": "replace_all",
             "lore": [
                 {
-                    "translate": "spellcrafter.hat.float.description.1",
-                    "fallback": "A light hat that gently lifts",
-                    "color": "gray",
-                    "italic": false
-                },
-                {
-                    "translate": "spellcrafter.hat.float.description.2",
-                    "fallback": "the wearer's steps",
+                    "translate": "spellcrafter.hat.float.description",
+                    "fallback": "A light hat that gently lifts the wearer's steps",
                     "color": "gray",
                     "italic": false
                 }

@@ -9,9 +9,7 @@
     "cooldown": 15,
     "type": "projectile",
     "wandModifier": false,
-    "description": [
-      "Basic offensive magic"
-    ],
+    "description": "Basic offensive magic",
     "stats": {
       "damage": 4,
       "range": 25,
@@ -28,9 +26,7 @@
     "cooldown": 20,
     "type": "projectile",
     "wandModifier": false,
-    "description": [
-      "A slow fire projectile"
-    ],
+    "description": "A slow fire projectile",
     "stats": {
       "damage": 6,
       "range": 10,
@@ -47,10 +43,7 @@
     "cooldown": 20,
     "type": "projectile",
     "wandModifier": false,
-    "description": [
-      "An instant bolt that damages",
-      "everything on its path"
-    ],
+    "description": "An instant bolt that damages everything on its path",
     "stats": {
       "damage": 4,
       "range": 10
@@ -66,10 +59,7 @@
     "cooldown": 25,
     "type": "instant",
     "wandModifier": false,
-    "description": [
-      "Deals damage in",
-      "a large radius"
-    ],
+    "description": "Deals damage in a large radius",
     "stats": {
       "damage": 10
     }
@@ -84,9 +74,7 @@
     "cooldown": 60,
     "type": "instant",
     "wandModifier": false,
-    "description": [
-      "Heals targets in a small radius"
-    ],
+    "description": "Heals targets in a small radius",
     "stats": {
       "heal": 4
     }
@@ -101,12 +89,7 @@
     "cooldown": 40,
     "type": "modifier",
     "wandModifier": false,
-    "description": [
-      "Clones the next projectile, including",
-      "every spell after it. Duplicates the",
-      "mana cost of other clone modifiers",
-      "after this one"
-    ]
+    "description": "Clones the next projectile, including every spell after it. Duplicates the mana cost of other clone modifiers after this one"
   },
   {
     "id": 7,
@@ -118,10 +101,7 @@
     "cooldown": 4,
     "type": "modifier",
     "wandModifier": true,
-    "description": [
-      "Increases the damage of",
-      "the next projectile"
-    ],
+    "description": "Increases the damage of the next projectile",
     "stats": {
       "damage_mod": 2
     }
@@ -136,10 +116,7 @@
     "cooldown": 0,
     "type": "modifier",
     "wandModifier": true,
-    "description": [
-      "Makes the next projectile follow",
-      "your facing direction"
-    ]
+    "description": "Makes the next projectile follow your facing direction"
   },
   {
     "id": 9,
@@ -151,10 +128,7 @@
     "cooldown": 0,
     "type": "modifier",
     "wandModifier": true,
-    "description": [
-      "Makes the next projectile follow",
-      "the nearest target"
-    ],
+    "description": "Makes the next projectile follow the nearest target",
     "stats": {
       "range_mod": -10
     }
@@ -169,11 +143,7 @@
     "cooldown": 0,
     "type": "special",
     "wandModifier": true,
-    "description": [
-      "Casts all the remaining spells",
-      "simultaneously with reduced",
-      "accuracy"
-    ]
+    "description": "Casts all the remaining spells simultaneously with reduced accuracy"
   },
   {
     "id": 11,
@@ -185,11 +155,7 @@
     "cooldown": 40,
     "type": "modifier",
     "wandModifier": true,
-    "description": [
-      "Creates two copies of the next",
-      "projectile, one on each side.",
-      "Copies deal reduced damage"
-    ]
+    "description": "Creates two copies of the next projectile, one on each side. Copies deal reduced damage"
   },
   {
     "id": 12,
@@ -201,10 +167,7 @@
     "cooldown": 10,
     "type": "modifier",
     "wandModifier": true,
-    "description": [
-      "Points the next projectile in",
-      "a random direction"
-    ]
+    "description": "Points the next projectile in a random direction"
   },
   {
     "id": 13,
@@ -216,10 +179,7 @@
     "cooldown": 0,
     "type": "modifier",
     "wandModifier": true,
-    "description": [
-      "Decreases the range of",
-      "the next projectile"
-    ],
+    "description": "Decreases the range of the next projectile",
     "stats": {
       "range_mod": -5
     }
@@ -234,10 +194,7 @@
     "cooldown": 0,
     "type": "modifier",
     "wandModifier": true,
-    "description": [
-      "Increases the range of",
-      "the next projectile"
-    ],
+    "description": "Increases the range of the next projectile",
     "stats": {
       "range_mod": 5
     }
@@ -252,10 +209,7 @@
     "cooldown": 0,
     "type": "modifier",
     "wandModifier": true,
-    "description": [
-      "Decreases the travel speed",
-      "of the next projectile"
-    ],
+    "description": "Decreases the travel speed of the next projectile",
     "stats": {
       "speed_mod": -2
     }
@@ -270,10 +224,7 @@
     "cooldown": 0,
     "type": "modifier",
     "wandModifier": true,
-    "description": [
-      "Increases the travel speed",
-      "of the next projectile"
-    ],
+    "description": "Increases the travel speed of the next projectile",
     "stats": {
       "speed_mod": 2
     }
@@ -288,10 +239,7 @@
     "cooldown": 10,
     "type": "modifier",
     "wandModifier": true,
-    "description": [
-      "Greatly increases the damage",
-      "of the next projectile"
-    ],
+    "description": "Greatly increases the damage of the next projectile",
     "stats": {
       "damage_mod": 4,
       "range_mod": -10,
@@ -308,10 +256,7 @@
     "cooldown": 5,
     "type": "modifier",
     "wandModifier": true,
-    "description": [
-      "Greatly increases the range",
-      "of the next projectile"
-    ],
+    "description": "Greatly increases the range of the next projectile",
     "stats": {
       "damage_mod": -2,
       "range_mod": 20
@@ -327,10 +272,7 @@
     "cooldown": 5,
     "type": "modifier",
     "wandModifier": true,
-    "description": [
-      "Greatly increases the speed",
-      "of the next projectile"
-    ],
+    "description": "Greatly increases the speed of the next projectile",
     "stats": {
       "damage_mod": -2,
       "speed_mod": 8
@@ -346,10 +288,7 @@
     "cooldown": 6,
     "type": "instant",
     "wandModifier": false,
-    "description": [
-      "Deals damage in",
-      "a small radius"
-    ],
+    "description": "Deals damage in a small radius",
     "stats": {
       "damage": 6
     }
@@ -364,9 +303,7 @@
     "cooldown": 60,
     "type": "instant",
     "wandModifier": false,
-    "description": [
-      "Summons a vex"
-    ]
+    "description": "Summons a vex"
   },
   {
     "id": 22,
@@ -378,10 +315,7 @@
     "cooldown": 10,
     "type": "instant",
     "wandModifier": false,
-    "description": [
-      "Instantly teleports you to",
-      "the location of this spell"
-    ]
+    "description": "Instantly teleports you to the location of this spell"
   },
   {
     "id": 23,
@@ -393,9 +327,7 @@
     "cooldown": 60,
     "type": "instant",
     "wandModifier": false,
-    "description": [
-      "Summons a bat"
-    ]
+    "description": "Summons a bat"
   },
   {
     "id": 24,
@@ -407,11 +339,7 @@
     "cooldown": 10,
     "type": "instant",
     "wandModifier": false,
-    "description": [
-      "Summons a magic crystal that shoots",
-      "lasers. Consecutive copies of this",
-      "spell merge to empower the crystal"
-    ]
+    "description": "Summons a magic crystal that shoots lasers. Consecutive copies of this spell merge to empower the crystal"
   },
   {
     "id": 25,
@@ -423,9 +351,7 @@
     "cooldown": 50,
     "type": "instant",
     "wandModifier": false,
-    "description": [
-      "Stops magic in a large radius"
-    ]
+    "description": "Stops magic in a large radius"
   },
   {
     "id": 26,
@@ -437,10 +363,7 @@
     "cooldown": 30,
     "type": "modifier",
     "wandModifier": true,
-    "description": [
-      "Causes the next projectile to",
-      "phase through blocks"
-    ],
+    "description": "Causes the next projectile to phase through blocks",
     "stats": {
       "speed_mod": -4
     }
@@ -455,10 +378,7 @@
     "cooldown": 15,
     "type": "instant",
     "wandModifier": false,
-    "description": [
-      "You swap places with",
-      "the closest target"
-    ]
+    "description": "You swap places with the closest target"
   },
   {
     "id": 28,
@@ -470,10 +390,7 @@
     "cooldown": 0,
     "type": "modifier",
     "wandModifier": true,
-    "description": [
-      "Makes the next projectile",
-      "curve downwards"
-    ]
+    "description": "Makes the next projectile curve downwards"
   },
   {
     "id": 29,
@@ -485,10 +402,7 @@
     "cooldown": 0,
     "type": "modifier",
     "wandModifier": true,
-    "description": [
-      "Makes the next projectile",
-      "curve upwards"
-    ]
+    "description": "Makes the next projectile curve upwards"
   },
   {
     "id": 30,
@@ -500,10 +414,7 @@
     "cooldown": 15,
     "type": "projectile",
     "wandModifier": false,
-    "description": [
-      "A slow projectile that reveals",
-      "enemies on its path"
-    ],
+    "description": "A slow projectile that reveals enemies on its path",
     "stats": {
       "damage": 0,
       "range": 40,
@@ -520,10 +431,7 @@
     "cooldown": 20,
     "type": "projectile",
     "wandModifier": false,
-    "description": [
-      "Devours nearby projectiles,",
-      "absorbing their power"
-    ],
+    "description": "Devours nearby projectiles, absorbing their power",
     "stats": {
       "damage": 2,
       "range": 10,
@@ -540,11 +448,7 @@
     "cooldown": 50,
     "type": "modifier",
     "wandModifier": true,
-    "description": [
-      "Turns the next projectile into",
-      "an instant burst of energy,",
-      "ignoring its speed"
-    ],
+    "description": "Turns the next projectile into an instant burst of energy, ignoring its speed",
     "stats": {
       "range_mod": -20
     }
@@ -559,10 +463,7 @@
     "cooldown": 0,
     "type": "modifier",
     "wandModifier": true,
-    "description": [
-      "Causes the next projectile to",
-      "pierce through multiple targets"
-    ]
+    "description": "Causes the next projectile to pierce through multiple targets"
   },
   {
     "id": 34,
@@ -574,10 +475,7 @@
     "cooldown": 15,
     "type": "instant",
     "wandModifier": false,
-    "description": [
-      "Teleports the closest target",
-      "to you"
-    ]
+    "description": "Teleports the closest target to you"
   },
   {
     "id": 35,
@@ -589,11 +487,7 @@
     "cooldown": 20,
     "type": "instant",
     "wandModifier": false,
-    "description": [
-      "Summons a slime. Consecutive copies",
-      "of this spell merge to create a",
-      "tower of slimes"
-    ]
+    "description": "Summons a slime. Consecutive copies of this spell merge to create a tower of slimes"
   },
   {
     "id": 36,
@@ -605,9 +499,7 @@
     "cooldown": 60,
     "type": "instant",
     "wandModifier": false,
-    "description": [
-      "Summons an endermite"
-    ]
+    "description": "Summons an endermite"
   },
   {
     "id": 37,
@@ -619,10 +511,7 @@
     "cooldown": 20,
     "type": "instant",
     "wandModifier": false,
-    "description": [
-      "Shoots an arrow with",
-      "your facing direction"
-    ]
+    "description": "Shoots an arrow with your facing direction"
   },
   {
     "id": 38,
@@ -634,9 +523,7 @@
     "cooldown": 10,
     "type": "instant",
     "wandModifier": false,
-    "description": [
-      "Launches a random firework rocket"
-    ]
+    "description": "Launches a random firework rocket"
   },
   {
     "id": 39,
@@ -648,10 +535,7 @@
     "cooldown": 50,
     "type": "projectile",
     "wandModifier": false,
-    "description": [
-      "A homing shulker bullet that",
-      "inflicts levitation on its target"
-    ],
+    "description": "A homing shulker bullet that inflicts levitation on its target",
     "stats": {
       "damage": 2,
       "range": 15,
@@ -668,10 +552,7 @@
     "cooldown": 0,
     "type": "modifier",
     "wandModifier": true,
-    "description": [
-      "Prevents the next projectile",
-      "from dealing any damage"
-    ]
+    "description": "Prevents the next projectile from dealing any damage"
   },
   {
     "id": 41,
@@ -683,10 +564,7 @@
     "cooldown": 0,
     "type": "modifier",
     "wandModifier": true,
-    "description": [
-      "Conceals the next projectile's",
-      "trail, but cuts its damage in half"
-    ]
+    "description": "Conceals the next projectile's trail, but cuts its damage in half"
   },
   {
     "id": 42,
@@ -698,10 +576,7 @@
     "cooldown": 0,
     "type": "modifier",
     "wandModifier": true,
-    "description": [
-      "Replaces the next projectile's",
-      "trail with a colorful one"
-    ]
+    "description": "Replaces the next projectile's trail with a colorful one"
   },
   {
     "id": 43,
@@ -713,10 +588,7 @@
     "cooldown": 0,
     "type": "modifier",
     "wandModifier": true,
-    "description": [
-      "Gives the next projectile a",
-      "Z-shaped trajectory"
-    ]
+    "description": "Gives the next projectile a Z-shaped trajectory"
   },
   {
     "id": 44,
@@ -728,11 +600,7 @@
     "cooldown": -8,
     "type": "modifier",
     "wandModifier": true,
-    "description": [
-      "Gives the next projectile an",
-      "unpredictable trajectory with",
-      "random speed and range"
-    ]
+    "description": "Gives the next projectile an unpredictable trajectory with random speed and range"
   },
   {
     "id": 45,
@@ -744,10 +612,7 @@
     "cooldown": 0,
     "type": "modifier",
     "wandModifier": true,
-    "description": [
-      "Casts the next projectile",
-      "a short distance forward"
-    ]
+    "description": "Casts the next projectile a short distance forward"
   },
   {
     "id": 46,
@@ -759,9 +624,7 @@
     "cooldown": 4,
     "type": "projectile",
     "wandModifier": false,
-    "description": [
-      "An empty projectile"
-    ]
+    "description": "An empty projectile"
   },
   {
     "id": 47,
@@ -773,9 +636,7 @@
     "cooldown": 10,
     "type": "special",
     "wandModifier": false,
-    "description": [
-      "Reduces the wand's mana cost"
-    ]
+    "description": "Reduces the wand's mana cost"
   },
   {
     "id": 48,
@@ -787,9 +648,7 @@
     "cooldown": -20,
     "type": "special",
     "wandModifier": false,
-    "description": [
-      "Reduces the wand's cooldown"
-    ]
+    "description": "Reduces the wand's cooldown"
   },
   {
     "id": 49,
@@ -801,11 +660,7 @@
     "cooldown": 100,
     "type": "instant",
     "wandModifier": false,
-    "description": [
-      "Shields targets in a small",
-      "radius, stopping all damage",
-      "for a brief moment"
-    ]
+    "description": "Shields targets in a small radius, stopping all damage for a brief moment"
   },
   {
     "id": 50,
@@ -817,10 +672,7 @@
     "cooldown": 4,
     "type": "special",
     "wandModifier": false,
-    "description": [
-      "Casts a copy of the next",
-      "spell in the wand"
-    ]
+    "description": "Casts a copy of the next spell in the wand"
   },
   {
     "id": 51,
@@ -832,10 +684,7 @@
     "cooldown": 0,
     "type": "modifier",
     "wandModifier": true,
-    "description": [
-      "Gives the next projectile a",
-      "spiral trajectory"
-    ]
+    "description": "Gives the next projectile a spiral trajectory"
   },
   {
     "id": 52,
@@ -847,11 +696,7 @@
     "cooldown": 0,
     "type": "special",
     "wandModifier": true,
-    "description": [
-      "Randomly sorts all spells",
-      "after this one, reducing",
-      "their mana cost"
-    ]
+    "description": "Randomly sorts all spells after this one, reducing their mana cost"
   },
   {
     "id": 53,
@@ -863,10 +708,7 @@
     "cooldown": 6,
     "type": "projectile",
     "wandModifier": false,
-    "description": [
-      "A quick projectile that inflicts",
-      "poison on its target"
-    ],
+    "description": "A quick projectile that inflicts poison on its target",
     "stats": {
       "damage": 2,
       "range": 40,
@@ -883,10 +725,7 @@
     "cooldown": 0,
     "type": "modifier",
     "wandModifier": true,
-    "description": [
-      "Points the next projectile at",
-      "the nearest target"
-    ],
+    "description": "Points the next projectile at the nearest target",
     "stats": {
       "range_mod": -5
     }
@@ -901,10 +740,7 @@
     "cooldown": 0,
     "type": "modifier",
     "wandModifier": true,
-    "description": [
-      "Gradually increases the damage",
-      "of the next projectile over time"
-    ]
+    "description": "Gradually increases the damage of the next projectile over time"
   },
   {
     "id": 56,
@@ -916,10 +752,7 @@
     "cooldown": 30,
     "type": "instant",
     "wandModifier": false,
-    "description": [
-      "Summons evoker fangs at every",
-      "target in a small radius"
-    ]
+    "description": "Summons evoker fangs at every target in a small radius"
   },
   {
     "id": 57,
@@ -931,10 +764,7 @@
     "cooldown": 25,
     "type": "projectile",
     "wandModifier": false,
-    "description": [
-      "Freezes its surroundings",
-      "and slows targets"
-    ],
+    "description": "Freezes its surroundings and slows targets",
     "stats": {
       "damage": 4,
       "range": 15,
@@ -951,10 +781,7 @@
     "cooldown": -4,
     "type": "projectile",
     "wandModifier": false,
-    "description": [
-      "A slow projectile that destroys",
-      "blocks on its path"
-    ],
+    "description": "A slow projectile that destroys blocks on its path",
     "stats": {
       "damage": 0,
       "range": 2,
@@ -971,11 +798,7 @@
     "cooldown": 0,
     "type": "modifier",
     "wandModifier": true,
-    "description": [
-      "Stops the next projectile from",
-      "moving. Its lifetime depends on",
-      "its range: 5m = 1s"
-    ]
+    "description": "Stops the next projectile from moving. Its lifetime depends on its range: 5m = 1s"
   },
   {
     "id": 60,
@@ -987,11 +810,7 @@
     "cooldown": 5,
     "type": "projectile",
     "wandModifier": false,
-    "description": [
-      "Consecutive copies of this",
-      "spell merge into a stronger",
-      "projectile"
-    ],
+    "description": "Consecutive copies of this spell merge into a stronger projectile",
     "stats": {
       "damage": 3,
       "range": 10,
@@ -1008,11 +827,7 @@
     "cooldown": 0,
     "type": "modifier",
     "wandModifier": true,
-    "description": [
-      "Causes the next projectile to",
-      "slow down, then accelerate",
-      "back towards its initial position"
-    ]
+    "description": "Causes the next projectile to slow down, then accelerate back towards its initial position"
   },
   {
     "id": 62,
@@ -1024,10 +839,7 @@
     "cooldown": 0,
     "type": "modifier",
     "wandModifier": true,
-    "description": [
-      "Causes the next projectile to",
-      "shoot backwards"
-    ]
+    "description": "Causes the next projectile to shoot backwards"
   },
   {
     "id": 63,
@@ -1039,10 +851,7 @@
     "cooldown": 10,
     "type": "projectile",
     "wandModifier": false,
-    "description": [
-      "A quick projectile that returns",
-      "to its initial position"
-    ],
+    "description": "A quick projectile that returns to its initial position",
     "stats": {
       "damage": 6,
       "range": 55,
@@ -1059,11 +868,7 @@
     "cooldown": 0,
     "type": "special",
     "wandModifier": false,
-    "description": [
-      "Increases the wand's attack",
-      "damage, but drains your mana",
-      "while holding it"
-    ]
+    "description": "Increases the wand's attack damage, but drains your mana while holding it"
   },
   {
     "id": 65,
@@ -1075,10 +880,7 @@
     "cooldown": 15,
     "type": "projectile",
     "wandModifier": false,
-    "description": [
-      "Deals more damage the",
-      "faster it moves"
-    ],
+    "description": "Deals more damage the faster it moves",
     "stats": {
       "damage": 0,
       "range": 15,
@@ -1095,10 +897,7 @@
     "cooldown": 0,
     "type": "modifier",
     "wandModifier": true,
-    "description": [
-      "Gradually increases the speed",
-      "of the next projectile over time"
-    ]
+    "description": "Gradually increases the speed of the next projectile over time"
   },
   {
     "id": 67,
@@ -1110,10 +909,7 @@
     "cooldown": 0,
     "type": "modifier",
     "wandModifier": true,
-    "description": [
-      "Gives the next projectile a",
-      "wave trajectory"
-    ]
+    "description": "Gives the next projectile a wave trajectory"
   },
   {
     "id": 68,
@@ -1125,10 +921,7 @@
     "cooldown": 0,
     "type": "modifier",
     "wandModifier": true,
-    "description": [
-      "Teleports the next projectile",
-      "to the nearest target"
-    ]
+    "description": "Teleports the next projectile to the nearest target"
   },
   {
     "id": 69,
@@ -1140,10 +933,7 @@
     "cooldown": 0,
     "type": "special",
     "wandModifier": false,
-    "description": [
-      "Obfuscates the spells on the",
-      "wand's item description"
-    ]
+    "description": "Obfuscates the spells on the wand's item description"
   },
   {
     "id": 70,
@@ -1155,10 +945,7 @@
     "cooldown": 0,
     "type": "special",
     "wandModifier": false,
-    "description": [
-      "Prevents other players from",
-      "editing the wand"
-    ]
+    "description": "Prevents other players from editing the wand"
   },
   {
     "id": 71,
@@ -1170,10 +957,7 @@
     "cooldown": 40,
     "type": "instant",
     "wandModifier": false,
-    "description": [
-      "Clears all effects from",
-      "targets in a small radius"
-    ]
+    "description": "Clears all effects from targets in a small radius"
   },
   {
     "id": 72,
@@ -1185,9 +969,7 @@
     "cooldown": 60,
     "type": "instant",
     "wandModifier": false,
-    "description": [
-      "Summons an angry goat"
-    ]
+    "description": "Summons an angry goat"
   },
   {
     "id": 73,
@@ -1199,11 +981,7 @@
     "cooldown": 100,
     "type": "instant",
     "wandModifier": false,
-    "description": [
-      "Creates a smoke bomb that",
-      "turns targets invisible for",
-      "a brief moment"
-    ]
+    "description": "Creates a smoke bomb that turns targets invisible for a brief moment"
   },
   {
     "id": 74,
@@ -1215,9 +993,7 @@
     "cooldown": 40,
     "type": "instant",
     "wandModifier": false,
-    "description": [
-      "Blinds anyone looking at it"
-    ]
+    "description": "Blinds anyone looking at it"
   },
   {
     "id": 75,
@@ -1229,11 +1005,7 @@
     "cooldown": 20,
     "type": "instant",
     "wandModifier": false,
-    "description": [
-      "Summons a magma cube. Consecutive",
-      "copies of this spell merge to",
-      "increase the magma cube's size"
-    ]
+    "description": "Summons a magma cube. Consecutive copies of this spell merge to increase the magma cube's size"
   },
   {
     "id": 76,
@@ -1245,10 +1017,7 @@
     "cooldown": 0,
     "type": "modifier",
     "wandModifier": true,
-    "description": [
-      "Makes the next projectile",
-      "follow you"
-    ]
+    "description": "Makes the next projectile follow you"
   },
   {
     "id": 77,
@@ -1260,11 +1029,7 @@
     "cooldown": 0,
     "type": "modifier",
     "wandModifier": true,
-    "description": [
-      "Prevents the next projectile",
-      "from hitting you, but cuts its",
-      "damage in half"
-    ]
+    "description": "Prevents the next projectile from hitting you, but cuts its damage in half"
   },
   {
     "id": 78,
@@ -1276,10 +1041,7 @@
     "cooldown": 25,
     "type": "projectile",
     "wandModifier": false,
-    "description": [
-      "A quick projectile that",
-      "bounces between targets"
-    ],
+    "description": "A quick projectile that bounces between targets",
     "stats": {
       "damage": 3,
       "range": 50,
@@ -1296,10 +1058,7 @@
     "cooldown": 40,
     "type": "projectile",
     "wandModifier": false,
-    "description": [
-      "An instant bolt that damages",
-      "everything on its path"
-    ],
+    "description": "An instant bolt that damages everything on its path",
     "stats": {
       "damage": 6,
       "range": 15
@@ -1315,10 +1074,7 @@
     "cooldown": 50,
     "type": "projectile",
     "wandModifier": false,
-    "description": [
-      "A quick projectile that can be",
-      "especially dangerous near water"
-    ],
+    "description": "A quick projectile that can be especially dangerous near water",
     "stats": {
       "damage": 8,
       "range": 15
@@ -1334,10 +1090,7 @@
     "cooldown": 0,
     "type": "modifier",
     "wandModifier": true,
-    "description": [
-      "Makes the next projectile",
-      "bounce on walls"
-    ]
+    "description": "Makes the next projectile bounce on walls"
   },
   {
     "id": 82,
@@ -1349,10 +1102,7 @@
     "cooldown": 10,
     "type": "instant",
     "wandModifier": false,
-    "description": [
-      "Shoots a wind charge with",
-      "your facing direction"
-    ]
+    "description": "Shoots a wind charge with your facing direction"
   },
   {
     "id": 83,
@@ -1364,11 +1114,7 @@
     "cooldown": 0,
     "type": "special",
     "wandModifier": false,
-    "description": [
-      "Increases the wand's attack",
-      "range, but drains your mana",
-      "while holding it"
-    ]
+    "description": "Increases the wand's attack range, but drains your mana while holding it"
   },
   {
     "id": 84,
@@ -1380,11 +1126,7 @@
     "cooldown": 0,
     "type": "special",
     "wandModifier": false,
-    "description": [
-      "Increases your movement",
-      "speed, but drains your mana",
-      "while holding the wand"
-    ]
+    "description": "Increases your movement speed, but drains your mana while holding the wand"
   },
   {
     "id": 85,
@@ -1396,10 +1138,7 @@
     "cooldown": 30,
     "type": "instant",
     "wandModifier": false,
-    "description": [
-      "Makes projectiles in a large",
-      "radius point away from this"
-    ]
+    "description": "Makes projectiles in a large radius point away from this"
   },
   {
     "id": 86,
@@ -1411,10 +1150,7 @@
     "cooldown": 30,
     "type": "instant",
     "wandModifier": false,
-    "description": [
-      "Makes projectiles in a large",
-      "radius point towards this"
-    ]
+    "description": "Makes projectiles in a large radius point towards this"
   },
   {
     "id": 87,
@@ -1426,10 +1162,7 @@
     "cooldown": 0,
     "type": "modifier",
     "wandModifier": true,
-    "description": [
-      "Makes the next projectile",
-      "orbit around you"
-    ],
+    "description": "Makes the next projectile orbit around you",
     "stats": {
       "range_mod": 20
     }
@@ -1444,11 +1177,7 @@
     "cooldown": 0,
     "type": "special",
     "wandModifier": false,
-    "description": [
-      "Casts one extra projectile",
-      "simultaneously with reduced",
-      "accuracy"
-    ]
+    "description": "Casts one extra projectile simultaneously with reduced accuracy"
   },
   {
     "id": 89,
@@ -1460,11 +1189,7 @@
     "cooldown": 0,
     "type": "special",
     "wandModifier": false,
-    "description": [
-      "Casts two extra projectiles",
-      "simultaneously with reduced",
-      "accuracy"
-    ]
+    "description": "Casts two extra projectiles simultaneously with reduced accuracy"
   },
   {
     "id": 90,
@@ -1476,10 +1201,7 @@
     "cooldown": 60,
     "type": "instant",
     "wandModifier": false,
-    "description": [
-      "Deals great damage",
-      "in a large radius"
-    ],
+    "description": "Deals great damage in a large radius",
     "stats": {
       "damage": 20
     }
@@ -1494,10 +1216,7 @@
     "cooldown": 30,
     "type": "projectile",
     "wandModifier": false,
-    "description": [
-      "Shoots a projectile that applies",
-      "the wither effect"
-    ],
+    "description": "Shoots a projectile that applies the wither effect",
     "stats": {
       "damage": 6,
       "range": 40,
@@ -1514,10 +1233,7 @@
     "cooldown": 5,
     "type": "special",
     "wandModifier": false,
-    "description": [
-      "Skips the next spell, setting its",
-      "cooldown and mana cost to 0"
-    ]
+    "description": "Skips the next spell, setting its cooldown and mana cost to 0"
   },
   {
     "id": 93,
@@ -1529,10 +1245,7 @@
     "cooldown": 4,
     "type": "special",
     "wandModifier": false,
-    "description": [
-      "Casts a copy of the last",
-      "spell in the wand"
-    ]
+    "description": "Casts a copy of the last spell in the wand"
   },
   {
     "id": 94,
@@ -1544,11 +1257,7 @@
     "cooldown": -4,
     "type": "projectile",
     "wandModifier": false,
-    "description": [
-      "An upgraded version of the Drill,",
-      "a slow projectile that destroys",
-      "blocks on its path"
-    ],
+    "description": "An upgraded version of the Drill, a slow projectile that destroys blocks on its path",
     "stats": {
       "damage": 0,
       "range": 2,
@@ -1565,10 +1274,7 @@
     "cooldown": 4,
     "type": "special",
     "wandModifier": true,
-    "description": [
-      "Inverts the order of all",
-      "spells after this one"
-    ]
+    "description": "Inverts the order of all spells after this one"
   },
   {
     "id": 96,
@@ -1580,10 +1286,7 @@
     "cooldown": 4,
     "type": "special",
     "wandModifier": false,
-    "description": [
-      "Casts a copy of a random",
-      "spell after this one"
-    ]
+    "description": "Casts a copy of a random spell after this one"
   },
   {
     "id": 97,
@@ -1595,10 +1298,7 @@
     "cooldown": 5,
     "type": "instant",
     "wandModifier": false,
-    "description": [
-      "Forces the nearest target's",
-      "wand to fire"
-    ]
+    "description": "Forces the nearest target's wand to fire"
   },
   {
     "id": 98,
@@ -1610,10 +1310,7 @@
     "cooldown": 12,
     "type": "projectile",
     "wandModifier": false,
-    "description": [
-      "A projectile that heals you",
-      "if it hits a target"
-    ],
+    "description": "A projectile that heals you if it hits a target",
     "stats": {
       "damage": 2,
       "range": 15,
@@ -1631,11 +1328,7 @@
     "cooldown": 10,
     "type": "projectile",
     "wandModifier": false,
-    "description": [
-      "A projectile that steals a",
-      "fraction of the target's",
-      "mana for you"
-    ],
+    "description": "A projectile that steals a fraction of the target's mana for you",
     "stats": {
       "damage": 0,
       "range": 15,
@@ -1652,10 +1345,7 @@
     "cooldown": 15,
     "type": "projectile",
     "wandModifier": false,
-    "description": [
-      "Stationary, turns into a copy",
-      "of the nearest projectile"
-    ],
+    "description": "Stationary, turns into a copy of the nearest projectile",
     "stats": {
       "damage": 0,
       "range": 0
@@ -1671,10 +1361,7 @@
     "cooldown": 40,
     "type": "projectile",
     "wandModifier": false,
-    "description": [
-      "A projectile that heals",
-      "its targets"
-    ],
+    "description": "A projectile that heals its targets",
     "stats": {
       "damage": 0,
       "range": 15,
@@ -1692,10 +1379,7 @@
     "cooldown": 30,
     "type": "projectile",
     "wandModifier": false,
-    "description": [
-      "A projectile that also damages",
-      "you when it hits a target"
-    ],
+    "description": "A projectile that also damages you when it hits a target",
     "stats": {
       "damage": 12,
       "range": 50,
@@ -1712,9 +1396,7 @@
     "cooldown": 0,
     "type": "modifier",
     "wandModifier": true,
-    "description": [
-      "Points the next projectile up"
-    ]
+    "description": "Points the next projectile up"
   },
   {
     "id": 104,
@@ -1726,9 +1408,7 @@
     "cooldown": 0,
     "type": "modifier",
     "wandModifier": true,
-    "description": [
-      "Points the next projectile down"
-    ]
+    "description": "Points the next projectile down"
   },
   {
     "id": 105,
@@ -1740,10 +1420,7 @@
     "cooldown": 0,
     "type": "modifier",
     "wandModifier": true,
-    "description": [
-      "Casts the next projectile",
-      "a short distance above"
-    ]
+    "description": "Casts the next projectile a short distance above"
   },
   {
     "id": 106,
@@ -1755,10 +1432,7 @@
     "cooldown": 0,
     "type": "modifier",
     "wandModifier": true,
-    "description": [
-      "Casts the next projectile",
-      "a short distance below"
-    ]
+    "description": "Casts the next projectile a short distance below"
   },
   {
     "id": 107,
@@ -1770,10 +1444,7 @@
     "cooldown": 0,
     "type": "modifier",
     "wandModifier": true,
-    "description": [
-      "Casts the next projectile",
-      "a short distance behind"
-    ]
+    "description": "Casts the next projectile a short distance behind"
   },
   {
     "id": 108,
@@ -1785,10 +1456,7 @@
     "cooldown": 0,
     "type": "modifier",
     "wandModifier": true,
-    "description": [
-      "Teleports the next projectile",
-      "to you"
-    ]
+    "description": "Teleports the next projectile to you"
   },
   {
     "id": 109,
@@ -1800,10 +1468,7 @@
     "cooldown": 0,
     "type": "modifier",
     "wandModifier": true,
-    "description": [
-      "Points the next projectile",
-      "at you"
-    ]
+    "description": "Points the next projectile at you"
   },
   {
     "id": 110,
@@ -1815,10 +1480,7 @@
     "cooldown": 0,
     "type": "modifier",
     "wandModifier": true,
-    "description": [
-      "Gives the next projectile",
-      "your facing direction"
-    ]
+    "description": "Gives the next projectile your facing direction"
   },
   {
     "id": 111,
@@ -1830,10 +1492,7 @@
     "cooldown": 4,
     "type": "projectile",
     "wandModifier": false,
-    "description": [
-      "Stationary, lasts for 3 seconds.",
-      "Range: +5 blocks = +1 second"
-    ],
+    "description": "Stationary, lasts for 3 seconds. Range: +5 blocks = +1 second",
     "stats": {
       "range": 15
     }
@@ -1848,11 +1507,7 @@
     "cooldown": 20,
     "type": "special",
     "wandModifier": false,
-    "description": [
-      "Transfers the ownership of all",
-      "spells after this to a nearby",
-      "caster, excluding you"
-    ]
+    "description": "Transfers the ownership of all spells after this to a nearby caster, excluding you"
   },
   {
     "id": 113,
@@ -1864,10 +1519,7 @@
     "cooldown": 20,
     "type": "special",
     "wandModifier": false,
-    "description": [
-      "Gives you the ownership of all",
-      "projectiles in a large radius"
-    ]
+    "description": "Gives you the ownership of all projectiles in a large radius"
   },
   {
     "id": 114,
@@ -1879,10 +1531,7 @@
     "cooldown": 0,
     "type": "modifier",
     "wandModifier": true,
-    "description": [
-      "Forces the next projectile to",
-      "maintain a constant height"
-    ]
+    "description": "Forces the next projectile to maintain a constant height"
   },
   {
     "id": 115,
@@ -1894,10 +1543,7 @@
     "cooldown": 40,
     "type": "instant",
     "wandModifier": false,
-    "description": [
-      "A strong magic wall that",
-      "blocks projectiles"
-    ]
+    "description": "A strong magic wall that blocks projectiles"
   },
   {
     "id": 116,
@@ -1909,9 +1555,7 @@
     "cooldown": 10,
     "type": "instant",
     "wandModifier": false,
-    "description": [
-      "Basic defensive magic"
-    ]
+    "description": "Basic defensive magic"
   },
   {
     "id": 117,
@@ -1923,11 +1567,7 @@
     "cooldown": 30,
     "type": "instant",
     "wandModifier": false,
-    "description": [
-      "Arrows fall from the sky,",
-      "damaging everything in a",
-      "small radius"
-    ]
+    "description": "Arrows fall from the sky, damaging everything in a small radius"
   },
   {
     "id": 118,
@@ -1939,11 +1579,7 @@
     "cooldown": 40,
     "type": "instant",
     "wandModifier": false,
-    "description": [
-      "A large circle that gives",
-      "regeneration to targets",
-      "in a small radius"
-    ]
+    "description": "A large circle that gives regeneration to targets in a small radius"
   },
   {
     "id": 119,
@@ -1955,12 +1591,7 @@
     "cooldown": 35,
     "type": "instant",
     "wandModifier": false,
-    "description": [
-      "Summons a magic crystal that shoots",
-      "healing bolts at you. Consecutive",
-      "copies of this spell merge to empower",
-      "the crystal"
-    ]
+    "description": "Summons a magic crystal that shoots healing bolts at you. Consecutive copies of this spell merge to empower the crystal"
   },
   {
     "id": 120,
@@ -1972,11 +1603,7 @@
     "cooldown": 10,
     "type": "instant",
     "wandModifier": false,
-    "description": [
-      "Summons a magic crystal that shoots",
-      "random projectiles. Consecutive copies",
-      "of this spell merge to empower the crystal"
-    ]
+    "description": "Summons a magic crystal that shoots random projectiles. Consecutive copies of this spell merge to empower the crystal"
   },
   {
     "id": 121,
@@ -1988,10 +1615,7 @@
     "cooldown": 0,
     "type": "special",
     "wandModifier": false,
-    "description": [
-      "Gets consumed to permanently decrease",
-      "the base mana cost of the wand by 10"
-    ]
+    "description": "Gets consumed to permanently decrease the base mana cost of the wand by 10"
   },
   {
     "id": 122,
@@ -2003,10 +1627,7 @@
     "cooldown": 0,
     "type": "special",
     "wandModifier": false,
-    "description": [
-      "Gets consumed to permanently decrease the",
-      "base cooldown of the wand by 0.5 seconds"
-    ]
+    "description": "Gets consumed to permanently decrease the base cooldown of the wand by 0.5 seconds"
   },
   {
     "id": 123,
@@ -2018,10 +1639,7 @@
     "cooldown": 0,
     "type": "special",
     "wandModifier": false,
-    "description": [
-      "Gets consumed to permanently increase",
-      "the spell slots of the wand by 1"
-    ]
+    "description": "Gets consumed to permanently increase the spell slots of the wand by 1"
   },
   {
     "id": 124,
@@ -2033,10 +1651,7 @@
     "cooldown": 25,
     "type": "instant",
     "wandModifier": false,
-    "description": [
-      "Summons a Respawn Anchor that",
-      "slowly charges an explosion"
-    ],
+    "description": "Summons a Respawn Anchor that slowly charges an explosion",
     "stats": {
       "damage": 16
     }
@@ -2051,10 +1666,7 @@
     "cooldown": 80,
     "type": "instant",
     "wandModifier": false,
-    "description": [
-      "Summons a floating eye that",
-      "reveals nearby casters"
-    ]
+    "description": "Summons a floating eye that reveals nearby casters"
   },
   {
     "id": 126,
@@ -2066,11 +1678,7 @@
     "cooldown": 40,
     "type": "instant",
     "wandModifier": false,
-    "description": [
-      "A toxic cloud that applies",
-      "a strong poison to targets",
-      "in a small radius"
-    ]
+    "description": "A toxic cloud that applies a strong poison to targets in a small radius"
   },
   {
     "id": 127,
@@ -2082,10 +1690,7 @@
     "cooldown": 40,
     "type": "instant",
     "wandModifier": false,
-    "description": [
-      "Stops all enemy projectiles",
-      "in a small radius"
-    ]
+    "description": "Stops all enemy projectiles in a small radius"
   },
   {
     "id": 128,
@@ -2097,11 +1702,7 @@
     "cooldown": 30,
     "type": "modifier",
     "wandModifier": false,
-    "description": [
-      "Gives the next projectile an",
-      "area that quickly damages",
-      "enemies"
-    ],
+    "description": "Gives the next projectile an area that quickly damages enemies",
     "stats": {
       "damage": 8,
       "range_mod": -15
@@ -2117,10 +1718,7 @@
     "cooldown": 60,
     "type": "instant",
     "wandModifier": false,
-    "description": [
-      "Spreads moss in a small",
-      "radius, slowing targets"
-    ]
+    "description": "Spreads moss in a small radius, slowing targets"
   },
   {
     "id": 130,
@@ -2132,9 +1730,7 @@
     "cooldown": 100,
     "type": "instant",
     "wandModifier": false,
-    "description": [
-      "Creates a copy of yourself"
-    ]
+    "description": "Creates a copy of yourself"
   },
   {
     "id": 131,
@@ -2146,11 +1742,7 @@
     "cooldown": 20,
     "type": "instant",
     "wandModifier": false,
-    "description": [
-      "Summons a sulfur cube. Consecutive",
-      "copies of this spell merge to change",
-      "the block of all summoned cubes"
-    ]
+    "description": "Summons a sulfur cube. Consecutive copies of this spell merge to change the block of all summoned cubes"
   },
   {
     "id": 132,
@@ -2162,9 +1754,6 @@
     "cooldown": 50,
     "type": "instant",
     "wandModifier": false,
-    "description": [
-      "Summons a floating guardian that",
-      "reflects some damage"
-    ]
+    "description": "Summons a floating guardian that reflects some damage"
   }
 ]

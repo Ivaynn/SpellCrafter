@@ -23,20 +23,8 @@
                 },
                 "minecraft:lore": [
                     {
-                        "translate": "spellcrafter.item.code_book.description.1",
-                        "fallback": "1. Open this book",
-                        "color": "gray",
-                        "italic": false
-                    },
-                    {
-                        "translate": "spellcrafter.item.code_book.description.2",
-                        "fallback": "2. Paste your wand code in the first page",
-                        "color": "gray",
-                        "italic": false
-                    },
-                    {
-                        "translate": "spellcrafter.item.code_book.description.3",
-                        "fallback": "3. Open a Wand Editor while holding the book",
+                        "translate": "spellcrafter.item.code_book.description",
+                        "fallback": "Paste your wand code on the first page of this book, then open a Wand Editor while holding it",
                         "color": "gray",
                         "italic": false
                     }

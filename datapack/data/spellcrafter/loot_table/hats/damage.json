@@ -49,14 +49,8 @@
             "mode": "replace_all",
             "lore": [
                 {
-                    "translate": "spellcrafter.hat.damage.description.1",
-                    "fallback": "A fierce hat that empowers",
-                    "color": "gray",
-                    "italic": false
-                },
-                {
-                    "translate": "spellcrafter.hat.damage.description.2",
-                    "fallback": "the wearer's strength",
+                    "translate": "spellcrafter.hat.damage.description",
+                    "fallback": "A fierce hat that empowers the wearer's strength",
                     "color": "gray",
                     "italic": false
                 }

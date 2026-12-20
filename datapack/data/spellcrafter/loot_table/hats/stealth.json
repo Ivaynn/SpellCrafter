@@ -49,14 +49,8 @@
             "mode": "replace_all",
             "lore": [
                 {
-                    "translate": "spellcrafter.hat.stealth.description.1",
-                    "fallback": "A mysterious hat that renders",
-                    "color": "gray",
-                    "italic": false
-                },
-                {
-                    "translate": "spellcrafter.hat.stealth.description.2",
-                    "fallback": "its wearer completely unseen",
+                    "translate": "spellcrafter.hat.stealth.description",
+                    "fallback": "A mysterious hat that renders its wearer completely unseen",
                     "color": "gray",
                     "italic": false
                 },

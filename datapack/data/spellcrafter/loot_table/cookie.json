@@ -42,20 +42,8 @@
                         "text": ""
                     },
                     {
-                        "translate": "spellcrafter.item.cookie.description.1",
-                        "fallback": "Permanently increases",
-                        "color": "gray",
-                        "italic": false
-                    },
-                    {
-                        "translate": "spellcrafter.item.cookie.description.2",
-                        "fallback": "your maximum mana and",
-                        "color": "gray",
-                        "italic": false
-                    },
-                    {
-                        "translate": "spellcrafter.item.cookie.description.3",
-                        "fallback": "mana regeneration",
+                        "translate": "spellcrafter.item.cookie.description",
+                        "fallback": "Permanently increases your maximum mana and mana regeneration",
                         "color": "gray",
                         "italic": false
                     }

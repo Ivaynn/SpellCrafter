@@ -49,14 +49,8 @@
             "mode": "replace_all",
             "lore": [
                 {
-                    "translate": "spellcrafter.hat.tank.description.1",
-                    "fallback": "A sturdy hat that shields its",
-                    "color": "gray",
-                    "italic": false
-                },
-                {
-                    "translate": "spellcrafter.hat.tank.description.2",
-                    "fallback": "wearer from incoming damage",
+                    "translate": "spellcrafter.hat.tank.description",
+                    "fallback": "A sturdy hat that shields its wearer from incoming damage",
                     "color": "gray",
                     "italic": false
                 }
