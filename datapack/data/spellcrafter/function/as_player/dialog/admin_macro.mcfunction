@@ -22,7 +22,19 @@ $dialog show @s { \
       ]}}}, \
     { label: "Datapack Options...", action: { \
       type: "minecraft:show_dialog", dialog: {type: "minecraft:confirmation", title: {text: "SpellCrafter: Options", color: "#965ed6"}, \
-      columns: 2, pause: true, \
+      columns: 1, pause: true, \
+      body: {type: "minecraft:plain_message", width: 300, contents: ["", {text: "[?] Hover for details", color: "gray", hover_event: {action: "show_text", value: ["", \
+        {translate: "spellcrafter.admin.options.damage_caster.name",      fallback: "Damage Caster", color: "gray"}, {text: " • ", color: "#965ed6"}, {translate: "spellcrafter.admin.options.damage_caster.description", fallback: "Toggle if spells should damage their caster"}, "\n\n", \
+        {translate: "spellcrafter.admin.options.dummy_text.name",         fallback: "Target Dummy Text", color: "gray"}, {text: " • ", color: "#965ed6"}, {translate: "spellcrafter.admin.options.dummy_text.description", fallback: "Type of target dummy damage indicator"}, "\n\n", \
+        {translate: "spellcrafter.admin.options.warnings.name",           fallback: "Show Warnings", color: "gray"}, {text: " • ", color: "#965ed6"}, {translate: "spellcrafter.admin.options.warnings.description", fallback: "Toggle performance warnings in chat"}, "\n\n", \
+        {translate: "spellcrafter.admin.options.shared_cooldowns.name",   fallback: "Shared Cooldowns", color: "gray"}, {text: " • ", color: "#965ed6"}, {translate: "spellcrafter.admin.options.shared_cooldowns.description", fallback: "Toggle if the cooldown from using a wand should apply to other wands"}, "\n\n", \
+        {translate: "spellcrafter.admin.options.destructive_spells.name", fallback: "Destructive Spells", color: "gray"}, {text: " • ", color: "#965ed6"}, {translate: "spellcrafter.admin.options.destructive_spells.description", fallback: "Toggle if spells should be able to break and place blocks"}, "\n\n", \
+        {translate: "spellcrafter.admin.options.trader_spawn.name",       fallback: "Trader Spawning", color: "gray"}, {text: " • ", color: "#965ed6"}, {translate: "spellcrafter.admin.options.trader_spawn.description", fallback: "Spawn frequency of Mystic Merchants"}, "\n\n", \
+        {translate: "spellcrafter.admin.options.caster_convert.name",     fallback: "Caster Converting", color: "gray"}, {text: " • ", color: "#965ed6"}, {translate: "spellcrafter.admin.options.caster_convert.description", fallback: "How often vanilla mobs become spellcasters"}, "\n\n", \
+        {translate: "spellcrafter.admin.options.projectile_cap.name",     fallback: "Projectile Cap", color: "gray"}, {text: " • ", color: "#965ed6"}, {translate: "spellcrafter.admin.options.projectile_cap.description", fallback: "Maximum number of projectiles moving at the same time"}, "\n\n", \
+        {translate: "spellcrafter.admin.options.min_cooldown.name",       fallback: "Wand Cooldown", color: "gray"}, {text: " • ", color: "#965ed6"}, {translate: "spellcrafter.admin.options.min_cooldown.description", fallback: "Minimum wand cooldown in seconds"}, "\n\n", \
+        {translate: "spellcrafter.admin.options.max_summons.name",        fallback: "Max Summons", color: "gray"}, {text: " • ", color: "#965ed6"}, {translate: "spellcrafter.admin.options.max_summons.description", fallback: "Maximum number of summoned entities by player"}, \
+      ]}}]}, \
       inputs: [ \
         {key: "k_dc", label: {translate: "spellcrafter.admin.options.damage_caster.name",      fallback: "Damage Caster"},      type: "minecraft:single_option", options: $(o_dc)}, \
         {key: "k_dt", label: {translate: "spellcrafter.admin.options.dummy_text.name",         fallback: "Target Dummy Text"},  type: "minecraft:single_option", options: $(o_dt)}, \

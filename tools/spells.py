@@ -534,9 +534,9 @@ def main() -> None:
         for key, value in translations.items():
             escaped_key = re.escape(key)
 
-            pattern = f'translate:"{escaped_key}",fallback:"[^"]+"'
-            replace = f'translate:"{key}",fallback:"{value}"'.replace('\n',r'\n').replace('\\', r'\\') 
-            new_text = re.sub(pattern, replace, text)
+            pattern = f'(translate: *"{escaped_key}", *fallback: *)"[^"]+"'
+            fallback = value.replace('\n', r'\n')
+            new_text = re.sub(pattern, lambda m: f'{m.group(1)}"{fallback}"', text)
             if new_text != text:
                 logging.info(f'Updated fallback for \'{key}\' in \'{filename.name}\'')
             text = new_text
