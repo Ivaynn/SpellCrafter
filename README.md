@@ -177,6 +177,7 @@ They sell a random selection of spells and a few wands that already have some sp
 
 Use `/function spellcrafter:admin` to open a menu with admin features:
 
+- Change the datapack options
 - Clear all projectiles
 - Clear wand cooldown
 - Replace your inventory with a spells menu
